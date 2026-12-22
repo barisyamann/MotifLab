@@ -86,10 +86,10 @@ def test_v6_local_global_attention_mask_and_relative_only() -> None:
     # Local heads (0..3) must have ~0 attention weight beyond radius 8
     disallow = CustomMultiHeadSelfAttention.build_local_attention_mask(40, 8)
     local_far = weights[:, :4, :, :][:, :, disallow]
-    assert float(local_far.max()) < 1e-6
+    assert float(local_far.detach().max()) < 1e-6
     # Global heads (4..5) must attend beyond radius 8
     global_far = weights[:, 4:, :, :][:, :, disallow]
-    assert float(global_far.max()) > 1e-3
+    assert float(global_far.detach().max()) > 1e-3
 
     out.sum().backward()
     assert attn.relative_position_bias_table.grad is not None

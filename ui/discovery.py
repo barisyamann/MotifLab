@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -14,7 +16,7 @@ from src.discovery import discover_motif
 from src.dna_utils import integer_encode, reverse_complement
 from src.evaluation import compare_ppms
 from src.hybrid.transformer_guided_gibbs import DEFAULT_M6_CHECKPOINT
-from src.jaspar_loader import load_jaspar_profile
+from src.jaspar_loader import JasparMotifProfile, load_jaspar_profile, ppm_to_consensus
 from src.models.transformer import load_transformer_checkpoint
 from src.visualization import plot_attention_heatmap, plot_position_scores, plot_sequence_logo
 
@@ -29,9 +31,48 @@ TF_JASPAR = {
     "ELF1": "MA0473.2",
     "EGR1": "MA0162.3",
     "ATF2": "MA1632.2",
+    "FOXA1": "MA0148.5",
+    "GATA1": "MA0035.5",
 }
-TF_WIDTH = {"MAX": 6, "CTCF": 15, "REST": 21, "YY1": 12, "GABPA": 10, "ELF1": 12, "EGR1": 14, "ATF2": 10}
+TF_WIDTH = {
+    "MAX": 6, "CTCF": 15, "REST": 21,
+    "YY1": 12, "GABPA": 10, "ELF1": 12, "EGR1": 14, "ATF2": 10,
+    "FOXA1": 8, "GATA1": 7,
+}
 UNSEEN_TFS = set(TF_JASPAR) - set(TRAINING_TF_PROFILES)
+
+
+def _load_profile_from_meme_collection(tf: str, jaspar_id: str, meme_text: str) -> JasparMotifProfile:
+    match = re.search(
+        r"^MOTIF " + re.escape(jaspar_id) + r"[^\n]*\n(letter-probability matrix:[^\n]*)\n",
+        meme_text,
+        re.M,
+    )
+    if match is None:
+        raise ValueError(f"JASPAR profile {jaspar_id} ({tf}) not found in MEME collection.")
+    header_line = match.group(1)
+    width = int(re.search(r"w=\s*(\d+)", header_line).group(1))
+    nsites_match = re.search(r"nsites=\s*(\d+)", header_line)
+    nsites = float(nsites_match.group(1)) if nsites_match else 1000.0
+    rows = [list(map(float, line.split())) for line in meme_text[match.end():].splitlines()[:width]]
+    ppm = np.maximum(np.asarray(rows, dtype=np.float64).T, 1e-8)
+    ppm /= ppm.sum(axis=0, keepdims=True)
+    pfm = np.round(ppm * nsites)
+    base_id, version = jaspar_id.split(".", 1) if "." in jaspar_id else (jaspar_id, "1")
+    return JasparMotifProfile(
+        jaspar_id=jaspar_id,
+        base_id=base_id,
+        version=version,
+        tf_name=tf,
+        organism="Homo sapiens",
+        source_url=f"https://jaspar.elixir.no/matrix/{jaspar_id}/",
+        pfm_url=f"https://jaspar.elixir.no/api/v1/matrix/{jaspar_id}.jaspar",
+        motif_length=width,
+        consensus=ppm_to_consensus(ppm),
+        pfm=pfm,
+        ppm=ppm,
+        pseudocount=0.0,
+    )
 
 
 @st.cache_resource
@@ -44,11 +85,18 @@ def load_cached_v10_model():
 @st.cache_data
 def load_cached_profiles():
     exp_jdir = PROJECT_ROOT / "data" / "encode_expanded" / "jaspar"
+    meme_path = PROJECT_ROOT / "data" / "jaspar" / "JASPAR2024_CORE_vertebrates.meme"
+    meme_text = None
     profiles = {}
     for tf, jid in TF_JASPAR.items():
         p_exp = exp_jdir / f"{jid}.jaspar"
         p_orig = PROJECT_ROOT / "data" / "jaspar" / f"{jid}.jaspar"
-        profiles[tf] = load_jaspar_profile(p_exp if p_exp.exists() else p_orig)
+        if p_exp.exists() or p_orig.exists():
+            profiles[tf] = load_jaspar_profile(p_exp if p_exp.exists() else p_orig)
+        else:
+            if meme_text is None:
+                meme_text = meme_path.read_text(encoding="utf-8")
+            profiles[tf] = _load_profile_from_meme_collection(tf, jid, meme_text)
     return profiles
 
 
@@ -58,6 +106,19 @@ def load_cached_datasets():
     exp_enc = PROJECT_ROOT / "data" / "encode_expanded" / "encode_dataset.csv"
     enc_path = exp_enc if exp_enc.exists() else (PROJECT_ROOT / "data" / "encode" / "encode_dataset.csv")
     enc_df = pd.read_csv(enc_path)
+    unseen_enc = PROJECT_ROOT / "data" / "encode_unseen_validation" / "encode_dataset.csv"
+    if unseen_enc.exists():
+        extra_df = pd.read_csv(unseen_enc)
+        existing_tfs = set(enc_df["TF_Name"].unique())
+        extra_df = extra_df[~extra_df["TF_Name"].isin(existing_tfs)].copy()
+        if not extra_df.empty:
+            seen_canonical = {min(s, reverse_complement(s)) for s in enc_df["Sequence"]}
+            extra_df = extra_df[
+                ~extra_df["Sequence"].map(lambda s: min(s, reverse_complement(s)) in seen_canonical)
+            ].copy()
+            if "Seen_In_Training" in enc_df.columns and "Seen_In_Training" not in extra_df.columns:
+                extra_df["Seen_In_Training"] = False
+            enc_df = pd.concat([enc_df, extra_df], ignore_index=True)
     return test_df, enc_df
 
 

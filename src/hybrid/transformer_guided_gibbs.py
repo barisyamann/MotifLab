@@ -4,7 +4,7 @@ The Transformer predicts a probability for each possible motif start.
 M6a uses these probabilities to initialize Gibbs Sampling (beta = 0).
 M6b also adds beta * log2(prior probability) to the PWM score during sampling.
 The shared sampling loop is used by adaptive M7 as well.
-See reports/m6_mathematical_formulation.md for the equations.
+See submission/MotifLab_Gazi_Report_EN_FINAL.pdf for the equations.
 """
 
 from __future__ import annotations

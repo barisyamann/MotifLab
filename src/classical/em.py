@@ -3,7 +3,7 @@
 E-step: compute the probability of every possible motif position in each sequence.
 M-step: use those probabilities as weights when counting bases and updating the
 smoothed motif matrix. The regularized objective is explained in
-reports/classical_algorithms.md.
+submission/MotifLab_Gazi_Report_EN_FINAL.pdf.
 """
 
 from __future__ import annotations
