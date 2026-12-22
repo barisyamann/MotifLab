@@ -1,0 +1,49 @@
+{
+  "retrieved_at": "2026-12-18T08:56:08Z",
+  "genome_assembly": "GRCh38",
+  "sequence_length": 128,
+  "max_n_fraction": 0.05,
+  "total_sequences": 400,
+  "ground_truth_motif_labels": false,
+  "note": "ENCODE ChIP-seq peak summit windows are real biological binding regions without base-pair ground-truth motif coordinate annotations.",
+  "sources": [
+    {
+      "tf_name": "GATA1",
+      "experiment_accession": "ENCSR000EFT",
+      "file_accession": "ENCFF148JKK",
+      "genome_assembly": "GRCh38",
+      "biosample": "K562",
+      "output_type": "optimal IDR thresholded peaks",
+      "download_url": "https://www.encodeproject.org/files/ENCFF148JKK/@@download/ENCFF148JKK.bed.gz",
+      "source_url": "https://www.encodeproject.org/experiments/ENCSR000EFT/",
+      "raw_file": "raw/ENCFF148JKK.bed.gz",
+      "file_size_bytes": 262784,
+      "total_canonical_peaks": 14656,
+      "candidates_evaluated": 250,
+      "sequences_kept": 200,
+      "filtered_invalid_or_n": 0,
+      "filtered_duplicates": 0,
+      "retrieved_at": "2026-12-18T08:56:08Z",
+      "sequence_retrieval_source": "Ensembl REST API (GRCh38 / human)"
+    },
+    {
+      "tf_name": "FOXA1",
+      "experiment_accession": "ENCSR267DFA",
+      "file_accession": "ENCFF367TQC",
+      "genome_assembly": "GRCh38",
+      "biosample": "HepG2",
+      "output_type": "optimal IDR thresholded peaks",
+      "download_url": "https://www.encodeproject.org/files/ENCFF367TQC/@@download/ENCFF367TQC.bed.gz",
+      "source_url": "https://www.encodeproject.org/experiments/ENCSR267DFA/",
+      "raw_file": "raw/ENCFF367TQC.bed.gz",
+      "file_size_bytes": 168169,
+      "total_canonical_peaks": 8968,
+      "candidates_evaluated": 250,
+      "sequences_kept": 200,
+      "filtered_invalid_or_n": 0,
+      "filtered_duplicates": 0,
+      "retrieved_at": "2026-12-18T08:56:08Z",
+      "sequence_retrieval_source": "Ensembl REST API (GRCh38 / human)"
+    }
+  ]
+}

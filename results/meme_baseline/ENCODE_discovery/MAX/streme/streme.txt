@@ -1,0 +1,47 @@
+********************************************************************************
+STREME - Sensitive, Thorough, Rapid, Enriched Motif Elicitation
+********************************************************************************
+MEME version 5.5.8 (Release date: Thu May 15 15:01:46 2025 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey,
+"STREME: accurate and versatile sequence motif discovery",
+Bioinformatics, Mar. 24, 2021.
+********************************************************************************
+
+
+ALPHABET= ACGT
+
+strands: + -
+
+Background letter frequencies
+A 0.167 C 0.333 G 0.333 T 0.167 
+
+MOTIF 1-CACGTG STREME-1
+letter-probability matrix: alength= 4 w= 6 nsites= 155 E= 1.8e-004
+ 0.015145 0.939400 0.030309 0.015145
+ 0.924236 0.030309 0.030309 0.015145
+ 0.015145 0.939400 0.030309 0.015145
+ 0.015145 0.030309 0.939400 0.015145
+ 0.015145 0.030309 0.030309 0.924236
+ 0.015145 0.030309 0.939400 0.015145
+
+********************************************************************************
+Stopped because maximum number of motifs (1) reached.
+********************************************************************************
+COMMAND:	streme --p /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/MAX/discovery.fa --dna --minw 6 --maxw 6 --nmotifs 1 --seed 42 --oc /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/MAX/streme
+********************************************************************************
+CPU:		bars-MacBook-Air.local
+********************************************************************************
+FINALTIME:	0.59 seconds
+********************************************************************************

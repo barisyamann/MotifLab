@@ -1,0 +1,54 @@
+# Positive sequences "/Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/CTCF/discovery.fa" - training: 270 hold-out: 30
+# Negative sequences are shuffled primary sequences (2-order) - training: 270 hold-out: 30
+# Estimating background model from control sequences.
+# Background: A 0.179 C 0.321 G 0.321 T 0.179
+# Background order: 2 Background size: 84
+# Using Fisher Exact test for p-values.
+# Building suffix tree of positive and negative sequences...
+# SUFFIXTREE	0.07 seconds 	(cumulative 0.07 seconds)
+# Adding sequence counts and p-values to nodes using depth first search...
+# ADDCOUNTS	0.32 seconds 	(cumulative 0.39 seconds)
+# Sorting 83611 initial seed nodes by p-value...
+# SORTSEEDS	0.06 seconds 	(cumulative 0.45 seconds)
+#   Evaluating the top 25 seeds (out of 83611) of each width in range [3, 15] ...
+
+# EVALUATESEEDS	1.93 seconds 	(cumulative 2.38 seconds)
+# Refining the 4 best evaluated seeds of each width in range [15, 15]
+#   using score-based refinement (325 evaluated seeds)...
+#   Refining evaluated seed 1: CGCCCCCTGGTGGCC log_pvalue -41.19 width 15 w0 15
+#     ITER 1 pvalue 1.9e-088 pos 227 neg 13 score_threshold 8.043
+#     ITER 2 pvalue 2.2e-095 pos 226 neg 7 score_threshold 9.124
+#     ITER 3 pvalue 3.3e-096 pos 227 neg 7 score_threshold 8.659
+#     ITER 4 pvalue 4.7e-097 pos 228 neg 7 score_threshold 8.602
+#   CAND-1-1 w 15 w0 15 'CGCCCCCTGGTGGCC' 'CGCCCYCTGSTGGCC' sd_pos 4 sd_neg 0 sd_pv -2.78 tr_pos 228 tr_neg 7 tr_pv 4.7e-097 tr_rat 28.6 test_pos 25 test_neg 0 test_pv 2.7e-012 test_rat 26.0 score_threshold 8.60187
+#   Refining evaluated seed 2: AGCGCCCCCTGGTGG log_pvalue -39.57 width 15 w0 15
+#     ITER 1 pvalue 8.8e-059 pos 173 neg 8 score_threshold 8.569
+#     ITER 2 pvalue 1.4e-075 pos 213 neg 15 score_threshold 6.339
+#     ITER 3 pvalue 6.0e-087 pos 228 neg 15 score_threshold 7.022
+#   CAND-1-2 w 15 w0 15 'AGCGCCCCCTGGTGG' 'RGCGCCCYCTGSTGG' sd_pos 3 sd_neg 0 sd_pv -2.09 tr_pos 228 tr_neg 15 tr_pv 6.0e-087 tr_rat 14.3 test_pos 25 test_neg 3 test_pv 5.7e-009 test_rat 6.5 score_threshold 7.02244
+#   Refining evaluated seed 3: GCCACCAGGGGGCGC log_pvalue -36.94 width 15 w0 15
+#     ITER 1 pvalue 6.3e-080 pos 211 neg 10 score_threshold 6.858
+#     ITER 2 pvalue 1.8e-090 pos 228 neg 12 score_threshold 6.785
+#     ITER 3 pvalue 2.2e-094 pos 234 neg 13 score_threshold 7.057
+#   CAND-1-3 w 15 w0 15 'GCCACCAGGGGGCGC' 'GCCACCAGRGGGCGS' sd_pos 3 sd_neg 0 sd_pv -2.09 tr_pos 234 tr_neg 13 tr_pv 2.2e-094 tr_rat 16.8 test_pos 25 test_neg 2 test_pv 7.1e-010 test_rat 8.7 score_threshold 7.05683
+#   Refining evaluated seed 4: GCCACCAGAGGGCGC log_pvalue -33.98 width 15 w0 15
+#     ITER 1 pvalue 9.2e-075 pos 207 neg 12 score_threshold 6.874
+#     ITER 2 pvalue 7.0e-085 pos 221 neg 12 score_threshold 7.674
+#     ITER 3 pvalue 2.5e-086 pos 218 neg 9 score_threshold 8.518
+#   CAND-1-4 w 15 w0 15 'GCCACCAGAGGGCGC' 'GCCACCAGRGGGCRS' sd_pos 3 sd_neg 0 sd_pv -2.09 tr_pos 218 tr_neg 9 tr_pv 2.5e-086 tr_rat 21.9 test_pos 24 test_neg 0 test_pv 1.6e-011 test_rat 25.0 score_threshold 8.51846
+#     ITER 1 pvalue 1.0e-060 pos 172 neg 6 score_threshold 8.321
+# Testing palindromic version of model: pal log_pvalue -138.145 non-pal log_pvalue -221.800 log_pvalue_ratio 0.623 ED 7.367...
+# Using non-palindromic version of final model...
+#  Refining final model: 'CGCCCCCTGGTGGCC' 'CGCCCYCTGSTGGCC'
+# REFINESEEDS	0.35 seconds 	(cumulative 2.73 seconds)
+# BEST-1 'CGCCCCCTGGTGGCC' 'CGCCCYCTGSTGGCC' w 15 start_w 15 pos_count 228 neg_count 7 train_pvalue 4.7e-097 train_ratio 28.6 test_pos 25 test_neg 0 test_pvalue 2.7e-012 test_ratio 26.0 score_thr 8.60
+
+# FINDBESTMODEL	0.00 seconds 	(cumulative 2.73 seconds)
+# Erasing 277 positive and 7 negative matches to the motif from seed: CGCCCCCTGGTGGCC
+# Positive sequences "/Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/CTCF/discovery.fa" - training: 270 hold-out: 30
+# Negative sequences are shuffled primary sequences (2-order) - training: 270 hold-out: 30
+# Estimating background model from control sequences.
+# Background: A 0.179 C 0.321 G 0.321 T 0.179
+# Background order: 2 Background size: 84
+# Using Fisher Exact test for p-values.
+# Freeing storage...

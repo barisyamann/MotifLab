@@ -1,0 +1,456 @@
+{
+  "dependence_disclosure": "Group-level transductive discovery (M3, M4, M6) estimates a shared PWM across the 120 test sequences of each TF family, introducing mild within-group dependence. Paired McNemar and bootstrap tests quantify sequence-level paired differences conditioned on the discovered group profile; mutation robustness variants (1,440 = 360 x 4) are repeated measures of the same 360 source test sequences and must not be treated as 1,440 independent samples.",
+  "paired_test_positives_360": {
+    "M6_vs_M3": {
+      "exact_start_mcnemar": {
+        "n_pairs": 360,
+        "a_rate": 0.8,
+        "b_rate": 0.0028,
+        "diff": 0.7972,
+        "n_a_only": 287,
+        "n_b_only": 0,
+        "exact_mcnemar_p": 8.043058733543795e-87,
+        "cohen_h": 2.1088,
+        "holm_bonferroni_p": 4.0215293667718976e-86,
+        "significant_at_0_05": true
+      },
+      "exact_start_bootstrap_95ci": {
+        "mean_diff": 0.7972,
+        "ci95_low": 0.7556,
+        "ci95_high": 0.8389,
+        "cohen_dz": 1.98
+      },
+      "seq_iou_bootstrap_95ci": {
+        "mean_diff": 0.4951,
+        "ci95_low": 0.4475,
+        "ci95_high": 0.5434,
+        "cohen_dz": 1.0678
+      }
+    },
+    "M6_vs_M5": {
+      "exact_start_mcnemar": {
+        "n_pairs": 360,
+        "a_rate": 0.8,
+        "b_rate": 0.7639,
+        "diff": 0.0361,
+        "n_a_only": 21,
+        "n_b_only": 8,
+        "exact_mcnemar_p": 0.0241195447742939,
+        "cohen_h": 0.0875,
+        "holm_bonferroni_p": 0.0723586343228817,
+        "significant_at_0_05": false
+      },
+      "exact_start_bootstrap_95ci": {
+        "mean_diff": 0.0361,
+        "ci95_low": 0.0083,
+        "ci95_high": 0.0667,
+        "cohen_dz": 0.1281
+      },
+      "seq_iou_bootstrap_95ci": {
+        "mean_diff": 0.0265,
+        "ci95_low": 0.0005,
+        "ci95_high": 0.0533,
+        "cohen_dz": 0.1034
+      }
+    },
+    "M6_vs_M4": {
+      "exact_start_mcnemar": {
+        "n_pairs": 360,
+        "a_rate": 0.8,
+        "b_rate": 0.3222,
+        "diff": 0.4778,
+        "n_a_only": 173,
+        "n_b_only": 1,
+        "exact_mcnemar_p": 1.4616682008316695e-50,
+        "cohen_h": 1.007,
+        "holm_bonferroni_p": 5.846672803326678e-50,
+        "significant_at_0_05": true
+      },
+      "exact_start_bootstrap_95ci": {
+        "mean_diff": 0.4778,
+        "ci95_low": 0.425,
+        "ci95_high": 0.5278,
+        "cohen_dz": 0.9447
+      },
+      "seq_iou_bootstrap_95ci": {
+        "mean_diff": 0.1294,
+        "ci95_low": 0.0933,
+        "ci95_high": 0.165,
+        "cohen_dz": 0.3901
+      }
+    },
+    "M6_vs_M2_Ref": {
+      "exact_start_mcnemar": {
+        "n_pairs": 360,
+        "a_rate": 0.8,
+        "b_rate": 0.8139,
+        "diff": -0.0139,
+        "n_a_only": 19,
+        "n_b_only": 24,
+        "exact_mcnemar_p": 0.542384011856484,
+        "cohen_h": -0.0352,
+        "holm_bonferroni_p": 1.0,
+        "significant_at_0_05": false
+      },
+      "exact_start_bootstrap_95ci": {
+        "mean_diff": -0.0139,
+        "ci95_low": -0.05,
+        "ci95_high": 0.0222,
+        "cohen_dz": -0.0402
+      },
+      "seq_iou_bootstrap_95ci": {
+        "mean_diff": -0.0125,
+        "ci95_low": -0.0472,
+        "ci95_high": 0.0216,
+        "cohen_dz": -0.0382
+      }
+    },
+    "M6_vs_M6a": {
+      "exact_start_mcnemar": {
+        "n_pairs": 360,
+        "a_rate": 0.8,
+        "b_rate": 0.8083,
+        "diff": -0.0083,
+        "n_a_only": 14,
+        "n_b_only": 17,
+        "exact_mcnemar_p": 0.720100131817162,
+        "cohen_h": -0.021,
+        "holm_bonferroni_p": 1.0,
+        "significant_at_0_05": false
+      },
+      "exact_start_bootstrap_95ci": {
+        "mean_diff": -0.0083,
+        "ci95_low": -0.0389,
+        "ci95_high": 0.0222,
+        "cohen_dz": -0.0284
+      },
+      "seq_iou_bootstrap_95ci": {
+        "mean_diff": -0.0023,
+        "ci95_low": -0.0332,
+        "ci95_high": 0.0277,
+        "cohen_dz": -0.0081
+      }
+    }
+  },
+  "gc_robustness_test_positives": [
+    {
+      "GC_Bin": "<0.45",
+      "N": 26,
+      "Method": "M2_JASPAR_PWM_Ref",
+      "Exact_Start": 0.8077,
+      "Macro_Pos_IoU": 0.8269
+    },
+    {
+      "GC_Bin": "<0.45",
+      "N": 26,
+      "Method": "M3_Standard_Gibbs",
+      "Exact_Start": 0.0,
+      "Macro_Pos_IoU": 0.2325
+    },
+    {
+      "GC_Bin": "<0.45",
+      "N": 26,
+      "Method": "M4_EM",
+      "Exact_Start": 0.1923,
+      "Macro_Pos_IoU": 0.614
+    },
+    {
+      "GC_Bin": "<0.45",
+      "N": 26,
+      "Method": "M5_V10_D3_BIO",
+      "Exact_Start": 0.7692,
+      "Macro_Pos_IoU": 0.8159
+    },
+    {
+      "GC_Bin": "<0.45",
+      "N": 26,
+      "Method": "M6_Guided_Gibbs",
+      "Exact_Start": 0.8462,
+      "Macro_Pos_IoU": 0.8654
+    },
+    {
+      "GC_Bin": "0.45-0.55",
+      "N": 268,
+      "Method": "M2_JASPAR_PWM_Ref",
+      "Exact_Start": 0.8022,
+      "Macro_Pos_IoU": 0.8158
+    },
+    {
+      "GC_Bin": "0.45-0.55",
+      "N": 268,
+      "Method": "M3_Standard_Gibbs",
+      "Exact_Start": 0.0037,
+      "Macro_Pos_IoU": 0.3191
+    },
+    {
+      "GC_Bin": "0.45-0.55",
+      "N": 268,
+      "Method": "M4_EM",
+      "Exact_Start": 0.3321,
+      "Macro_Pos_IoU": 0.6809
+    },
+    {
+      "GC_Bin": "0.45-0.55",
+      "N": 268,
+      "Method": "M5_V10_D3_BIO",
+      "Exact_Start": 0.7463,
+      "Macro_Pos_IoU": 0.7726
+    },
+    {
+      "GC_Bin": "0.45-0.55",
+      "N": 268,
+      "Method": "M6_Guided_Gibbs",
+      "Exact_Start": 0.7836,
+      "Macro_Pos_IoU": 0.7991
+    },
+    {
+      "GC_Bin": ">0.55",
+      "N": 66,
+      "Method": "M2_JASPAR_PWM_Ref",
+      "Exact_Start": 0.8636,
+      "Macro_Pos_IoU": 0.8737
+    },
+    {
+      "GC_Bin": ">0.55",
+      "N": 66,
+      "Method": "M3_Standard_Gibbs",
+      "Exact_Start": 0.0,
+      "Macro_Pos_IoU": 0.3567
+    },
+    {
+      "GC_Bin": ">0.55",
+      "N": 66,
+      "Method": "M4_EM",
+      "Exact_Start": 0.3333,
+      "Macro_Pos_IoU": 0.7316
+    },
+    {
+      "GC_Bin": ">0.55",
+      "N": 66,
+      "Method": "M5_V10_D3_BIO",
+      "Exact_Start": 0.8333,
+      "Macro_Pos_IoU": 0.8411
+    },
+    {
+      "GC_Bin": ">0.55",
+      "N": 66,
+      "Method": "M6_Guided_Gibbs",
+      "Exact_Start": 0.8485,
+      "Macro_Pos_IoU": 0.8586
+    }
+  ],
+  "hard_negative_category_breakdown_val_bio": {
+    "easy_var_gc": {
+      "n": 45,
+      "mean_presence_prob": 0.2885,
+      "fp_rate_at_tau_0_50": 0.2,
+      "fp_rate_at_tau_0_10": 0.6667
+    },
+    "hard_dinuc_shuffled": {
+      "n": 11,
+      "mean_presence_prob": 0.1146,
+      "fp_rate_at_tau_0_50": 0.0,
+      "fp_rate_at_tau_0_10": 0.6364
+    },
+    "hard_low_complexity": {
+      "n": 11,
+      "mean_presence_prob": 0.1868,
+      "fp_rate_at_tau_0_50": 0.1818,
+      "fp_rate_at_tau_0_10": 0.2727
+    },
+    "hard_mutated_decoy": {
+      "n": 12,
+      "mean_presence_prob": 0.1345,
+      "fp_rate_at_tau_0_50": 0.0,
+      "fp_rate_at_tau_0_10": 0.5833
+    },
+    "hard_shuffled_motif": {
+      "n": 11,
+      "mean_presence_prob": 0.1853,
+      "fp_rate_at_tau_0_50": 0.0,
+      "fp_rate_at_tau_0_10": 0.7273
+    }
+  },
+  "encode_detailed_audit": [
+    {
+      "TF_Name": "MAX",
+      "Method": "M2_JASPAR_PWM_Ref",
+      "Consensus": "CACGTG",
+      "JASPAR_r": 1.0,
+      "Orientation": "+",
+      "Shift": 0,
+      "Overlap_Len": 6,
+      "Median_Summit_Dist": 19.0,
+      "Uniform_Random_Dist": 30.75,
+      "Within_20bp_Rate": 0.53,
+      "Real_Cov_75pct": 1.0,
+      "MonoShuf_Cov_75pct": 0.99,
+      "DinucShuf_Cov_75pct": 1.0
+    },
+    {
+      "TF_Name": "MAX",
+      "Method": "M3_Standard_Gibbs",
+      "Consensus": "CCTGCC",
+      "JASPAR_r": 0.1857,
+      "Orientation": "-",
+      "Shift": 0,
+      "Overlap_Len": 6,
+      "Median_Summit_Dist": 30.0,
+      "Uniform_Random_Dist": 30.75,
+      "Within_20bp_Rate": 0.34,
+      "Real_Cov_75pct": 1.0,
+      "MonoShuf_Cov_75pct": 1.0,
+      "DinucShuf_Cov_75pct": 1.0
+    },
+    {
+      "TF_Name": "MAX",
+      "Method": "M4_EM",
+      "Consensus": "CCACGT",
+      "JASPAR_r": 0.9929,
+      "Orientation": "+",
+      "Shift": -1,
+      "Overlap_Len": 5,
+      "Median_Summit_Dist": 20.0,
+      "Uniform_Random_Dist": 30.75,
+      "Within_20bp_Rate": 0.515,
+      "Real_Cov_75pct": 1.0,
+      "MonoShuf_Cov_75pct": 1.0,
+      "DinucShuf_Cov_75pct": 1.0
+    },
+    {
+      "TF_Name": "MAX",
+      "Method": "M6_Guided_Gibbs",
+      "Consensus": "CACGTG",
+      "JASPAR_r": 0.9915,
+      "Orientation": "-",
+      "Shift": 0,
+      "Overlap_Len": 6,
+      "Median_Summit_Dist": 20.0,
+      "Uniform_Random_Dist": 30.75,
+      "Within_20bp_Rate": 0.505,
+      "Real_Cov_75pct": 1.0,
+      "MonoShuf_Cov_75pct": 0.985,
+      "DinucShuf_Cov_75pct": 0.99
+    },
+    {
+      "TF_Name": "CTCF",
+      "Method": "M2_JASPAR_PWM_Ref",
+      "Consensus": "GCCACCAGGGGGCGC",
+      "JASPAR_r": 1.0,
+      "Orientation": "+",
+      "Shift": 0,
+      "Overlap_Len": 15,
+      "Median_Summit_Dist": 8.5,
+      "Uniform_Random_Dist": 28.5,
+      "Within_20bp_Rate": 0.715,
+      "Real_Cov_75pct": 1.0,
+      "MonoShuf_Cov_75pct": 0.905,
+      "DinucShuf_Cov_75pct": 0.96
+    },
+    {
+      "TF_Name": "CTCF",
+      "Method": "M3_Standard_Gibbs",
+      "Consensus": "CTGCTGCCTGCGGTG",
+      "JASPAR_r": 0.5089,
+      "Orientation": "-",
+      "Shift": 0,
+      "Overlap_Len": 15,
+      "Median_Summit_Dist": 28.5,
+      "Uniform_Random_Dist": 28.5,
+      "Within_20bp_Rate": 0.385,
+      "Real_Cov_75pct": 0.94,
+      "MonoShuf_Cov_75pct": 0.695,
+      "DinucShuf_Cov_75pct": 0.905
+    },
+    {
+      "TF_Name": "CTCF",
+      "Method": "M4_EM",
+      "Consensus": "GCGCCCCCTGGTGGC",
+      "JASPAR_r": 0.9799,
+      "Orientation": "-",
+      "Shift": 0,
+      "Overlap_Len": 15,
+      "Median_Summit_Dist": 7.5,
+      "Uniform_Random_Dist": 28.5,
+      "Within_20bp_Rate": 0.735,
+      "Real_Cov_75pct": 1.0,
+      "MonoShuf_Cov_75pct": 0.58,
+      "DinucShuf_Cov_75pct": 0.745
+    },
+    {
+      "TF_Name": "CTCF",
+      "Method": "M6_Guided_Gibbs",
+      "Consensus": "GCGCCCCCTGGTGGC",
+      "JASPAR_r": 0.983,
+      "Orientation": "-",
+      "Shift": 0,
+      "Overlap_Len": 15,
+      "Median_Summit_Dist": 8.0,
+      "Uniform_Random_Dist": 28.5,
+      "Within_20bp_Rate": 0.725,
+      "Real_Cov_75pct": 1.0,
+      "MonoShuf_Cov_75pct": 0.6,
+      "DinucShuf_Cov_75pct": 0.765
+    },
+    {
+      "TF_Name": "REST",
+      "Method": "M2_JASPAR_PWM_Ref",
+      "Consensus": "TTCAGCACCATGGACAGCGCC",
+      "JASPAR_r": 1.0,
+      "Orientation": "+",
+      "Shift": 0,
+      "Overlap_Len": 21,
+      "Median_Summit_Dist": 12.5,
+      "Uniform_Random_Dist": 27.0,
+      "Within_20bp_Rate": 0.645,
+      "Real_Cov_75pct": 0.775,
+      "MonoShuf_Cov_75pct": 0.02,
+      "DinucShuf_Cov_75pct": 0.05
+    },
+    {
+      "TF_Name": "REST",
+      "Method": "M3_Standard_Gibbs",
+      "Consensus": "GGCGCTGTCCATGGTGCTGAA",
+      "JASPAR_r": 0.9809,
+      "Orientation": "-",
+      "Shift": 0,
+      "Overlap_Len": 21,
+      "Median_Summit_Dist": 13.0,
+      "Uniform_Random_Dist": 27.0,
+      "Within_20bp_Rate": 0.64,
+      "Real_Cov_75pct": 0.76,
+      "MonoShuf_Cov_75pct": 0.005,
+      "DinucShuf_Cov_75pct": 0.02
+    },
+    {
+      "TF_Name": "REST",
+      "Method": "M4_EM",
+      "Consensus": "TTCAGCACCATGGACAGCGCC",
+      "JASPAR_r": 0.9766,
+      "Orientation": "+",
+      "Shift": 0,
+      "Overlap_Len": 21,
+      "Median_Summit_Dist": 12.0,
+      "Uniform_Random_Dist": 27.0,
+      "Within_20bp_Rate": 0.66,
+      "Real_Cov_75pct": 0.835,
+      "MonoShuf_Cov_75pct": 0.025,
+      "DinucShuf_Cov_75pct": 0.02
+    },
+    {
+      "TF_Name": "REST",
+      "Method": "M6_Guided_Gibbs",
+      "Consensus": "TTCAGCACCATGGACAGCGCC",
+      "JASPAR_r": 0.9865,
+      "Orientation": "+",
+      "Shift": 0,
+      "Overlap_Len": 21,
+      "Median_Summit_Dist": 12.5,
+      "Uniform_Random_Dist": 27.0,
+      "Within_20bp_Rate": 0.655,
+      "Real_Cov_75pct": 0.78,
+      "MonoShuf_Cov_75pct": 0.01,
+      "DinucShuf_Cov_75pct": 0.015
+    }
+  ]
+}

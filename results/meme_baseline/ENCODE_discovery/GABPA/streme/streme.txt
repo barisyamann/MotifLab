@@ -1,0 +1,51 @@
+********************************************************************************
+STREME - Sensitive, Thorough, Rapid, Enriched Motif Elicitation
+********************************************************************************
+MEME version 5.5.8 (Release date: Thu May 15 15:01:46 2025 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey,
+"STREME: accurate and versatile sequence motif discovery",
+Bioinformatics, Mar. 24, 2021.
+********************************************************************************
+
+
+ALPHABET= ACGT
+
+strands: + -
+
+Background letter frequencies
+A 0.176 C 0.324 G 0.324 T 0.176 
+
+MOTIF 1-CCACTTCCGG STREME-1
+letter-probability matrix: alength= 4 w= 10 nsites= 173 E= 4.4e-005
+ 0.095395 0.523833 0.210175 0.170597
+ 0.115321 0.601010 0.102268 0.181401
+ 0.780783 0.000356 0.218667 0.000194
+ 0.000194 0.861443 0.000356 0.138006
+ 0.033915 0.000356 0.000356 0.965372
+ 0.007827 0.000356 0.000356 0.991460
+ 0.000194 0.999255 0.000356 0.000194
+ 0.000194 0.999255 0.000356 0.000194
+ 0.000194 0.000356 0.976356 0.023094
+ 0.000194 0.063756 0.912910 0.023140
+
+********************************************************************************
+Stopped because maximum number of motifs (1) reached.
+********************************************************************************
+COMMAND:	streme --p /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/GABPA/discovery.fa --dna --minw 10 --maxw 10 --nmotifs 1 --seed 42 --oc /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/GABPA/streme
+********************************************************************************
+CPU:		bars-MacBook-Air.local
+********************************************************************************
+FINALTIME:	0.61 seconds
+********************************************************************************

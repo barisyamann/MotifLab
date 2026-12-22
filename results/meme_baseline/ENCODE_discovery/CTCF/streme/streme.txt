@@ -1,0 +1,56 @@
+********************************************************************************
+STREME - Sensitive, Thorough, Rapid, Enriched Motif Elicitation
+********************************************************************************
+MEME version 5.5.8 (Release date: Thu May 15 15:01:46 2025 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey,
+"STREME: accurate and versatile sequence motif discovery",
+Bioinformatics, Mar. 24, 2021.
+********************************************************************************
+
+
+ALPHABET= ACGT
+
+strands: + -
+
+Background letter frequencies
+A 0.179 C 0.321 G 0.321 T 0.179 
+
+MOTIF 1-CGCCCYCTGSTGGCC STREME-1
+letter-probability matrix: alength= 4 w= 15 nsites= 253 E= 2.7e-012
+ 0.022122 0.651795 0.000204 0.325879
+ 0.026524 0.000204 0.898330 0.074942
+ 0.048532 0.819100 0.004606 0.127762
+ 0.000114 0.995167 0.004606 0.000114
+ 0.189404 0.748655 0.053024 0.008917
+ 0.004515 0.581362 0.000204 0.413919
+ 0.000114 0.999569 0.000204 0.000114
+ 0.030925 0.009007 0.009007 0.951060
+ 0.242212 0.110246 0.581403 0.066139
+ 0.022122 0.339181 0.629780 0.008917
+ 0.110167 0.202699 0.017811 0.669323
+ 0.004515 0.000204 0.995167 0.000114
+ 0.044130 0.044221 0.854313 0.057335
+ 0.101376 0.638607 0.066229 0.193788
+ 0.167401 0.475710 0.189488 0.167401
+
+********************************************************************************
+Stopped because maximum number of motifs (1) reached.
+********************************************************************************
+COMMAND:	streme --p /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/CTCF/discovery.fa --dna --minw 15 --maxw 15 --nmotifs 1 --seed 42 --oc /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/CTCF/streme
+********************************************************************************
+CPU:		bars-MacBook-Air.local
+********************************************************************************
+FINALTIME:	2.97 seconds
+********************************************************************************

@@ -1,0 +1,77 @@
+[
+  {
+    "jaspar_id": "MA0058.4",
+    "base_id": "MA0058",
+    "version": "4",
+    "tf_name": "MAX",
+    "organism": "Homo sapiens",
+    "source_url": "https://jaspar.elixir.no/matrix/MA0058.4/",
+    "pfm_url": "https://jaspar.elixir.no/api/v1/matrix/MA0058.4.jaspar",
+    "motif_length": 6,
+    "consensus": "CACGTG",
+    "pseudocount": 0.5,
+    "retrieved_at": "2026-12-14T12:24:55Z",
+    "collection": "CORE",
+    "family": [
+      "bHLH-ZIP"
+    ],
+    "class": [
+      "Basic helix-loop-helix factors (bHLH)"
+    ],
+    "uniprot_ids": [
+      "P61244"
+    ],
+    "total_ic_bits": 10.8926,
+    "pfm_file": "MA0058.4.jaspar"
+  },
+  {
+    "jaspar_id": "MA0139.2",
+    "base_id": "MA0139",
+    "version": "2",
+    "tf_name": "CTCF",
+    "organism": "Homo sapiens",
+    "source_url": "https://jaspar.elixir.no/matrix/MA0139.2/",
+    "pfm_url": "https://jaspar.elixir.no/api/v1/matrix/MA0139.2.jaspar",
+    "motif_length": 15,
+    "consensus": "GCCACCAGGGGGCGC",
+    "pseudocount": 0.5,
+    "retrieved_at": "2026-12-14T12:24:55Z",
+    "collection": "CORE",
+    "family": [
+      "More than 3 adjacent zinc fingers"
+    ],
+    "class": [
+      "C2H2 zinc finger factors"
+    ],
+    "uniprot_ids": [
+      "P49711"
+    ],
+    "total_ic_bits": 16.0903,
+    "pfm_file": "MA0139.2.jaspar"
+  },
+  {
+    "jaspar_id": "MA0138.2",
+    "base_id": "MA0138",
+    "version": "2",
+    "tf_name": "REST",
+    "organism": "Homo sapiens",
+    "source_url": "https://jaspar.elixir.no/matrix/MA0138.2/",
+    "pfm_url": "https://jaspar.elixir.no/api/v1/matrix/MA0138.2.jaspar",
+    "motif_length": 21,
+    "consensus": "TTCAGCACCATGGACAGCGCC",
+    "pseudocount": 0.5,
+    "retrieved_at": "2026-12-14T12:24:55Z",
+    "collection": "CORE",
+    "family": [
+      "Factors with multiple dispersed zinc fingers"
+    ],
+    "class": [
+      "C2H2 zinc finger factors"
+    ],
+    "uniprot_ids": [
+      "Q13127"
+    ],
+    "total_ic_bits": 23.0585,
+    "pfm_file": "MA0138.2.jaspar"
+  }
+]

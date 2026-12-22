@@ -1,0 +1,75 @@
+{
+  "generation_time_s": 10.21,
+  "D2_BIO_train": {
+    "path": "/Users/baris/Desktop/NodeFlow/MotifLab/data/synthetic_scaled/D2_BIO_train.csv",
+    "split": "train",
+    "seed": 3026,
+    "num_sequences": 10000,
+    "positive_count": 8000,
+    "negative_count": 2000,
+    "strand_counts_positive": {
+      "+": 4004,
+      "-": 3996
+    },
+    "negative_category_counts": {
+      "easy_var_gc": 1000,
+      "hard_dinuc_shuffled": 250,
+      "hard_shuffled_motif": 250,
+      "hard_low_complexity": 250,
+      "hard_mutated_decoy": 250
+    },
+    "screened_out_high_conf_negative_candidates": 6415,
+    "gc_mean": 0.53608,
+    "gc_min": 0.234375,
+    "gc_max": 0.84375,
+    "duplicate_count": 0,
+    "protected_overlap": 0,
+    "sha256": "c7f3f3f0ce101e84bf995044dca116d14d0555239d63962ad0897b1997b33b91",
+    "scientific_note": "Computationally generated negatives (screened against JASPAR PWMs) do not establish biological non-binding."
+  },
+  "D2_BIO_validation_check": {
+    "bad_coords": 0,
+    "bad_slices": 0,
+    "bad_masks": 0,
+    "duplicates": 0,
+    "protected_overlap": 0,
+    "protected_rc_overlap": 0,
+    "passed": true
+  },
+  "val_bio_challenging": {
+    "path": "/Users/baris/Desktop/NodeFlow/MotifLab/data/synthetic_scaled/val_bio_challenging.csv",
+    "split": "val_bio",
+    "seed": 3025,
+    "num_sequences": 450,
+    "positive_count": 360,
+    "negative_count": 90,
+    "strand_counts_positive": {
+      "-": 180,
+      "+": 180
+    },
+    "negative_category_counts": {
+      "easy_var_gc": 45,
+      "hard_mutated_decoy": 12,
+      "hard_low_complexity": 11,
+      "hard_shuffled_motif": 11,
+      "hard_dinuc_shuffled": 11
+    },
+    "screened_out_high_conf_negative_candidates": 262,
+    "gc_mean": 0.529601,
+    "gc_min": 0.28125,
+    "gc_max": 0.765625,
+    "duplicate_count": 0,
+    "protected_overlap": 0,
+    "sha256": "e3abd395e94c82a8172b221fcf8f12c8c20e7e037cfcf1f21673309305394874",
+    "scientific_note": "Computationally generated negatives (screened against JASPAR PWMs) do not establish biological non-binding."
+  },
+  "val_bio_validation_check": {
+    "bad_coords": 0,
+    "bad_slices": 0,
+    "bad_masks": 0,
+    "duplicates": 0,
+    "protected_overlap": 0,
+    "protected_rc_overlap": 0,
+    "passed": true
+  }
+}

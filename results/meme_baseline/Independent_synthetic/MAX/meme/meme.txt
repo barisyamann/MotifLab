@@ -1,0 +1,713 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.8 (Release date: Thu May 15 15:01:46 2025 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/Independent_synthetic/MAX/discovery.fa
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+SYN_TRAIN_01672          1.0000    128  SYN_TRAIN_01293          1.0000    128  
+SYN_TRAIN_00628          1.0000    128  SYN_TRAIN_00288          1.0000    128  
+SYN_TRAIN_01262          1.0000    128  SYN_TRAIN_00487          1.0000    128  
+SYN_TRAIN_00978          1.0000    128  SYN_TRAIN_01075          1.0000    128  
+SYN_TRAIN_00336          1.0000    128  SYN_TRAIN_01945          1.0000    128  
+SYN_TRAIN_01508          1.0000    128  SYN_TRAIN_02069          1.0000    128  
+SYN_TRAIN_00541          1.0000    128  SYN_TRAIN_00189          1.0000    128  
+SYN_TRAIN_00990          1.0000    128  SYN_TRAIN_00614          1.0000    128  
+SYN_TRAIN_01944          1.0000    128  SYN_TRAIN_00577          1.0000    128  
+SYN_TRAIN_00503          1.0000    128  SYN_TRAIN_00731          1.0000    128  
+SYN_TRAIN_01483          1.0000    128  SYN_TRAIN_00035          1.0000    128  
+SYN_TRAIN_01726          1.0000    128  SYN_TRAIN_01883          1.0000    128  
+SYN_TRAIN_00882          1.0000    128  SYN_TRAIN_01308          1.0000    128  
+SYN_TRAIN_00016          1.0000    128  SYN_TRAIN_01107          1.0000    128  
+SYN_TRAIN_00254          1.0000    128  SYN_TRAIN_01635          1.0000    128  
+SYN_TRAIN_01973          1.0000    128  SYN_TRAIN_00280          1.0000    128  
+SYN_TRAIN_00277          1.0000    128  SYN_TRAIN_00511          1.0000    128  
+SYN_TRAIN_01441          1.0000    128  SYN_TRAIN_00849          1.0000    128  
+SYN_TRAIN_01775          1.0000    128  SYN_TRAIN_01388          1.0000    128  
+SYN_TRAIN_00268          1.0000    128  SYN_TRAIN_01982          1.0000    128  
+SYN_TRAIN_01703          1.0000    128  SYN_TRAIN_00094          1.0000    128  
+SYN_TRAIN_00504          1.0000    128  SYN_TRAIN_00451          1.0000    128  
+SYN_TRAIN_01371          1.0000    128  SYN_TRAIN_01808          1.0000    128  
+SYN_TRAIN_01034          1.0000    128  SYN_TRAIN_00259          1.0000    128  
+SYN_TRAIN_00129          1.0000    128  SYN_TRAIN_00301          1.0000    128  
+SYN_TRAIN_00248          1.0000    128  SYN_TRAIN_00009          1.0000    128  
+SYN_TRAIN_02080          1.0000    128  SYN_TRAIN_00832          1.0000    128  
+SYN_TRAIN_00660          1.0000    128  SYN_TRAIN_00574          1.0000    128  
+SYN_TRAIN_02073          1.0000    128  SYN_TRAIN_00271          1.0000    128  
+SYN_TRAIN_01423          1.0000    128  SYN_TRAIN_01965          1.0000    128  
+SYN_TRAIN_01665          1.0000    128  SYN_TRAIN_01853          1.0000    128  
+SYN_TRAIN_00833          1.0000    128  SYN_TRAIN_01219          1.0000    128  
+SYN_TRAIN_01812          1.0000    128  SYN_TRAIN_01051          1.0000    128  
+SYN_TRAIN_01118          1.0000    128  SYN_TRAIN_00279          1.0000    128  
+SYN_TRAIN_01337          1.0000    128  SYN_TRAIN_00264          1.0000    128  
+SYN_TRAIN_00761          1.0000    128  SYN_TRAIN_00443          1.0000    128  
+SYN_TRAIN_00680          1.0000    128  SYN_TRAIN_00950          1.0000    128  
+SYN_TRAIN_01436          1.0000    128  SYN_TRAIN_01779          1.0000    128  
+SYN_TRAIN_00284          1.0000    128  SYN_TRAIN_00026          1.0000    128  
+SYN_TRAIN_00400          1.0000    128  SYN_TRAIN_01822          1.0000    128  
+SYN_TRAIN_01209          1.0000    128  SYN_TRAIN_01047          1.0000    128  
+SYN_TRAIN_00469          1.0000    128  SYN_TRAIN_00355          1.0000    128  
+SYN_TRAIN_02045          1.0000    128  SYN_TRAIN_00402          1.0000    128  
+SYN_TRAIN_01152          1.0000    128  SYN_TRAIN_02042          1.0000    128  
+SYN_TRAIN_00267          1.0000    128  SYN_TRAIN_01479          1.0000    128  
+SYN_TRAIN_00709          1.0000    128  SYN_TRAIN_00557          1.0000    128  
+SYN_TRAIN_00760          1.0000    128  SYN_TRAIN_00345          1.0000    128  
+SYN_TRAIN_00898          1.0000    128  SYN_TRAIN_00262          1.0000    128  
+SYN_TRAIN_01809          1.0000    128  SYN_TRAIN_01233          1.0000    128  
+SYN_TRAIN_01562          1.0000    128  SYN_TRAIN_00242          1.0000    128  
+SYN_TRAIN_02024          1.0000    128  SYN_TRAIN_00222          1.0000    128  
+SYN_TRAIN_00591          1.0000    128  SYN_TRAIN_01485          1.0000    128  
+SYN_TRAIN_00043          1.0000    128  SYN_TRAIN_00981          1.0000    128  
+SYN_TRAIN_00670          1.0000    128  SYN_TRAIN_00297          1.0000    128  
+SYN_TRAIN_00851          1.0000    128  SYN_TRAIN_01329          1.0000    128  
+SYN_TRAIN_00105          1.0000    128  SYN_TRAIN_01497          1.0000    128  
+SYN_TRAIN_01954          1.0000    128  SYN_TRAIN_01706          1.0000    128  
+SYN_TRAIN_00003          1.0000    128  SYN_TRAIN_00037          1.0000    128  
+SYN_TRAIN_01044          1.0000    128  SYN_TRAIN_00067          1.0000    128  
+SYN_TRAIN_01437          1.0000    128  SYN_TRAIN_01267          1.0000    128  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/Independent_synthetic/MAX/discovery.fa -dna -mod oops -nmotifs 1 -w 6 -revcomp -oc /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/Independent_synthetic/MAX/meme -seed 42 
+
+model:  mod=          oops    nmotifs=         1    evt=           inf
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: + -
+width:  minw=            6    maxw=            6
+nsites: minsites=      120    maxsites=      120    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=           15360    N=             120
+sample: seed=           42    hsfrac=          0
+        searchsize=  15360    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.247 C 0.253 G 0.253 T 0.247 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.247 C 0.253 G 0.253 T 0.247 
+Background model order: 0
+********************************************************************************
+
+
+********************************************************************************
+MOTIF CACGTG MEME-1	width =   6  sites = 120  llr = 647  E-value = 3.2e+022
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  1912::
+pos.-specific     C  91911:
+probability       G  :::5:9
+matrix            T  11:29:
+
+         bits    2.0       
+                 1.8       
+                 1.6   * **
+                 1.4  ** **
+Relative         1.2 *** **
+Entropy          1.0 *** **
+(7.8 bits)       0.8 *** **
+                 0.6 *** **
+                 0.4 *** **
+                 0.2 ******
+                 0.0 ------
+
+Multilevel           CACGTG
+consensus                  
+sequence                   
+                           
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value             Site 
+-------------            ------  ----- ---------            ------
+SYN_TRAIN_01267              +     14  2.50e-04 AGCACGCTCA CACGTG TTCGCATGGG
+SYN_TRAIN_00851              +    105  2.50e-04 CCCAAGGGAC CACGTG CACGTAGGTG
+SYN_TRAIN_00591              +     68  2.50e-04 TGGCGAGTAG CACGTG TGTTTCGAGA
+SYN_TRAIN_01562              +     43  2.50e-04 GTAGACTATG CACGTG ATCCTGTTAC
+SYN_TRAIN_01233              +     45  2.50e-04 GGCATGACAC CACGTG GTCCAAATGG
+SYN_TRAIN_00709              +     35  2.50e-04 CGTTATAAGG CACGTG AAAAACGAAG
+SYN_TRAIN_01152              +     84  2.50e-04 AGAAAACTCC CACGTG ATTTATGATT
+SYN_TRAIN_00469              +     48  2.50e-04 GACCCCTCTA CACGTG GAATAATTGC
+SYN_TRAIN_00400              +     80  2.50e-04 GAAGGCGGCT CACGTG CCTTACCTTT
+SYN_TRAIN_01436              +     94  2.50e-04 CCAAGCAGTC CACGTG CTGAAGGAGT
+SYN_TRAIN_01051              +     64  2.50e-04 GCCATCACTA CACGTG ATGGTTGCCC
+SYN_TRAIN_01665              +     32  2.50e-04 GATACTACTC CACGTG AGGATGTCAG
+SYN_TRAIN_00832              +     66  2.50e-04 ACTTATCTCG CACGTG TATTCCAAAG
+SYN_TRAIN_00248              +     61  2.50e-04 TACGGCAATC CACGTG TCCCCATCGA
+SYN_TRAIN_00259              +      8  2.50e-04    CCCCAGA CACGTG TCGACGTCTG
+SYN_TRAIN_01808              +      9  2.50e-04   TCCAGGTT CACGTG CTTCGATATC
+SYN_TRAIN_00451              +     56  2.50e-04 CTTAGTTCGG CACGTG TAAGCATAAG
+SYN_TRAIN_00094              +     22  2.50e-04 AGTTGAATGT CACGTG GTTGACTCTG
+SYN_TRAIN_01703              +     78  2.50e-04 CGTGTTGACG CACGTG CGGGAGCGAT
+SYN_TRAIN_01441              +     55  2.50e-04 CGGGGGGTTT CACGTG CGAGGGTGGG
+SYN_TRAIN_00277              +      2  2.50e-04          T CACGTG CGGCGAAGCT
+SYN_TRAIN_00254              +     45  2.50e-04 CATTCCGTCT CACGTG TACTGAGATA
+SYN_TRAIN_00614              +     59  2.50e-04 CGGGGAGGGA CACGTG ATGTCCGTCG
+SYN_TRAIN_02069              +     49  2.50e-04 ATATGAGATG CACGTG GCGTACACGC
+SYN_TRAIN_01945              +     84  2.50e-04 TTCAGAGTGG CACGTG CGTAGACAAT
+SYN_TRAIN_01075              +     26  2.50e-04 GAATTGTGTA CACGTG GATAGGCCAC
+SYN_TRAIN_01672              +     63  2.50e-04 GATGCGTTGG CACGTG TGGAGAGGGT
+SYN_TRAIN_01329              -     24  4.94e-04 AAATACTCGC CACTTG GCTCTTGAAT
+SYN_TRAIN_00981              -    119  4.94e-04       CCCT CACTTG ATTAGAATCG
+SYN_TRAIN_00222              -     66  4.94e-04 GATTCCGAAA CACTTG CGTCGTCTCA
+SYN_TRAIN_00898              -     80  4.94e-04 TCCCAGAATG CACTTG ATATCCTCGT
+SYN_TRAIN_00345              +     88  4.94e-04 GTAGAAAACG CACTTG GCCTCTGCTC
+SYN_TRAIN_00267              -    106  4.94e-04 CGGAGATGCA CACTTG CATACGGTGA
+SYN_TRAIN_02045              -     33  4.94e-04 CTTCGTGGGG CACTTG TGGCATCTCC
+SYN_TRAIN_00284              -     23  4.94e-04 CATCGCTGCC CACTTG ATCATGCGGG
+SYN_TRAIN_01812              -     24  4.94e-04 TAAGTACTAG CACTTG TTTATGGTCG
+SYN_TRAIN_00271              +    100  4.94e-04 AACGCGCGTA CACTTG GCCGTCGACT
+SYN_TRAIN_00574              -     19  4.94e-04 AGTACGGATA CACTTG TTGTGTTCAA
+SYN_TRAIN_02080              -     95  4.94e-04 AGTAGTGCGA CACTTG CATTTCAGGA
+SYN_TRAIN_00009              +     16  4.94e-04 CATCCCAGCT CACTTG ATTCGGACTA
+SYN_TRAIN_01388              -     59  4.94e-04 TGTGATAAAC CACTTG AGTCTCCATC
+SYN_TRAIN_01107              -     34  4.94e-04 ACGAGTACGG CACTTG CTATGACGTT
+SYN_TRAIN_01308              +    108  4.94e-04 CTGGAAATAT CACTTG GCTGACGTTC
+SYN_TRAIN_01508              -    120  4.94e-04        TGG CACTTG ATAAATATAG
+SYN_TRAIN_00978              +     71  4.94e-04 AGTTCTATGG CACTTG GGTTCGGGAC
+SYN_TRAIN_00297              +     52  7.38e-04 AGTGGCCGAA CACATG ACAAATGGAC
+SYN_TRAIN_00043              +    105  7.38e-04 GAGCCGTTAA CACATG AGTCAGACTA
+SYN_TRAIN_01485              -     21  7.38e-04 CATGTAAGAC CACATG AAAGAGGGTT
+SYN_TRAIN_00242              +     30  7.38e-04 TAACTGAGTC CACATG GAGAACTTCC
+SYN_TRAIN_00026              -    121  7.38e-04         CG CACATG ATATATAGAG
+SYN_TRAIN_01779              -     61  7.38e-04 CGTCACCCAG CACATG ACGAAGCAAG
+SYN_TRAIN_01118              -    107  7.38e-04 GTTGGGAACA CACATG CCCCAGGCTA
+SYN_TRAIN_00016              +     79  7.38e-04 CTAGGTGCTT CACATG CTTTCTAGCT
+SYN_TRAIN_00882              -     15  7.38e-04 ACGCAGAGAG CACATG CAGTAAGCAT
+SYN_TRAIN_00731              +     76  7.38e-04 AGCTAGGCCA CACATG TTGGCTGGCG
+SYN_TRAIN_00990              +     47  7.38e-04 GCGTCACCAC CACATG AGGGGTTAGC
+SYN_TRAIN_00541              +     13  7.38e-04 GGGGGTCTCA CACATG AGTACTATTC
+SYN_TRAIN_01293              +     30  7.38e-04 GGGCTGGTTT CACATG GATGGGAGAG
+SYN_TRAIN_01044              +      7  9.88e-04     AATCAT CACCTG TGCACAACTA
+SYN_TRAIN_01706              -     59  9.88e-04 TGTGGGCTGC CACCTG CGCCCGAGAG
+SYN_TRAIN_00760              +     69  9.88e-04 ATGCAGTCAA CACCTG TCCGATTTTC
+SYN_TRAIN_01479              +      6  9.88e-04      CCCGG CACCTG CTCCAACACA
+SYN_TRAIN_02042              -     73  9.88e-04 CGATTTCTTC CACCTG TCCATATCCG
+SYN_TRAIN_00402              -     98  9.88e-04 AATCAACACG CACCTG AACGTTTGTA
+SYN_TRAIN_00355              -     17  9.88e-04 CGAACGGCTA CACCTG TCGTGTCGCA
+SYN_TRAIN_01209              -      7  9.88e-04 ACCTAACGAG CACCTG GATTAG    
+SYN_TRAIN_01965              +     62  9.88e-04 CGATCCCAGA CACCTG AGCCAGACTA
+SYN_TRAIN_00301              +    111  9.88e-04 GAGAGAGCGG CACCTG GTGCCTCCGA
+SYN_TRAIN_01034              -     83  9.88e-04 CGCGAAATTC CACCTG GTCATAAATC
+SYN_TRAIN_00487              +      7  9.88e-04     CTAGTG CACCTG TACGTTCGGC
+SYN_TRAIN_01437              -     97  1.23e-03 CAGTGATATC AACGTG CTTTCCTATC
+SYN_TRAIN_00003              +     58  1.23e-03 GTCATAAGGC AACGTG CAAGCACGAA
+SYN_TRAIN_00105              +    110  1.23e-03 TCCGTTCGCT AACGTG GTGCGGACAG
+SYN_TRAIN_01047              +     19  1.23e-03 TTTCCTCGAC AACGTG TATACCTACA
+SYN_TRAIN_00761              +     11  1.23e-03 ATGCACGAAC AACGTG TTGGTCCACA
+SYN_TRAIN_00849              +     14  1.23e-03 CGCGAGGGGC AACGTG AAGCTTTCCG
+SYN_TRAIN_02024              +     47  1.98e-03 TAGGCCTTGA TACGTG GGCTCAATCT
+SYN_TRAIN_01822              +     78  1.98e-03 ATTTCGGCTC TACGTG TCGAACGGAT
+SYN_TRAIN_00264              -     82  1.98e-03 CCTAGAAGAT CACGCG TGTTTCTCGG
+SYN_TRAIN_01219              +     72  1.98e-03 AGTAAAGCAG CACGCG CTTGCCCAAC
+SYN_TRAIN_01423              +     82  1.98e-03 AAAAGAACGG TACGTG ATGGGCATTA
+SYN_TRAIN_00129              -     64  1.98e-03 ACGTTGCGAC CACGCG AAGACGTAAT
+SYN_TRAIN_01973              -     39  1.98e-03 GCAGTCACGA TACGTG CCTGAATTGA
+SYN_TRAIN_01726              -    113  1.98e-03 AATGGCCGCG TACGTG TGGAAACATT
+SYN_TRAIN_00189              +     82  1.98e-03 GGGTGAATAG TACGTG GGAACGGTAC
+SYN_TRAIN_00336              -     77  1.98e-03 TGTCTCGGTG CACGCG GTTTCAAAAT
+SYN_TRAIN_00628              -     45  1.98e-03 GTACGCGTCG CACGCG ACTTACAACT
+SYN_TRAIN_00670              -     20  2.23e-03 TCCGGAGACC CTCGTG ATTCGCTTGC
+SYN_TRAIN_01337              +     84  2.23e-03 GGGTCCTCTG CTCGTG GCTACAGCGG
+SYN_TRAIN_00268              +     12  2.23e-03 ATCGTAGTTA CTCGTG CCTAGTGATA
+SYN_TRAIN_00503              -     24  2.23e-03 ATCTGTTTTG CTCGTG CGCATCTGTT
+SYN_TRAIN_01944              +     29  2.23e-03 ATCGCTCTGT CTCGTG GATCAGGACG
+SYN_TRAIN_01954              +     81  2.48e-03 GCCTAGATAG CCCGTG TGGTGCTTCA
+SYN_TRAIN_00950              +     62  2.48e-03 GTCTATATCA CCCGTG AGCTGCGCAA
+SYN_TRAIN_01982              -     28  2.48e-03 GCGTAACTAA CCCGTG ATGCGGGTGG
+SYN_TRAIN_00511              +     93  2.48e-03 CATTTCATCC CCCGTG AGGAGCCTCT
+SYN_TRAIN_01635              +      2  2.48e-03          A CCCGTG GATTGATACT
+SYN_TRAIN_00035              -     86  2.48e-03 ACTCTGGAGG CCCGTG GTTCCAGGAA
+SYN_TRAIN_00037              -     24  2.73e-03 TCCTTGCGGT CACGTC CATCTCCATA
+SYN_TRAIN_00279              -     46  2.73e-03 TGAGCTTGAG CACGTC AGTCAAGAGC
+SYN_TRAIN_00833              +     52  2.73e-03 AACTGCAAGT CACGTC TGAAGCACGA
+SYN_TRAIN_01371              -     34  2.73e-03 CATACCATTA CACGTC TTACGAGATA
+SYN_TRAIN_00577              -     97  2.73e-03 AGGGATGGCC CACGTC GGTAGTAAAT
+SYN_TRAIN_01883              -      1  2.97e-03 GTCCTAAACC AACTTG           
+SYN_TRAIN_00067              +    121  4.18e-03 GATCAATAGA CAATTG GT        
+SYN_TRAIN_02073              +     93  4.18e-03 CTGGATTGAG AACATG GTCTGAGGGC
+SYN_TRAIN_01775              +     12  4.18e-03 GCACGGTAGC AACATG TAGGTCGGAT
+SYN_TRAIN_00280              -     17  4.18e-03 TTGGAACAAG CACTCG TATGACATCG
+SYN_TRAIN_01262              +     75  4.18e-03 TTACGAGCAA CACTCG CATGCAGCCC
+SYN_TRAIN_01853              -     21  5.39e-03 TATGGTAAGA CAAATG GATTTTGGGC
+SYN_TRAIN_00660              -     26  5.39e-03 TGCGACTCGT CAAATG TACAGGATGG
+SYN_TRAIN_00262              +     80  6.39e-03 CACGGAGCAA CAACTG TATAAACAGT
+SYN_TRAIN_00557              +     95  6.39e-03 GAGCAAATCT CAACTG GCCGGAGCAC
+SYN_TRAIN_00288              -     67  6.39e-03 ATCTTGTCCA CAACTG AAAAAAGCCT
+SYN_TRAIN_01809              +    116  8.86e-03 CGCTCTCGAG CACATT GCCCAGT   
+SYN_TRAIN_00504              +     75  9.10e-03 GCTAAGAGCC CACCTT CACCCGCCAT
+SYN_TRAIN_00680              +     48  1.06e-02 AGTTTATTAG CAAGCG AAACGCCTGG
+SYN_TRAIN_00443              -     56  1.06e-02 CACGAATCAT TAAGTG GCCACATCGT
+SYN_TRAIN_01483              -    122  1.43e-02          G CGCCTG TAAGATGAGG
+SYN_TRAIN_01497              +     29  2.04e-02 CGATTGCGAG CTCGTT AGTCATTAAA
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+SYN_TRAIN_01267                   0.00025  13_[+1]_109
+SYN_TRAIN_00851                   0.00025  104_[+1]_18
+SYN_TRAIN_00591                   0.00025  67_[+1]_55
+SYN_TRAIN_01562                   0.00025  42_[+1]_80
+SYN_TRAIN_01233                   0.00025  44_[+1]_78
+SYN_TRAIN_00709                   0.00025  34_[+1]_88
+SYN_TRAIN_01152                   0.00025  83_[+1]_39
+SYN_TRAIN_00469                   0.00025  47_[+1]_75
+SYN_TRAIN_00400                   0.00025  79_[+1]_43
+SYN_TRAIN_01436                   0.00025  93_[+1]_29
+SYN_TRAIN_01051                   0.00025  63_[+1]_59
+SYN_TRAIN_01665                   0.00025  31_[+1]_91
+SYN_TRAIN_00832                   0.00025  65_[+1]_57
+SYN_TRAIN_00248                   0.00025  60_[+1]_62
+SYN_TRAIN_00259                   0.00025  7_[+1]_115
+SYN_TRAIN_01808                   0.00025  8_[+1]_114
+SYN_TRAIN_00451                   0.00025  55_[+1]_67
+SYN_TRAIN_00094                   0.00025  21_[+1]_101
+SYN_TRAIN_01703                   0.00025  77_[+1]_45
+SYN_TRAIN_01441                   0.00025  54_[+1]_68
+SYN_TRAIN_00277                   0.00025  1_[+1]_121
+SYN_TRAIN_00254                   0.00025  44_[+1]_78
+SYN_TRAIN_00614                   0.00025  58_[+1]_64
+SYN_TRAIN_02069                   0.00025  48_[+1]_74
+SYN_TRAIN_01945                   0.00025  83_[+1]_39
+SYN_TRAIN_01075                   0.00025  25_[+1]_97
+SYN_TRAIN_01672                   0.00025  62_[+1]_60
+SYN_TRAIN_01329                   0.00049  23_[-1]_99
+SYN_TRAIN_00981                   0.00049  118_[-1]_4
+SYN_TRAIN_00222                   0.00049  65_[-1]_57
+SYN_TRAIN_00898                   0.00049  79_[-1]_43
+SYN_TRAIN_00345                   0.00049  87_[+1]_35
+SYN_TRAIN_00267                   0.00049  105_[-1]_17
+SYN_TRAIN_02045                   0.00049  32_[-1]_90
+SYN_TRAIN_00284                   0.00049  22_[-1]_100
+SYN_TRAIN_01812                   0.00049  23_[-1]_99
+SYN_TRAIN_00271                   0.00049  99_[+1]_23
+SYN_TRAIN_00574                   0.00049  18_[-1]_104
+SYN_TRAIN_02080                   0.00049  94_[-1]_28
+SYN_TRAIN_00009                   0.00049  15_[+1]_107
+SYN_TRAIN_01388                   0.00049  58_[-1]_64
+SYN_TRAIN_01107                   0.00049  33_[-1]_89
+SYN_TRAIN_01308                   0.00049  107_[+1]_15
+SYN_TRAIN_01508                   0.00049  119_[-1]_3
+SYN_TRAIN_00978                   0.00049  70_[+1]_52
+SYN_TRAIN_00297                   0.00074  51_[+1]_71
+SYN_TRAIN_00043                   0.00074  104_[+1]_18
+SYN_TRAIN_01485                   0.00074  20_[-1]_102
+SYN_TRAIN_00242                   0.00074  29_[+1]_93
+SYN_TRAIN_00026                   0.00074  120_[-1]_2
+SYN_TRAIN_01779                   0.00074  60_[-1]_62
+SYN_TRAIN_01118                   0.00074  106_[-1]_16
+SYN_TRAIN_00016                   0.00074  78_[+1]_44
+SYN_TRAIN_00882                   0.00074  14_[-1]_108
+SYN_TRAIN_00731                   0.00074  75_[+1]_47
+SYN_TRAIN_00990                   0.00074  46_[+1]_76
+SYN_TRAIN_00541                   0.00074  12_[+1]_110
+SYN_TRAIN_01293                   0.00074  29_[+1]_93
+SYN_TRAIN_01044                   0.00099  6_[+1]_116
+SYN_TRAIN_01706                   0.00099  58_[-1]_64
+SYN_TRAIN_00760                   0.00099  68_[+1]_54
+SYN_TRAIN_01479                   0.00099  5_[+1]_117
+SYN_TRAIN_02042                   0.00099  72_[-1]_50
+SYN_TRAIN_00402                   0.00099  97_[-1]_25
+SYN_TRAIN_00355                   0.00099  16_[-1]_106
+SYN_TRAIN_01209                   0.00099  6_[-1]_116
+SYN_TRAIN_01965                   0.00099  61_[+1]_61
+SYN_TRAIN_00301                   0.00099  110_[+1]_12
+SYN_TRAIN_01034                   0.00099  82_[-1]_40
+SYN_TRAIN_00487                   0.00099  6_[+1]_116
+SYN_TRAIN_01437                    0.0012  96_[-1]_26
+SYN_TRAIN_00003                    0.0012  57_[+1]_65
+SYN_TRAIN_00105                    0.0012  109_[+1]_13
+SYN_TRAIN_01047                    0.0012  18_[+1]_104
+SYN_TRAIN_00761                    0.0012  10_[+1]_112
+SYN_TRAIN_00849                    0.0012  13_[+1]_109
+SYN_TRAIN_02024                     0.002  46_[+1]_76
+SYN_TRAIN_01822                     0.002  77_[+1]_45
+SYN_TRAIN_00264                     0.002  81_[-1]_41
+SYN_TRAIN_01219                     0.002  71_[+1]_51
+SYN_TRAIN_01423                     0.002  81_[+1]_41
+SYN_TRAIN_00129                     0.002  63_[-1]_59
+SYN_TRAIN_01973                     0.002  38_[-1]_84
+SYN_TRAIN_01726                     0.002  112_[-1]_10
+SYN_TRAIN_00189                     0.002  81_[+1]_41
+SYN_TRAIN_00336                     0.002  76_[-1]_46
+SYN_TRAIN_00628                     0.002  44_[-1]_78
+SYN_TRAIN_00670                    0.0022  19_[-1]_103
+SYN_TRAIN_01337                    0.0022  83_[+1]_39
+SYN_TRAIN_00268                    0.0022  11_[+1]_111
+SYN_TRAIN_00503                    0.0022  23_[-1]_99
+SYN_TRAIN_01944                    0.0022  28_[+1]_94
+SYN_TRAIN_01954                    0.0025  80_[+1]_42
+SYN_TRAIN_00950                    0.0025  61_[+1]_61
+SYN_TRAIN_01982                    0.0025  27_[-1]_95
+SYN_TRAIN_00511                    0.0025  92_[+1]_30
+SYN_TRAIN_01635                    0.0025  1_[+1]_121
+SYN_TRAIN_00035                    0.0025  85_[-1]_37
+SYN_TRAIN_00037                    0.0027  23_[-1]_99
+SYN_TRAIN_00279                    0.0027  45_[-1]_77
+SYN_TRAIN_00833                    0.0027  51_[+1]_71
+SYN_TRAIN_01371                    0.0027  33_[-1]_89
+SYN_TRAIN_00577                    0.0027  96_[-1]_26
+SYN_TRAIN_01883                     0.003  [-1]_122
+SYN_TRAIN_00067                    0.0042  120_[+1]_2
+SYN_TRAIN_02073                    0.0042  92_[+1]_30
+SYN_TRAIN_01775                    0.0042  11_[+1]_111
+SYN_TRAIN_00280                    0.0042  16_[-1]_106
+SYN_TRAIN_01262                    0.0042  74_[+1]_48
+SYN_TRAIN_01853                    0.0054  20_[-1]_102
+SYN_TRAIN_00660                    0.0054  25_[-1]_97
+SYN_TRAIN_00262                    0.0064  79_[+1]_43
+SYN_TRAIN_00557                    0.0064  94_[+1]_28
+SYN_TRAIN_00288                    0.0064  66_[-1]_56
+SYN_TRAIN_01809                    0.0089  115_[+1]_7
+SYN_TRAIN_00504                    0.0091  74_[+1]_48
+SYN_TRAIN_00680                     0.011  47_[+1]_75
+SYN_TRAIN_00443                     0.011  55_[-1]_67
+SYN_TRAIN_01483                     0.014  121_[-1]_1
+SYN_TRAIN_01497                      0.02  28_[+1]_94
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF CACGTG width=6 seqs=120
+SYN_TRAIN_01267          (   14) CACGTG  1 
+SYN_TRAIN_00851          (  105) CACGTG  1 
+SYN_TRAIN_00591          (   68) CACGTG  1 
+SYN_TRAIN_01562          (   43) CACGTG  1 
+SYN_TRAIN_01233          (   45) CACGTG  1 
+SYN_TRAIN_00709          (   35) CACGTG  1 
+SYN_TRAIN_01152          (   84) CACGTG  1 
+SYN_TRAIN_00469          (   48) CACGTG  1 
+SYN_TRAIN_00400          (   80) CACGTG  1 
+SYN_TRAIN_01436          (   94) CACGTG  1 
+SYN_TRAIN_01051          (   64) CACGTG  1 
+SYN_TRAIN_01665          (   32) CACGTG  1 
+SYN_TRAIN_00832          (   66) CACGTG  1 
+SYN_TRAIN_00248          (   61) CACGTG  1 
+SYN_TRAIN_00259          (    8) CACGTG  1 
+SYN_TRAIN_01808          (    9) CACGTG  1 
+SYN_TRAIN_00451          (   56) CACGTG  1 
+SYN_TRAIN_00094          (   22) CACGTG  1 
+SYN_TRAIN_01703          (   78) CACGTG  1 
+SYN_TRAIN_01441          (   55) CACGTG  1 
+SYN_TRAIN_00277          (    2) CACGTG  1 
+SYN_TRAIN_00254          (   45) CACGTG  1 
+SYN_TRAIN_00614          (   59) CACGTG  1 
+SYN_TRAIN_02069          (   49) CACGTG  1 
+SYN_TRAIN_01945          (   84) CACGTG  1 
+SYN_TRAIN_01075          (   26) CACGTG  1 
+SYN_TRAIN_01672          (   63) CACGTG  1 
+SYN_TRAIN_01329          (   24) CACTTG  1 
+SYN_TRAIN_00981          (  119) CACTTG  1 
+SYN_TRAIN_00222          (   66) CACTTG  1 
+SYN_TRAIN_00898          (   80) CACTTG  1 
+SYN_TRAIN_00345          (   88) CACTTG  1 
+SYN_TRAIN_00267          (  106) CACTTG  1 
+SYN_TRAIN_02045          (   33) CACTTG  1 
+SYN_TRAIN_00284          (   23) CACTTG  1 
+SYN_TRAIN_01812          (   24) CACTTG  1 
+SYN_TRAIN_00271          (  100) CACTTG  1 
+SYN_TRAIN_00574          (   19) CACTTG  1 
+SYN_TRAIN_02080          (   95) CACTTG  1 
+SYN_TRAIN_00009          (   16) CACTTG  1 
+SYN_TRAIN_01388          (   59) CACTTG  1 
+SYN_TRAIN_01107          (   34) CACTTG  1 
+SYN_TRAIN_01308          (  108) CACTTG  1 
+SYN_TRAIN_01508          (  120) CACTTG  1 
+SYN_TRAIN_00978          (   71) CACTTG  1 
+SYN_TRAIN_00297          (   52) CACATG  1 
+SYN_TRAIN_00043          (  105) CACATG  1 
+SYN_TRAIN_01485          (   21) CACATG  1 
+SYN_TRAIN_00242          (   30) CACATG  1 
+SYN_TRAIN_00026          (  121) CACATG  1 
+SYN_TRAIN_01779          (   61) CACATG  1 
+SYN_TRAIN_01118          (  107) CACATG  1 
+SYN_TRAIN_00016          (   79) CACATG  1 
+SYN_TRAIN_00882          (   15) CACATG  1 
+SYN_TRAIN_00731          (   76) CACATG  1 
+SYN_TRAIN_00990          (   47) CACATG  1 
+SYN_TRAIN_00541          (   13) CACATG  1 
+SYN_TRAIN_01293          (   30) CACATG  1 
+SYN_TRAIN_01044          (    7) CACCTG  1 
+SYN_TRAIN_01706          (   59) CACCTG  1 
+SYN_TRAIN_00760          (   69) CACCTG  1 
+SYN_TRAIN_01479          (    6) CACCTG  1 
+SYN_TRAIN_02042          (   73) CACCTG  1 
+SYN_TRAIN_00402          (   98) CACCTG  1 
+SYN_TRAIN_00355          (   17) CACCTG  1 
+SYN_TRAIN_01209          (    7) CACCTG  1 
+SYN_TRAIN_01965          (   62) CACCTG  1 
+SYN_TRAIN_00301          (  111) CACCTG  1 
+SYN_TRAIN_01034          (   83) CACCTG  1 
+SYN_TRAIN_00487          (    7) CACCTG  1 
+SYN_TRAIN_01437          (   97) AACGTG  1 
+SYN_TRAIN_00003          (   58) AACGTG  1 
+SYN_TRAIN_00105          (  110) AACGTG  1 
+SYN_TRAIN_01047          (   19) AACGTG  1 
+SYN_TRAIN_00761          (   11) AACGTG  1 
+SYN_TRAIN_00849          (   14) AACGTG  1 
+SYN_TRAIN_02024          (   47) TACGTG  1 
+SYN_TRAIN_01822          (   78) TACGTG  1 
+SYN_TRAIN_00264          (   82) CACGCG  1 
+SYN_TRAIN_01219          (   72) CACGCG  1 
+SYN_TRAIN_01423          (   82) TACGTG  1 
+SYN_TRAIN_00129          (   64) CACGCG  1 
+SYN_TRAIN_01973          (   39) TACGTG  1 
+SYN_TRAIN_01726          (  113) TACGTG  1 
+SYN_TRAIN_00189          (   82) TACGTG  1 
+SYN_TRAIN_00336          (   77) CACGCG  1 
+SYN_TRAIN_00628          (   45) CACGCG  1 
+SYN_TRAIN_00670          (   20) CTCGTG  1 
+SYN_TRAIN_01337          (   84) CTCGTG  1 
+SYN_TRAIN_00268          (   12) CTCGTG  1 
+SYN_TRAIN_00503          (   24) CTCGTG  1 
+SYN_TRAIN_01944          (   29) CTCGTG  1 
+SYN_TRAIN_01954          (   81) CCCGTG  1 
+SYN_TRAIN_00950          (   62) CCCGTG  1 
+SYN_TRAIN_01982          (   28) CCCGTG  1 
+SYN_TRAIN_00511          (   93) CCCGTG  1 
+SYN_TRAIN_01635          (    2) CCCGTG  1 
+SYN_TRAIN_00035          (   86) CCCGTG  1 
+SYN_TRAIN_00037          (   24) CACGTC  1 
+SYN_TRAIN_00279          (   46) CACGTC  1 
+SYN_TRAIN_00833          (   52) CACGTC  1 
+SYN_TRAIN_01371          (   34) CACGTC  1 
+SYN_TRAIN_00577          (   97) CACGTC  1 
+SYN_TRAIN_01883          (    1) AACTTG  1 
+SYN_TRAIN_00067          (  121) CAATTG  1 
+SYN_TRAIN_02073          (   93) AACATG  1 
+SYN_TRAIN_01775          (   12) AACATG  1 
+SYN_TRAIN_00280          (   17) CACTCG  1 
+SYN_TRAIN_01262          (   75) CACTCG  1 
+SYN_TRAIN_01853          (   21) CAAATG  1 
+SYN_TRAIN_00660          (   26) CAAATG  1 
+SYN_TRAIN_00262          (   80) CAACTG  1 
+SYN_TRAIN_00557          (   95) CAACTG  1 
+SYN_TRAIN_00288          (   67) CAACTG  1 
+SYN_TRAIN_01809          (  116) CACATT  1 
+SYN_TRAIN_00504          (   75) CACCTT  1 
+SYN_TRAIN_00680          (   48) CAAGCG  1 
+SYN_TRAIN_00443          (   56) TAAGTG  1 
+SYN_TRAIN_01483          (  122) CGCCTG  1 
+SYN_TRAIN_01497          (   29) CTCGTT  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 6 n= 14760 bayes= 6.93074 E= 3.2e+022 
+  -172    178  -1355   -208 
+   185   -234   -492   -230 
+  -189    188  -1355  -1355 
+   -72    -84    105    -43 
+ -1355   -192  -1355    192 
+ -1355   -260    188   -330 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 6 nsites= 120 E= 3.2e+022 
+ 0.075000  0.866667  0.000000  0.058333 
+ 0.891667  0.050000  0.008333  0.050000 
+ 0.066667  0.933333  0.000000  0.000000 
+ 0.150000  0.141667  0.525000  0.183333 
+ 0.000000  0.066667  0.000000  0.933333 
+ 0.000000  0.041667  0.933333  0.025000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 regular expression
+--------------------------------------------------------------------------------
+CACGTG
+--------------------------------------------------------------------------------
+
+
+
+
+Time  1.75 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+SYN_TRAIN_01672                  5.96e-02  128
+SYN_TRAIN_01293                  1.66e-01  128
+SYN_TRAIN_00628                  3.85e-01  128
+SYN_TRAIN_00288                  6.64e-01  128
+SYN_TRAIN_01262                  6.43e-01  128
+SYN_TRAIN_00487                  2.16e-01  128
+SYN_TRAIN_00978                  1.14e-01  128
+SYN_TRAIN_01075                  5.96e-02  128
+SYN_TRAIN_00336                  3.85e-01  128
+SYN_TRAIN_01945                  5.96e-02  128
+SYN_TRAIN_01508                  1.14e-01  128
+SYN_TRAIN_02069                  5.96e-02  128
+SYN_TRAIN_00541                  1.66e-01  128
+SYN_TRAIN_00189                  3.85e-01  128
+SYN_TRAIN_00990                  1.66e-01  128
+SYN_TRAIN_00614                  5.96e-02  128
+SYN_TRAIN_01944                  4.22e-01  128
+SYN_TRAIN_00577                  4.90e-01  128
+SYN_TRAIN_00503                  4.22e-01  128
+SYN_TRAIN_00731                  1.66e-01  128
+SYN_TRAIN_01483                  9.27e-01  128
+SYN_TRAIN_00035                  4.57e-01  128
+SYN_TRAIN_01726                  3.85e-01  128
+SYN_TRAIN_01883                  5.19e-01  128
+SYN_TRAIN_00882                  1.66e-01  128
+SYN_TRAIN_01308                  1.14e-01  128
+SYN_TRAIN_00016                  1.66e-01  128
+SYN_TRAIN_01107                  1.14e-01  128
+SYN_TRAIN_00254                  5.96e-02  128
+SYN_TRAIN_01635                  4.57e-01  128
+SYN_TRAIN_01973                  3.85e-01  128
+SYN_TRAIN_00280                  6.43e-01  128
+SYN_TRAIN_00277                  5.96e-02  128
+SYN_TRAIN_00511                  4.57e-01  128
+SYN_TRAIN_01441                  5.96e-02  128
+SYN_TRAIN_00849                  2.62e-01  128
+SYN_TRAIN_01775                  6.43e-01  128
+SYN_TRAIN_01388                  1.14e-01  128
+SYN_TRAIN_00268                  4.22e-01  128
+SYN_TRAIN_01982                  4.57e-01  128
+SYN_TRAIN_01703                  5.96e-02  128
+SYN_TRAIN_00094                  5.96e-02  128
+SYN_TRAIN_00504                  7.36e-01  128
+SYN_TRAIN_00451                  5.96e-02  128
+SYN_TRAIN_01371                  4.90e-01  128
+SYN_TRAIN_01808                  5.96e-02  128
+SYN_TRAIN_01034                  2.16e-01  128
+SYN_TRAIN_00259                  5.96e-02  128
+SYN_TRAIN_00129                  3.85e-01  128
+SYN_TRAIN_00301                  2.16e-01  128
+SYN_TRAIN_00248                  5.96e-02  128
+SYN_TRAIN_00009                  1.14e-01  128
+SYN_TRAIN_02080                  1.14e-01  128
+SYN_TRAIN_00832                  5.96e-02  128
+SYN_TRAIN_00660                  6.43e-01  128
+SYN_TRAIN_00574                  1.14e-01  128
+SYN_TRAIN_02073                  6.43e-01  128
+SYN_TRAIN_00271                  1.14e-01  128
+SYN_TRAIN_01423                  3.85e-01  128
+SYN_TRAIN_01965                  2.16e-01  128
+SYN_TRAIN_01665                  5.96e-02  128
+SYN_TRAIN_01853                  7.36e-01  128
+SYN_TRAIN_00833                  4.90e-01  128
+SYN_TRAIN_01219                  3.85e-01  128
+SYN_TRAIN_01812                  1.14e-01  128
+SYN_TRAIN_01051                  5.96e-02  128
+SYN_TRAIN_01118                  1.66e-01  128
+SYN_TRAIN_00279                  4.90e-01  128
+SYN_TRAIN_01337                  4.22e-01  128
+SYN_TRAIN_00264                  3.85e-01  128
+SYN_TRAIN_00761                  2.62e-01  128
+SYN_TRAIN_00443                  8.17e-01  128
+SYN_TRAIN_00680                  8.57e-01  128
+SYN_TRAIN_00950                  4.57e-01  128
+SYN_TRAIN_01436                  5.96e-02  128
+SYN_TRAIN_01779                  1.66e-01  128
+SYN_TRAIN_00284                  1.14e-01  128
+SYN_TRAIN_00026                  1.66e-01  128
+SYN_TRAIN_00400                  5.96e-02  128
+SYN_TRAIN_01822                  3.85e-01  128
+SYN_TRAIN_01209                  2.16e-01  128
+SYN_TRAIN_01047                  2.62e-01  128
+SYN_TRAIN_00469                  5.96e-02  128
+SYN_TRAIN_00355                  2.16e-01  128
+SYN_TRAIN_02045                  1.14e-01  128
+SYN_TRAIN_00402                  2.16e-01  128
+SYN_TRAIN_01152                  5.96e-02  128
+SYN_TRAIN_02042                  1.66e-01  128
+SYN_TRAIN_00267                  1.14e-01  128
+SYN_TRAIN_01479                  2.16e-01  128
+SYN_TRAIN_00709                  5.96e-02  128
+SYN_TRAIN_00557                  7.93e-01  128
+SYN_TRAIN_00760                  2.16e-01  128
+SYN_TRAIN_00345                  1.14e-01  128
+SYN_TRAIN_00898                  1.14e-01  128
+SYN_TRAIN_00262                  7.93e-01  128
+SYN_TRAIN_01809                  7.93e-01  128
+SYN_TRAIN_01233                  5.96e-02  128
+SYN_TRAIN_01562                  5.96e-02  128
+SYN_TRAIN_00242                  1.66e-01  128
+SYN_TRAIN_02024                  3.85e-01  128
+SYN_TRAIN_00222                  1.14e-01  128
+SYN_TRAIN_00591                  5.96e-02  128
+SYN_TRAIN_01485                  1.66e-01  128
+SYN_TRAIN_00043                  1.66e-01  128
+SYN_TRAIN_00981                  1.14e-01  128
+SYN_TRAIN_00670                  4.22e-01  128
+SYN_TRAIN_00297                  1.66e-01  128
+SYN_TRAIN_00851                  5.96e-02  128
+SYN_TRAIN_01329                  1.14e-01  128
+SYN_TRAIN_00105                  2.62e-01  128
+SYN_TRAIN_01497                  8.66e-01  128
+SYN_TRAIN_01954                  4.57e-01  128
+SYN_TRAIN_01706                  2.16e-01  128
+SYN_TRAIN_00003                  2.62e-01  128
+SYN_TRAIN_00037                  4.90e-01  128
+SYN_TRAIN_01044                  2.16e-01  128
+SYN_TRAIN_00067                  6.43e-01  128
+SYN_TRAIN_01437                  2.62e-01  128
+SYN_TRAIN_01267                  5.96e-02  128
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because requested number of motifs (1) found.
+********************************************************************************
+
+CPU: bars-MacBook-Air.local
+
+********************************************************************************

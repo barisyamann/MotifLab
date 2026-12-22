@@ -1,0 +1,137 @@
+{
+  "status": "PASSED",
+  "errors": [],
+  "jaspar": {
+    "profile_count": 3,
+    "profiles": [
+      {
+        "jaspar_id": "MA0058.4",
+        "tf_name": "MAX",
+        "motif_length": 6,
+        "consensus": "CACGTG",
+        "organism": "Homo sapiens",
+        "source_url": "https://jaspar.elixir.no/matrix/MA0058.4/"
+      },
+      {
+        "jaspar_id": "MA0139.2",
+        "tf_name": "CTCF",
+        "motif_length": 15,
+        "consensus": "GCCACCAGGGGGCGC",
+        "organism": "Homo sapiens",
+        "source_url": "https://jaspar.elixir.no/matrix/MA0139.2/"
+      },
+      {
+        "jaspar_id": "MA0138.2",
+        "tf_name": "REST",
+        "motif_length": 21,
+        "consensus": "TTCAGCACCATGGACAGCGCC",
+        "organism": "Homo sapiens",
+        "source_url": "https://jaspar.elixir.no/matrix/MA0138.2/"
+      }
+    ]
+  },
+  "synthetic": {
+    "total_sequences": 3000,
+    "split_counts": {
+      "train": 2100,
+      "val": 450,
+      "test": 450
+    },
+    "positive_count": 2400,
+    "negative_count": 600,
+    "positive_ratio": 0.8,
+    "per_split_positive_ratio": {
+      "test": 0.8,
+      "train": 0.8,
+      "val": 0.8
+    },
+    "tf_counts_positive": {
+      "REST": 800,
+      "CTCF": 800,
+      "MAX": 800
+    },
+    "tf_by_split_positive": {
+      "test": {
+        "MAX": 120,
+        "REST": 120,
+        "CTCF": 120
+      },
+      "train": {
+        "REST": 560,
+        "CTCF": 560,
+        "MAX": 560
+      },
+      "val": {
+        "REST": 120,
+        "MAX": 120,
+        "CTCF": 120
+      }
+    },
+    "mutation_rate_counts_positive": {
+      "0.0": 600,
+      "0.1": 600,
+      "0.2": 600,
+      "0.3": 600
+    },
+    "invalid_lengths": 0,
+    "invalid_characters": 0,
+    "bad_coordinates": 0,
+    "bad_motif_slices": 0,
+    "bad_masks": 0,
+    "bad_mutation_distances": 0,
+    "duplicate_sequences": 0,
+    "cross_split_leakage": {
+      "test_vs_train": 0,
+      "test_vs_val": 0,
+      "train_vs_val": 0
+    },
+    "controlled_test_variants_count": 1440,
+    "controlled_test_variants_leakage": 0,
+    "gc_content_stats": {
+      "mean": 0.5098,
+      "std": 0.0439,
+      "min": 0.3594,
+      "max": 0.6484
+    },
+    "motif_start_stats": {
+      "mean": 55.95,
+      "std": 33.38,
+      "min": 0,
+      "max": 122
+    }
+  },
+  "encode": {
+    "total_sequences": 600,
+    "tf_counts": {
+      "MAX": 200,
+      "CTCF": 200,
+      "REST": 200
+    },
+    "assemblies": [
+      "GRCh38"
+    ],
+    "invalid_lengths": 0,
+    "invalid_characters": 0,
+    "max_n_fraction": 0.0,
+    "duplicate_sequences": 0,
+    "within_tf_genomic_overlaps": 0,
+    "gc_content_stats": {
+      "mean": 0.658,
+      "std": 0.0774,
+      "min": 0.4375,
+      "max": 0.8359
+    },
+    "signal_value_stats": {
+      "mean": 750.21,
+      "min": 294.49,
+      "max": 8492.73
+    }
+  },
+  "plots_generated": [
+    "results/dataset_analysis/motif_family_distribution.png",
+    "results/dataset_analysis/positive_negative_distribution.png",
+    "results/dataset_analysis/gc_content_distribution.png",
+    "results/dataset_analysis/motif_start_position_histogram.png",
+    "results/dataset_analysis/jaspar_ppm_heatmaps.png"
+  ]
+}

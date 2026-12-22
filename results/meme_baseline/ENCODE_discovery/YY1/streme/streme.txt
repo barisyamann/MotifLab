@@ -1,0 +1,53 @@
+********************************************************************************
+STREME - Sensitive, Thorough, Rapid, Enriched Motif Elicitation
+********************************************************************************
+MEME version 5.5.8 (Release date: Thu May 15 15:01:46 2025 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey,
+"STREME: accurate and versatile sequence motif discovery",
+Bioinformatics, Mar. 24, 2021.
+********************************************************************************
+
+
+ALPHABET= ACGT
+
+strands: + -
+
+Background letter frequencies
+A 0.184 C 0.316 G 0.316 T 0.184 
+
+MOTIF 1-AASATGGCGGCS STREME-1
+letter-probability matrix: alength= 4 w= 12 nsites= 185 E= 1.3e-008
+ 0.981224 0.000274 0.018342 0.000160
+ 0.926924 0.000274 0.054574 0.018228
+ 0.145042 0.339428 0.497290 0.018240
+ 0.999291 0.000274 0.000274 0.000160
+ 0.000160 0.000274 0.006297 0.993269
+ 0.000160 0.000274 0.999405 0.000160
+ 0.000160 0.000274 0.993383 0.006183
+ 0.012205 0.969293 0.000274 0.018228
+ 0.044834 0.191936 0.630428 0.132802
+ 0.126755 0.105331 0.719574 0.048340
+ 0.060422 0.860766 0.042505 0.036308
+ 0.095494 0.415686 0.368161 0.120659
+
+********************************************************************************
+Stopped because maximum number of motifs (1) reached.
+********************************************************************************
+COMMAND:	streme --p /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/YY1/discovery.fa --dna --minw 12 --maxw 12 --nmotifs 1 --seed 42 --oc /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/YY1/streme
+********************************************************************************
+CPU:		bars-MacBook-Air.local
+********************************************************************************
+FINALTIME:	0.71 seconds
+********************************************************************************

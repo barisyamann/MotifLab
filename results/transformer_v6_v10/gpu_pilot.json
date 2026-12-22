@@ -1,0 +1,35 @@
+[
+  {
+    "batch_size": 64,
+    "ms_per_batch": 123.81,
+    "peak_vram_mb": 505.5,
+    "updates_per_ep_10k": 157,
+    "est_s_per_ep_10k": 19.44,
+    "est_40ep_10k_min": 12.96,
+    "updates_per_ep_30k": 469,
+    "est_s_per_ep_30k": 58.07,
+    "est_40ep_30k_min": 38.71
+  },
+  {
+    "batch_size": 128,
+    "ms_per_batch": 242.08,
+    "peak_vram_mb": 979.8,
+    "updates_per_ep_10k": 79,
+    "est_s_per_ep_10k": 19.12,
+    "est_40ep_10k_min": 12.75,
+    "updates_per_ep_30k": 235,
+    "est_s_per_ep_30k": 56.89,
+    "est_40ep_30k_min": 37.93
+  },
+  {
+    "batch_size": 256,
+    "ms_per_batch": 484.17,
+    "peak_vram_mb": 1924.4,
+    "updates_per_ep_10k": 40,
+    "est_s_per_ep_10k": 19.37,
+    "est_40ep_10k_min": 12.91,
+    "updates_per_ep_30k": 118,
+    "est_s_per_ep_30k": 57.13,
+    "est_40ep_30k_min": 38.09
+  }
+]

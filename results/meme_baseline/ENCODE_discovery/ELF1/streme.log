@@ -1,0 +1,61 @@
+# Positive sequences "/Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/ELF1/discovery.fa" - training: 180 hold-out: 20
+# Negative sequences are shuffled primary sequences (2-order) - training: 180 hold-out: 20
+# Estimating background model from control sequences.
+# Background: A 0.169 C 0.331 G 0.331 T 0.169
+# Background order: 2 Background size: 84
+# Using Fisher Exact test for p-values.
+# Building suffix tree of positive and negative sequences...
+# SUFFIXTREE	0.01 seconds 	(cumulative 0.01 seconds)
+# Adding sequence counts and p-values to nodes using depth first search...
+# ADDCOUNTS	0.06 seconds 	(cumulative 0.07 seconds)
+# Sorting 55497 initial seed nodes by p-value...
+# SORTSEEDS	0.02 seconds 	(cumulative 0.10 seconds)
+#   Evaluating the top 25 seeds (out of 55497) of each width in range [3, 12] ...
+
+# EVALUATESEEDS	0.20 seconds 	(cumulative 0.29 seconds)
+# Refining the 4 best evaluated seeds of each width in range [12, 12]
+#   using score-based refinement (250 evaluated seeds)...
+#   Refining evaluated seed 1: ACCCGGAAGTGG log_pvalue -50.82 width 12 w0 11
+#     ITER 1 pvalue 1.9e-041 pos 118 neg 5 score_threshold 8.069
+#     ITER 2 pvalue 3.0e-049 pos 131 neg 5 score_threshold 8.252
+#     ITER 3 pvalue 3.9e-058 pos 142 neg 4 score_threshold 8.631
+#     ITER 4 pvalue 7.8e-061 pos 162 neg 16 score_threshold 7.386
+#     ITER 5 pvalue 4.3e-064 pos 156 neg 8 score_threshold 8.949
+#   CAND-1-1 w 12 w0 11 'ACCCGGAAGTGG' 'ACCCGGAAGTGG' sd_pos 17 sd_neg 0 sd_pv -12.18 tr_pos 156 tr_neg 8 tr_pv 4.3e-064 tr_rat 17.4 test_pos 15 test_neg 1 test_pv 5.0e-006 test_rat 8.0 score_threshold 8.94909
+#   Refining evaluated seed 2: CACTTCCGGGTC log_pvalue -46.65 width 12 w0 10
+#     ITER 1 pvalue 5.6e-056 pos 139 neg 4 score_threshold 7.513
+#     ITER 2 pvalue 9.5e-060 pos 140 neg 2 score_threshold 9.422
+#     ITER 3 pvalue 1.8e-060 pos 141 neg 2 score_threshold 9.194
+#   CAND-1-2 w 12 w0 10 'CACTTCCGGGTC' 'CACTTCCGGGTY' sd_pos 37 sd_neg 0 sd_pv -27.71 tr_pos 141 tr_neg 2 tr_pv 1.8e-060 tr_rat 47.3 test_pos 14 test_neg 0 test_pv 1.7e-006 test_rat 15.0 score_threshold 9.19437
+#   Refining evaluated seed 3: ACCCGGAAGTGC log_pvalue -44.84 width 12 w0 12
+#     ITER 1 pvalue 2.1e-037 pos 103 neg 2 score_threshold 8.460
+#     ITER 2 pvalue 3.5e-040 pos 111 neg 3 score_threshold 8.831
+#     ITER 3 pvalue 3.6e-043 pos 121 neg 5 score_threshold 7.972
+#     ITER 4 pvalue 2.3e-047 pos 128 neg 5 score_threshold 8.434
+#     ITER 5 pvalue 6.5e-051 pos 139 neg 8 score_threshold 8.413
+#     ITER 6 pvalue 1.4e-054 pos 150 neg 12 score_threshold 8.127
+#     ITER 7 pvalue 1.9e-056 pos 151 neg 11 score_threshold 8.739
+#   CAND-1-3 w 12 w0 12 'ACCCGGAAGTGC' 'ACCCGGAAGTGG' sd_pos 9 sd_neg 0 sd_pv -6.34 tr_pos 151 tr_neg 11 tr_pv 1.9e-056 tr_rat 12.7 test_pos 14 test_neg 1 test_pv 2.0e-005 test_rat 7.5 score_threshold 8.73937
+#   Refining evaluated seed 4: AACCCGGAAGTG log_pvalue -44.80 width 12 w0 12
+#     ITER 1 pvalue 1.7e-045 pos 127 neg 6 score_threshold 8.560
+#     ITER 2 pvalue 1.9e-057 pos 139 neg 3 score_threshold 8.700
+#     ITER 3 pvalue 5.7e-062 pos 143 neg 2 score_threshold 9.167
+#     ITER 4 pvalue 1.0e-062 pos 144 neg 2 score_threshold 9.495
+#     ITER 5 pvalue 4.9e-065 pos 149 neg 3 score_threshold 8.853
+#   CAND-1-4 w 12 w0 12 'AACCCGGAAGTG' 'RACCCGGAAGTG' sd_pos 11 sd_neg 0 sd_pv -7.78 tr_pos 149 tr_neg 3 tr_pv 4.9e-065 tr_rat 37.5 test_pos 14 test_neg 0 test_pv 1.7e-006 test_rat 15.0 score_threshold 8.8534
+#     ITER 1 pvalue 5.8e-014 pos 60 neg 7 score_threshold 8.217
+# Testing palindromic version of model: pal log_pvalue -30.477 non-pal log_pvalue -148.082 log_pvalue_ratio 0.206 ED 9.768...
+# Using non-palindromic version of final model...
+#  Refining final model: 'AACCCGGAAGTG' 'RACCCGGAAGTG'
+# REFINESEEDS	0.07 seconds 	(cumulative 0.36 seconds)
+# BEST-1 'AACCCGGAAGTG' 'RACCCGGAAGTG' w 12 start_w 12 pos_count 149 neg_count 3 train_pvalue 4.9e-065 train_ratio 37.5 test_pos 14 test_neg 0 test_pvalue 1.7e-006 test_ratio 15.0 score_thr 8.85
+
+# FINDBESTMODEL	0.00 seconds 	(cumulative 0.36 seconds)
+# Erasing 179 positive and 4 negative matches to the motif from seed: AACCCGGAAGTG
+# Positive sequences "/Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/ELF1/discovery.fa" - training: 180 hold-out: 20
+# Negative sequences are shuffled primary sequences (2-order) - training: 180 hold-out: 20
+# Estimating background model from control sequences.
+# Background: A 0.169 C 0.331 G 0.331 T 0.169
+# Background order: 2 Background size: 84
+# Using Fisher Exact test for p-values.
+# Freeing storage...

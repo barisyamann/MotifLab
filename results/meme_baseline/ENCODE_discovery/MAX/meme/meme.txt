@@ -1,0 +1,1523 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.8 (Release date: Thu May 15 15:01:46 2025 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/MAX/discovery.fa
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+ENC_MAX_0001             1.0000    128  ENC_MAX_0002             1.0000    128  
+ENC_MAX_0003             1.0000    128  ENC_MAX_0004             1.0000    128  
+ENC_MAX_0005             1.0000    128  ENC_MAX_0006             1.0000    128  
+ENC_MAX_0007             1.0000    128  ENC_MAX_0008             1.0000    128  
+ENC_MAX_0009             1.0000    128  ENC_MAX_0010             1.0000    128  
+ENC_MAX_0011             1.0000    128  ENC_MAX_0012             1.0000    128  
+ENC_MAX_0013             1.0000    128  ENC_MAX_0014             1.0000    128  
+ENC_MAX_0015             1.0000    128  ENC_MAX_0016             1.0000    128  
+ENC_MAX_0017             1.0000    128  ENC_MAX_0018             1.0000    128  
+ENC_MAX_0019             1.0000    128  ENC_MAX_0020             1.0000    128  
+ENC_MAX_0021             1.0000    128  ENC_MAX_0022             1.0000    128  
+ENC_MAX_0023             1.0000    128  ENC_MAX_0024             1.0000    128  
+ENC_MAX_0025             1.0000    128  ENC_MAX_0026             1.0000    128  
+ENC_MAX_0027             1.0000    128  ENC_MAX_0028             1.0000    128  
+ENC_MAX_0029             1.0000    128  ENC_MAX_0030             1.0000    128  
+ENC_MAX_0031             1.0000    128  ENC_MAX_0032             1.0000    128  
+ENC_MAX_0033             1.0000    128  ENC_MAX_0034             1.0000    128  
+ENC_MAX_0035             1.0000    128  ENC_MAX_0036             1.0000    128  
+ENC_MAX_0037             1.0000    128  ENC_MAX_0038             1.0000    128  
+ENC_MAX_0039             1.0000    128  ENC_MAX_0040             1.0000    128  
+ENC_MAX_0041             1.0000    128  ENC_MAX_0042             1.0000    128  
+ENC_MAX_0043             1.0000    128  ENC_MAX_0044             1.0000    128  
+ENC_MAX_0045             1.0000    128  ENC_MAX_0046             1.0000    128  
+ENC_MAX_0047             1.0000    128  ENC_MAX_0048             1.0000    128  
+ENC_MAX_0049             1.0000    128  ENC_MAX_0050             1.0000    128  
+ENC_MAX_0051             1.0000    128  ENC_MAX_0052             1.0000    128  
+ENC_MAX_0053             1.0000    128  ENC_MAX_0054             1.0000    128  
+ENC_MAX_0055             1.0000    128  ENC_MAX_0056             1.0000    128  
+ENC_MAX_0057             1.0000    128  ENC_MAX_0058             1.0000    128  
+ENC_MAX_0059             1.0000    128  ENC_MAX_0060             1.0000    128  
+ENC_MAX_0061             1.0000    128  ENC_MAX_0062             1.0000    128  
+ENC_MAX_0063             1.0000    128  ENC_MAX_0064             1.0000    128  
+ENC_MAX_0065             1.0000    128  ENC_MAX_0066             1.0000    128  
+ENC_MAX_0067             1.0000    128  ENC_MAX_0068             1.0000    128  
+ENC_MAX_0069             1.0000    128  ENC_MAX_0070             1.0000    128  
+ENC_MAX_0071             1.0000    128  ENC_MAX_0072             1.0000    128  
+ENC_MAX_0073             1.0000    128  ENC_MAX_0074             1.0000    128  
+ENC_MAX_0075             1.0000    128  ENC_MAX_0076             1.0000    128  
+ENC_MAX_0077             1.0000    128  ENC_MAX_0078             1.0000    128  
+ENC_MAX_0079             1.0000    128  ENC_MAX_0080             1.0000    128  
+ENC_MAX_0081             1.0000    128  ENC_MAX_0082             1.0000    128  
+ENC_MAX_0083             1.0000    128  ENC_MAX_0084             1.0000    128  
+ENC_MAX_0085             1.0000    128  ENC_MAX_0086             1.0000    128  
+ENC_MAX_0087             1.0000    128  ENC_MAX_0088             1.0000    128  
+ENC_MAX_0089             1.0000    128  ENC_MAX_0090             1.0000    128  
+ENC_MAX_0091             1.0000    128  ENC_MAX_0092             1.0000    128  
+ENC_MAX_0093             1.0000    128  ENC_MAX_0094             1.0000    128  
+ENC_MAX_0095             1.0000    128  ENC_MAX_0096             1.0000    128  
+ENC_MAX_0097             1.0000    128  ENC_MAX_0098             1.0000    128  
+ENC_MAX_0099             1.0000    128  ENC_MAX_0100             1.0000    128  
+ENC_MAX_0101             1.0000    128  ENC_MAX_0102             1.0000    128  
+ENC_MAX_0103             1.0000    128  ENC_MAX_0104             1.0000    128  
+ENC_MAX_0105             1.0000    128  ENC_MAX_0106             1.0000    128  
+ENC_MAX_0107             1.0000    128  ENC_MAX_0108             1.0000    128  
+ENC_MAX_0109             1.0000    128  ENC_MAX_0110             1.0000    128  
+ENC_MAX_0111             1.0000    128  ENC_MAX_0112             1.0000    128  
+ENC_MAX_0113             1.0000    128  ENC_MAX_0114             1.0000    128  
+ENC_MAX_0115             1.0000    128  ENC_MAX_0116             1.0000    128  
+ENC_MAX_0117             1.0000    128  ENC_MAX_0118             1.0000    128  
+ENC_MAX_0119             1.0000    128  ENC_MAX_0120             1.0000    128  
+ENC_MAX_0121             1.0000    128  ENC_MAX_0122             1.0000    128  
+ENC_MAX_0123             1.0000    128  ENC_MAX_0124             1.0000    128  
+ENC_MAX_0125             1.0000    128  ENC_MAX_0126             1.0000    128  
+ENC_MAX_0127             1.0000    128  ENC_MAX_0128             1.0000    128  
+ENC_MAX_0129             1.0000    128  ENC_MAX_0130             1.0000    128  
+ENC_MAX_0131             1.0000    128  ENC_MAX_0132             1.0000    128  
+ENC_MAX_0133             1.0000    128  ENC_MAX_0134             1.0000    128  
+ENC_MAX_0135             1.0000    128  ENC_MAX_0136             1.0000    128  
+ENC_MAX_0137             1.0000    128  ENC_MAX_0138             1.0000    128  
+ENC_MAX_0139             1.0000    128  ENC_MAX_0140             1.0000    128  
+ENC_MAX_0141             1.0000    128  ENC_MAX_0142             1.0000    128  
+ENC_MAX_0143             1.0000    128  ENC_MAX_0144             1.0000    128  
+ENC_MAX_0145             1.0000    128  ENC_MAX_0146             1.0000    128  
+ENC_MAX_0147             1.0000    128  ENC_MAX_0148             1.0000    128  
+ENC_MAX_0149             1.0000    128  ENC_MAX_0150             1.0000    128  
+ENC_MAX_0151             1.0000    128  ENC_MAX_0152             1.0000    128  
+ENC_MAX_0153             1.0000    128  ENC_MAX_0154             1.0000    128  
+ENC_MAX_0155             1.0000    128  ENC_MAX_0156             1.0000    128  
+ENC_MAX_0157             1.0000    128  ENC_MAX_0158             1.0000    128  
+ENC_MAX_0159             1.0000    128  ENC_MAX_0160             1.0000    128  
+ENC_MAX_0161             1.0000    128  ENC_MAX_0162             1.0000    128  
+ENC_MAX_0163             1.0000    128  ENC_MAX_0164             1.0000    128  
+ENC_MAX_0165             1.0000    128  ENC_MAX_0166             1.0000    128  
+ENC_MAX_0167             1.0000    128  ENC_MAX_0168             1.0000    128  
+ENC_MAX_0169             1.0000    128  ENC_MAX_0170             1.0000    128  
+ENC_MAX_0171             1.0000    128  ENC_MAX_0172             1.0000    128  
+ENC_MAX_0173             1.0000    128  ENC_MAX_0174             1.0000    128  
+ENC_MAX_0175             1.0000    128  ENC_MAX_0176             1.0000    128  
+ENC_MAX_0177             1.0000    128  ENC_MAX_0178             1.0000    128  
+ENC_MAX_0179             1.0000    128  ENC_MAX_0180             1.0000    128  
+ENC_MAX_0181             1.0000    128  ENC_MAX_0182             1.0000    128  
+ENC_MAX_0183             1.0000    128  ENC_MAX_0184             1.0000    128  
+ENC_MAX_0185             1.0000    128  ENC_MAX_0186             1.0000    128  
+ENC_MAX_0187             1.0000    128  ENC_MAX_0188             1.0000    128  
+ENC_MAX_0189             1.0000    128  ENC_MAX_0190             1.0000    128  
+ENC_MAX_0191             1.0000    128  ENC_MAX_0192             1.0000    128  
+ENC_MAX_0193             1.0000    128  ENC_MAX_0194             1.0000    128  
+ENC_MAX_0195             1.0000    128  ENC_MAX_0196             1.0000    128  
+ENC_MAX_0197             1.0000    128  ENC_MAX_0198             1.0000    128  
+ENC_MAX_0199             1.0000    128  ENC_MAX_0200             1.0000    128  
+ENC_MAX_0201             1.0000    128  ENC_MAX_0202             1.0000    128  
+ENC_MAX_0203             1.0000    128  ENC_MAX_0204             1.0000    128  
+ENC_MAX_0205             1.0000    128  ENC_MAX_0206             1.0000    128  
+ENC_MAX_0207             1.0000    128  ENC_MAX_0208             1.0000    128  
+ENC_MAX_0209             1.0000    128  ENC_MAX_0210             1.0000    128  
+ENC_MAX_0211             1.0000    128  ENC_MAX_0212             1.0000    128  
+ENC_MAX_0213             1.0000    128  ENC_MAX_0214             1.0000    128  
+ENC_MAX_0215             1.0000    128  ENC_MAX_0216             1.0000    128  
+ENC_MAX_0217             1.0000    128  ENC_MAX_0218             1.0000    128  
+ENC_MAX_0219             1.0000    128  ENC_MAX_0220             1.0000    128  
+ENC_MAX_0221             1.0000    128  ENC_MAX_0222             1.0000    128  
+ENC_MAX_0223             1.0000    128  ENC_MAX_0224             1.0000    128  
+ENC_MAX_0225             1.0000    128  ENC_MAX_0226             1.0000    128  
+ENC_MAX_0227             1.0000    128  ENC_MAX_0228             1.0000    128  
+ENC_MAX_0229             1.0000    128  ENC_MAX_0230             1.0000    128  
+ENC_MAX_0231             1.0000    128  ENC_MAX_0232             1.0000    128  
+ENC_MAX_0233             1.0000    128  ENC_MAX_0234             1.0000    128  
+ENC_MAX_0235             1.0000    128  ENC_MAX_0236             1.0000    128  
+ENC_MAX_0237             1.0000    128  ENC_MAX_0238             1.0000    128  
+ENC_MAX_0239             1.0000    128  ENC_MAX_0240             1.0000    128  
+ENC_MAX_0241             1.0000    128  ENC_MAX_0242             1.0000    128  
+ENC_MAX_0243             1.0000    128  ENC_MAX_0244             1.0000    128  
+ENC_MAX_0245             1.0000    128  ENC_MAX_0246             1.0000    128  
+ENC_MAX_0247             1.0000    128  ENC_MAX_0248             1.0000    128  
+ENC_MAX_0249             1.0000    128  ENC_MAX_0250             1.0000    128  
+ENC_MAX_0251             1.0000    128  ENC_MAX_0252             1.0000    128  
+ENC_MAX_0253             1.0000    128  ENC_MAX_0254             1.0000    128  
+ENC_MAX_0255             1.0000    128  ENC_MAX_0256             1.0000    128  
+ENC_MAX_0257             1.0000    128  ENC_MAX_0258             1.0000    128  
+ENC_MAX_0259             1.0000    128  ENC_MAX_0260             1.0000    128  
+ENC_MAX_0261             1.0000    128  ENC_MAX_0262             1.0000    128  
+ENC_MAX_0263             1.0000    128  ENC_MAX_0264             1.0000    128  
+ENC_MAX_0265             1.0000    128  ENC_MAX_0266             1.0000    128  
+ENC_MAX_0267             1.0000    128  ENC_MAX_0268             1.0000    128  
+ENC_MAX_0269             1.0000    128  ENC_MAX_0270             1.0000    128  
+ENC_MAX_0271             1.0000    128  ENC_MAX_0272             1.0000    128  
+ENC_MAX_0273             1.0000    128  ENC_MAX_0274             1.0000    128  
+ENC_MAX_0275             1.0000    128  ENC_MAX_0276             1.0000    128  
+ENC_MAX_0277             1.0000    128  ENC_MAX_0278             1.0000    128  
+ENC_MAX_0279             1.0000    128  ENC_MAX_0280             1.0000    128  
+ENC_MAX_0281             1.0000    128  ENC_MAX_0282             1.0000    128  
+ENC_MAX_0283             1.0000    128  ENC_MAX_0284             1.0000    128  
+ENC_MAX_0285             1.0000    128  ENC_MAX_0286             1.0000    128  
+ENC_MAX_0287             1.0000    128  ENC_MAX_0288             1.0000    128  
+ENC_MAX_0289             1.0000    128  ENC_MAX_0290             1.0000    128  
+ENC_MAX_0291             1.0000    128  ENC_MAX_0292             1.0000    128  
+ENC_MAX_0293             1.0000    128  ENC_MAX_0294             1.0000    128  
+ENC_MAX_0295             1.0000    128  ENC_MAX_0296             1.0000    128  
+ENC_MAX_0297             1.0000    128  ENC_MAX_0298             1.0000    128  
+ENC_MAX_0299             1.0000    128  ENC_MAX_0300             1.0000    128  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/MAX/discovery.fa -dna -mod oops -nmotifs 1 -w 6 -revcomp -oc /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/MAX/meme -seed 42 
+
+model:  mod=          oops    nmotifs=         1    evt=           inf
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: + -
+width:  minw=            6    maxw=            6
+nsites: minsites=      300    maxsites=      300    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=           38400    N=             300
+sample: seed=           42    hsfrac=          0
+        searchsize=  38400    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.167 C 0.333 G 0.333 T 0.167 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.167 C 0.333 G 0.333 T 0.167 
+Background model order: 0
+********************************************************************************
+
+
+********************************************************************************
+MOTIF CACGTG MEME-1	width =   6  sites = 300  llr = 1884  E-value = 4.3e-078
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  :7:2::
+pos.-specific     C  a:a:::
+probability       G  :2:8:a
+matrix            T  :1::a:
+
+         bits    2.6       
+                 2.3     * 
+                 2.1     * 
+                 1.8     * 
+Relative         1.6 *   **
+Entropy          1.3 *** **
+(9.1 bits)       1.0 *** **
+                 0.8 ******
+                 0.5 ******
+                 0.3 ******
+                 0.0 ------
+
+Multilevel           CACGTG
+consensus             G    
+sequence                   
+                           
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value             Site 
+-------------            ------  ----- ---------            ------
+ENC_MAX_0296                 +    108  3.43e-04 ACGTGGTGCG CACGTG GTCCGGCCCC
+ENC_MAX_0294                 +    113  3.43e-04 GACGCGGGCG CACGTG GAGTCCTTCA
+ENC_MAX_0293                 +     45  3.43e-04 CGCTGCGGGT CACGTG CCGCTGCGGG
+ENC_MAX_0292                 +     59  3.43e-04 TGTGTGTGTG CACGTG CACGTATGTG
+ENC_MAX_0289                 +     72  3.43e-04 CACCCCCGTT CACGTG GACGTGCACA
+ENC_MAX_0287                 +     63  3.43e-04 AGCTCGCGGC CACGTG CGAGCCGCGA
+ENC_MAX_0286                 +     81  3.43e-04 TACTGTAAAC CACGTG GAGAAGTCCA
+ENC_MAX_0282                 +     46  3.43e-04 CCCTGCAGAC CACGTG GCCCGGGAGG
+ENC_MAX_0281                 +     97  3.43e-04 TGTGAAAGGC CACGTG AAGATGCTGC
+ENC_MAX_0280                 +     90  3.43e-04 TGTGTGGGAC CACGTG GCCAGAGGCA
+ENC_MAX_0279                 +    111  3.43e-04 ACTGTGAAAC CACGTG TCTACTAAAA
+ENC_MAX_0278                 +    113  3.43e-04 ACAAGCATTG CACGTG GCCCCAGGCC
+ENC_MAX_0277                 +     76  3.43e-04 AGCTCCCCGC CACGTG GCACTGGGAA
+ENC_MAX_0275                 +     50  3.43e-04 ACCACTGTCC CACGTG CTTGCAGGGA
+ENC_MAX_0274                 +     58  3.43e-04 ACGTTCTGGG CACGTG ACCGCCACCC
+ENC_MAX_0273                 +     63  3.43e-04 CGGCCGATCT CACGTG TCCGTCCGCC
+ENC_MAX_0270                 +     64  3.43e-04 CAACAGTGGC CACGTG GGGCCCTGAG
+ENC_MAX_0267                 +     49  3.43e-04 CTCACGACGG CACGTG TGACGAGTGC
+ENC_MAX_0263                 +     70  3.43e-04 GCGGGGCGCC CACGTG GAGCTTAGCC
+ENC_MAX_0262                 +     49  3.43e-04 ACCACAGGCG CACGTG TTCCGGCAGG
+ENC_MAX_0261                 +     49  3.43e-04 GCAACCCACA CACGTG CGTAGCGTGC
+ENC_MAX_0259                 +     42  3.43e-04 CCAGCCGCTG CACGTG GGTGCCGCGG
+ENC_MAX_0258                 +     72  3.43e-04 CCAAGCCGAC CACGTG CCGCGAGCCC
+ENC_MAX_0257                 +     11  3.43e-04 GCCCCTCCCC CACGTG CTCTCAAATT
+ENC_MAX_0256                 +     49  3.43e-04 CAGGGATGAG CACGTG GCCCATAGCA
+ENC_MAX_0255                 +     40  3.43e-04 AGGGTGTAAA CACGTG CTTAGATCCG
+ENC_MAX_0254                 +     53  3.43e-04 AGGGGCACCA CACGTG GGTGAGCACA
+ENC_MAX_0251                 +     72  3.43e-04 GTGCGGCGGC CACGTG GGCGAGGAGC
+ENC_MAX_0250                 +     39  3.43e-04 GCCGTCGCCG CACGTG GTCAAGGTGC
+ENC_MAX_0248                 +     52  3.43e-04 CACAGAGAAC CACGTG GAGGAAAAGC
+ENC_MAX_0247                 +     80  3.43e-04 GAGCTAGAGC CACGTG GCTGCCCCAG
+ENC_MAX_0245                 +     73  3.43e-04 TCAGCCGCCC CACGTG CAATCGGAGA
+ENC_MAX_0244                 +     86  3.43e-04 ACCCGAGTAG CACGTG TCTCCCGAAG
+ENC_MAX_0243                 +     50  3.43e-04 CGGGCAAGAC CACGTG GTTTGGAGGG
+ENC_MAX_0241                 +     47  3.43e-04 CACGGACGAA CACGTG GCTGCAGCGG
+ENC_MAX_0237                 +     70  3.43e-04 GGTGGCTGGA CACGTG GTGGAGGAAT
+ENC_MAX_0236                 +     80  3.43e-04 GGAGCCCGGC CACGTG GCGGTCACGT
+ENC_MAX_0235                 +     44  3.43e-04 CATGAGCTAC CACGTG CGCTCACATG
+ENC_MAX_0233                 +     68  3.43e-04 CCATGGGTGC CACGTG CGGCAGCGCC
+ENC_MAX_0230                 +     67  3.43e-04 CCTAGAGGCC CACGTG ATCCGCAGGG
+ENC_MAX_0225                 +     95  3.43e-04 CTGTAATGCC CACGTG CATGTCCATT
+ENC_MAX_0224                 +     88  3.43e-04 GAGGCCGGAG CACGTG GTTGGAGGGC
+ENC_MAX_0222                 +     72  3.43e-04 CCGGCCCCCG CACGTG ACAAGGCAGA
+ENC_MAX_0221                 +     61  3.43e-04 CGGCTGGAAG CACGTG CCGCCGCTTC
+ENC_MAX_0220                 +    105  3.43e-04 CCCTGCCCGC CACGTG TGTGAGTGCG
+ENC_MAX_0219                 +     63  3.43e-04 GCCCTGCGTC CACGTG CAGCTCGCAC
+ENC_MAX_0218                 +     64  3.43e-04 GATGGCCTGG CACGTG GACACGAACG
+ENC_MAX_0215                 +    107  3.43e-04 CAGCTGGGCA CACGTG GCTGGGAGGC
+ENC_MAX_0209                 +     37  3.43e-04 AACAGTTTTC CACGTG CGCGTAGGGC
+ENC_MAX_0203                 +     76  3.43e-04 CGCTGTGTCC CACGTG CTCGCTGCCC
+ENC_MAX_0202                 +     66  3.43e-04 GGATGGTCCC CACGTG CCTGTGGCAA
+ENC_MAX_0200                 +    107  3.43e-04 GACGTGCGCC CACGTG CTCTTTGCGG
+ENC_MAX_0198                 +    100  3.43e-04 ACGTGGTTGC CACGTG GTTGGGGGAG
+ENC_MAX_0194                 +     88  3.43e-04 GGTCAGGCAA CACGTG GGGCCCAGGA
+ENC_MAX_0193                 +     19  3.43e-04 GGAGAGTGAG CACGTG TAGATGACTC
+ENC_MAX_0191                 +     11  3.43e-04 CCTGGGGCTG CACGTG TGGTGAGGCC
+ENC_MAX_0190                 +     72  3.43e-04 GCGCCAGGAC CACGTG GCCAGTGCGC
+ENC_MAX_0189                 +     29  3.43e-04 TTGCACCGCC CACGTG GCCAGCGCCA
+ENC_MAX_0187                 +     32  3.43e-04 AGTCCAAGTC CACGTG CTGGGGGAGT
+ENC_MAX_0184                 +     83  3.43e-04 ATGTGCTGGC CACGTG GGCCCCGCCG
+ENC_MAX_0183                 +     53  3.43e-04 ACCCGCAATG CACGTG CGCCAGCCTC
+ENC_MAX_0181                 +     91  3.43e-04 GCAGGCCCAG CACGTG CAGGAAGCAG
+ENC_MAX_0180                 +     53  3.43e-04 TTACAGGAGG CACGTG GGGCGCGCAG
+ENC_MAX_0178                 +     69  3.43e-04 CGCCCAGCAC CACGTG GCGCCCGTCC
+ENC_MAX_0173                 +    102  3.43e-04 CCCGGGACCC CACGTG GGACGCGCGA
+ENC_MAX_0169                 +     76  3.43e-04 GCCAACCCAC CACGTG CCGGCCTTGG
+ENC_MAX_0168                 +     23  3.43e-04 GGCTCCCAGA CACGTG TCCCCGGGAG
+ENC_MAX_0167                 +     82  3.43e-04 GGGGCGGCTC CACGTG CTCAGATGCC
+ENC_MAX_0165                 +    121  3.43e-04 GGCACGGCCT CACGTG CC        
+ENC_MAX_0164                 +     37  3.43e-04 GTTTCAGCTG CACGTG GTGTACTATC
+ENC_MAX_0163                 +     97  3.43e-04 GGAAGGGAAG CACGTG TAGCCAGGGC
+ENC_MAX_0161                 +     75  3.43e-04 GTCCCACAGG CACGTG TCCCCTCCTT
+ENC_MAX_0160                 +     37  3.43e-04 AGCCCGCGAC CACGTG GGGCAGTGGC
+ENC_MAX_0158                 +     55  3.43e-04 CGCCGTTAGC CACGTG GACCGACTCC
+ENC_MAX_0157                 +     39  3.43e-04 GGTCGCCCGC CACGTG TCTTGAGCCG
+ENC_MAX_0156                 +    102  3.43e-04 GTCCGAGAGA CACGTG AGGTTCTGCT
+ENC_MAX_0155                 +      8  3.43e-04    CTCGTGT CACGTG ATGCGGAGAG
+ENC_MAX_0151                 +     64  3.43e-04 AGACGCCTTG CACGTG TCAGCAGCAT
+ENC_MAX_0150                 +     90  3.43e-04 CTGCGGCCCG CACGTG GCCAGGCTCG
+ENC_MAX_0148                 +     41  3.43e-04 CCTCCCTCAG CACGTG GTGCATGCGC
+ENC_MAX_0145                 +    105  3.43e-04 GCCGCCGCAC CACGTG GGCTGCAGAG
+ENC_MAX_0143                 +     83  3.43e-04 TGACTTGTGG CACGTG CGAAGAAGAA
+ENC_MAX_0139                 +     59  3.43e-04 CAATGGCCAG CACGTG GGCAGAGCTC
+ENC_MAX_0137                 +     46  3.43e-04 GGCCTCTCGC CACGTG GCCCGGAACC
+ENC_MAX_0136                 +     43  3.43e-04 GCGCGCCCGG CACGTG ACCCCGCCGA
+ENC_MAX_0135                 +     52  3.43e-04 CACACCGCGC CACGTG CGCGCGGGGG
+ENC_MAX_0134                 +     47  3.43e-04 GAAGTGCTCA CACGTG TGCTCCCTGC
+ENC_MAX_0132                 +    114  3.43e-04 TAGTTTGCAT CACGTG ACACGACTA 
+ENC_MAX_0131                 +     43  3.43e-04 CCTCGCGCAC CACGTG CTAGGGGAGC
+ENC_MAX_0129                 +     79  3.43e-04 GCTCGCCGGC CACGTG CGCAGCCTGC
+ENC_MAX_0125                 +     64  3.43e-04 GCTCCCCTCT CACGTG ACTCGGTGCC
+ENC_MAX_0124                 +     52  3.43e-04 AACATGAGGT CACGTG ACAACTGCAG
+ENC_MAX_0123                 +     59  3.43e-04 CTGTGGCTGA CACGTG GCAGCCCAGG
+ENC_MAX_0122                 +     83  3.43e-04 CCGGGAGCTT CACGTG CGCCTTGGCG
+ENC_MAX_0120                 +     19  3.43e-04 GCGGGCGGGG CACGTG GTCGTTGTCG
+ENC_MAX_0116                 +     76  3.43e-04 GCGGGGGCTG CACGTG CGCAGGGGTG
+ENC_MAX_0114                 +     96  3.43e-04 GTTCGGAACG CACGTG GAGAGCGGAG
+ENC_MAX_0113                 +     49  3.43e-04 GTGTTCAGAC CACGTG GGCGCGGGGT
+ENC_MAX_0110                 +     84  3.43e-04 GCGAAGCTCG CACGTG CGCAGCCCGG
+ENC_MAX_0109                 +    109  3.43e-04 CCGTAGGGAT CACGTG AAAGAACACT
+ENC_MAX_0108                 +     48  3.43e-04 AGCCTCCCCG CACGTG GTGGGGCGCA
+ENC_MAX_0106                 +     92  3.43e-04 GCTGGGCGTG CACGTG TATGTGTGGT
+ENC_MAX_0102                 +     75  3.43e-04 GTCCCCAACC CACGTG CTCCCGGCCT
+ENC_MAX_0099                 +     32  3.43e-04 GCCCAGCAAG CACGTG CTGCGGCAGG
+ENC_MAX_0098                 +     68  3.43e-04 ATTACTCTCC CACGTG CTGGAGATGA
+ENC_MAX_0096                 +     57  3.43e-04 CAGGGAGGCC CACGTG GAAGGTCTCG
+ENC_MAX_0095                 +     46  3.43e-04 TGCGGGCAGC CACGTG CAAAGGCCCT
+ENC_MAX_0092                 +     38  3.43e-04 CGCCGCTGAG CACGTG GATGGCCTGT
+ENC_MAX_0091                 +     86  3.43e-04 GCGCTCTCGT CACGTG CCCGGACCCG
+ENC_MAX_0090                 +    114  3.43e-04 TGCGCGTGTG CACGTG GCTTAAAGT 
+ENC_MAX_0089                 +     25  3.43e-04 AGCAGCCAAC CACGTG CGCACACACA
+ENC_MAX_0087                 +     92  3.43e-04 GTGATGTCGC CACGTG TTTTCTGCGT
+ENC_MAX_0086                 +     72  3.43e-04 GTAGGCCCGG CACGTG GCCCGCTTGA
+ENC_MAX_0084                 +     36  3.43e-04 TCCCGGCAAC CACGTG GCCCCACAGG
+ENC_MAX_0077                 +     53  3.43e-04 GACCTTCACC CACGTG CGCTGCGGCT
+ENC_MAX_0074                 +     15  3.43e-04 TTCCCCGGCA CACGTG TTCATTCCTA
+ENC_MAX_0073                 +     86  3.43e-04 CCCCCGCCCC CACGTG ACCCGCGCTG
+ENC_MAX_0072                 +     60  3.43e-04 GCCGGGCCTG CACGTG GGACCCGCAG
+ENC_MAX_0071                 +    121  3.43e-04 CGGGTCCCGT CACGTG GC        
+ENC_MAX_0070                 +     59  3.43e-04 GGACCATCAG CACGTG CCCATCGACA
+ENC_MAX_0067                 +    117  3.43e-04 GCCTCTGGGC CACGTG TTGCCT    
+ENC_MAX_0066                 +     58  3.43e-04 TGCTGCGAAC CACGTG GGTCCCGGGC
+ENC_MAX_0063                 +     22  3.43e-04 GCGCCGAGCC CACGTG CGGCTGCAGT
+ENC_MAX_0062                 +     50  3.43e-04 TCCGTGTGGC CACGTG GCTAGCACAG
+ENC_MAX_0061                 +     69  3.43e-04 CGCCGCGGCC CACGTG CCCGTGGAAC
+ENC_MAX_0060                 +     35  3.43e-04 CAGCCAGGTG CACGTG ACTAAGGCCT
+ENC_MAX_0059                 +     35  3.43e-04 CTGCGCTGGC CACGTG GAAAGAAACA
+ENC_MAX_0057                 +     77  3.43e-04 CCCCACCGCG CACGTG GAGCGTGCGG
+ENC_MAX_0055                 +     69  3.43e-04 CCCTAGCATG CACGTG GTGTCCTTCG
+ENC_MAX_0046                 +     14  3.43e-04 ATCGCGTGGT CACGTG ACAGCGGCCA
+ENC_MAX_0044                 +     43  3.43e-04 AACTGGCTCA CACGTG GTGAGCCGGG
+ENC_MAX_0043                 +     20  3.43e-04 GCACCCCGCG CACGTG CACAGCACCG
+ENC_MAX_0041                 +     53  3.43e-04 CGTGCCAGGC CACGTG CCAGGCCACG
+ENC_MAX_0037                 +     43  3.43e-04 GGTCTCCCAG CACGTG GCCTGGAGCC
+ENC_MAX_0034                 +     73  3.43e-04 CTGCCGTGGC CACGTG CTCCAGGCAC
+ENC_MAX_0033                 +    103  3.43e-04 CTGTGCTGGC CACGTG CACCCGGCTG
+ENC_MAX_0032                 +     50  3.43e-04 CCTACTAGGG CACGTG CTTTTACTGC
+ENC_MAX_0028                 +     75  3.43e-04 ATGTGTCAGT CACGTG TCACACACAT
+ENC_MAX_0027                 +     73  3.43e-04 GATCTCGGCG CACGTG ACGGTTTTGG
+ENC_MAX_0026                 +     84  3.43e-04 GCTCCCGCGC CACGTG GCACTGAGAA
+ENC_MAX_0025                 +     36  3.43e-04 TGCGCTTGCG CACGTG CTGTCTACCA
+ENC_MAX_0024                 +     13  3.43e-04 GCCGTGGCGC CACGTG GCTGGAGGAG
+ENC_MAX_0023                 +     94  3.43e-04 TCCCCAGGGT CACGTG GCTGCGGCCA
+ENC_MAX_0021                 +     77  3.43e-04 CTACCAAATC CACGTG GAGGCGCAGG
+ENC_MAX_0020                 +     83  3.43e-04 GCGTGTTGAA CACGTG GCTCTCAGAC
+ENC_MAX_0017                 +     65  3.43e-04 CCGAGCTGAC CACGTG GTGCTGGGCC
+ENC_MAX_0016                 +     80  3.43e-04 TGACTCTGCG CACGTG CGTTTCGCAG
+ENC_MAX_0015                 +     85  3.43e-04 CACGCGCCGC CACGTG CCGCCACAGG
+ENC_MAX_0013                 +     64  3.43e-04 CAGTGCCAGC CACGTG TTCCCAGGTG
+ENC_MAX_0012                 +    109  3.43e-04 CCCGTGTCGC CACGTG CTTCCAGGTG
+ENC_MAX_0008                 +     42  3.43e-04 CAGGGACGCA CACGTG AGAAGGCTGG
+ENC_MAX_0007                 +     95  3.43e-04 GCCACTCCCG CACGTG GGCAGGAGGA
+ENC_MAX_0005                 +     72  3.43e-04 CCCACCCCGC CACGTG CGCAGGCAGG
+ENC_MAX_0004                 +     48  3.43e-04 AGGCGAAGCG CACGTG GCAGTTGGCG
+ENC_MAX_0001                 +     54  3.43e-04 CGCGTCCGAC CACGTG TACGAGGCCA
+ENC_MAX_0291                 +     80  5.15e-04 CCTGCGCTCG CACATG CGCATCCACA
+ENC_MAX_0285                 -    111  5.15e-04 CCGCTCCTGC CACATG CACTGGGTGA
+ENC_MAX_0283                 -     75  5.15e-04 GAGATGAGCA CACATG TGCACATGGC
+ENC_MAX_0269                 -     22  5.15e-04 GTCTCTTTCG CACATG CGTTATCAGC
+ENC_MAX_0246                 -     39  5.15e-04 CAAGCAGGTC CACATG GTCACGGGCA
+ENC_MAX_0242                 -     26  5.15e-04 AAGCAAACAT CACATG GAGTGGGCCC
+ENC_MAX_0229                 +     69  5.15e-04 CGGCCCTCCG CACATG GTGCGAGCCA
+ENC_MAX_0223                 +     80  5.15e-04 GGAGTGTCCG CACATG GACGGAAGTT
+ENC_MAX_0217                 +     45  5.15e-04 TGCCGACCCA CACATG GTTCCAGCGT
+ENC_MAX_0216                 +     73  5.15e-04 ACAACACTGG CACATG GTAAGTGATG
+ENC_MAX_0214                 +     95  5.15e-04 AACCAGACGG CACATG GGGGGAAGAA
+ENC_MAX_0211                 -    108  5.15e-04 CTCAGGCTGT CACATG GGGAGAAACC
+ENC_MAX_0210                 -     44  5.15e-04 GGCCCTTTGG CACATG GGCGGTCCGT
+ENC_MAX_0195                 -     70  5.15e-04 AGGCCACGAG CACATG GGCCACTCAG
+ENC_MAX_0185                 -     86  5.15e-04 TGTGCGCCAC CACATG TGGTGCTGTC
+ENC_MAX_0179                 +     54  5.15e-04 TGCTTCCCAG CACATG CACACACGCG
+ENC_MAX_0171                 +     56  5.15e-04 TGCACCAGAG CACATG GCTGCTTTTC
+ENC_MAX_0170                 -     29  5.15e-04 AGGCCGCCTC CACATG CCAGACTGCG
+ENC_MAX_0153                 -     83  5.15e-04 GGGCCCTCAC CACATG GCACGCAGCA
+ENC_MAX_0152                 +     56  5.15e-04 AGGCCTCAGA CACATG GCAAACAGCC
+ENC_MAX_0138                 -     40  5.15e-04 GCGTCAGAAC CACATG GCTTCCAATC
+ENC_MAX_0127                 -     21  5.15e-04 GATTCCTAGG CACATG GCAGGGTGGG
+ENC_MAX_0112                 +     34  5.15e-04 CTCAGGCTAT CACATG GGGAAAAACC
+ENC_MAX_0107                 -     37  5.15e-04 CCGCCGCATC CACATG GACGACACGG
+ENC_MAX_0103                 +     33  5.15e-04 GCCCTGGTGA CACATG CTCCCTCCCG
+ENC_MAX_0088                 +     44  5.15e-04 TTCAGACTAT CACATG GAGAGAAACC
+ENC_MAX_0083                 -     34  5.15e-04 CCTCCCCGAT CACATG GACTCGCCTT
+ENC_MAX_0069                 -     77  5.15e-04 CCGCAGCCTG CACATG CTCAGATGGA
+ENC_MAX_0068                 -    110  5.15e-04 GCCCCCAGAG CACATG GCGCAGGTTC
+ENC_MAX_0056                 -     36  5.15e-04 CCATGCTCAG CACATG CTCACAGCAA
+ENC_MAX_0054                 -     55  5.15e-04 CGACGCGGCG CACATG CCGGTGCCCG
+ENC_MAX_0050                 +     80  5.15e-04 GGCGGACCCA CACATG GTAGGAACGT
+ENC_MAX_0036                 -     60  5.15e-04 TCAGGTGGAG CACATG GGACCCGGCC
+ENC_MAX_0035                 -     76  5.15e-04 AGGATGGCTG CACATG TGTGCACGAG
+ENC_MAX_0031                 +     81  5.15e-04 GGCCCAGCTC CACATG GGTGTGGGGG
+ENC_MAX_0029                 +    107  5.15e-04 AGCCAGGGAC CACATG CGTCCCTTGA
+ENC_MAX_0014                 +     44  5.15e-04 TGCCTCAGGC CACATG GCCACATTCC
+ENC_MAX_0300                 +     66  1.20e-03 CTGCTGCCAC CGCGTG CTCCAGGAGG
+ENC_MAX_0299                 +     37  1.20e-03 AGCCTAGCGG CGCGTG CGCGAAGTGA
+ENC_MAX_0297                 -     72  1.20e-03 TGAGGACAGG CGCGTG CTGGCTTTAT
+ENC_MAX_0295                 +     81  1.20e-03 GCGAGTTGGC CGCGTG TGTGCCTCGC
+ENC_MAX_0290                 +     44  1.20e-03 TGCAGCGAAC CGCGTG CCCTCCGCCA
+ENC_MAX_0288                 -     26  1.20e-03 CCTGCGCAGG CGCGTG TGGGCGGAGT
+ENC_MAX_0284                 +     56  1.20e-03 ACTATCACGC CGCGTG GCGGACGGAC
+ENC_MAX_0268                 -     27  1.20e-03 GCTGCCGGCC CGCGTG GACGCACGGG
+ENC_MAX_0265                 -     62  1.20e-03 AGTGGTAGAG CGCGTG CTTAGCATGC
+ENC_MAX_0252                 +     69  1.20e-03 CTGCGGTGGC CGCGTG CTGGTTCCGT
+ENC_MAX_0234                 -     45  1.20e-03 GTCGGCCTGG CGCGTG CGGAACATGA
+ENC_MAX_0232                 +     81  1.20e-03 CCGTCGGGAC CGCGTG CACGCGCCTC
+ENC_MAX_0213                 +     24  1.20e-03 CCGTCGCCGC CGCGTG CCGGGAACTG
+ENC_MAX_0212                 -    101  1.20e-03 CCCTCCCGCC CGCGTG CCCCAGCGCC
+ENC_MAX_0207                 +    121  1.20e-03 CCACGACGGC CGCGTG CC        
+ENC_MAX_0206                 +     17  1.20e-03 GAGTGCGCCG CGCGTG ACAACCTTTG
+ENC_MAX_0205                 -     23  1.20e-03 GCGAAGGCGG CGCGTG ATTGGCCGCT
+ENC_MAX_0204                 +     53  1.20e-03 TGCGAGGAGG CGCGTG TGCGGGGAGT
+ENC_MAX_0201                 +     43  1.20e-03 CTAGGAGCGC CGCGTG GCCTTTACCG
+ENC_MAX_0192                 +     47  1.20e-03 GCAGTATAAC CGCGTG GCCCGCGCGC
+ENC_MAX_0186                 +     71  1.20e-03 CGGGTGCACC CGCGTG GCGGTGCATG
+ENC_MAX_0177                 -     73  1.20e-03 CAGGGGCCGC CGCGTG CCCCAGGGGC
+ENC_MAX_0176                 -     58  1.20e-03 AGGCGCGTGC CGCGTG GGACGGGCTC
+ENC_MAX_0175                 -     16  1.20e-03 CGCGCCCAGC CGCGTG GCCCTGACTA
+ENC_MAX_0172                 +     89  1.20e-03 GCCGGGACGG CGCGTG CTGGGGAGGG
+ENC_MAX_0162                 -     67  1.20e-03 GAGAGAAGGG CGCGTG CCACCTCCGC
+ENC_MAX_0154                 -     56  1.20e-03 GCGGGACTGG CGCGTG GCGCTGACCG
+ENC_MAX_0144                 -     70  1.20e-03 CCCTCGCCGC CGCGTG CTCGAGGAGC
+ENC_MAX_0142                 +     10  1.20e-03  GCCGCAGAG CGCGTG CGCGCAACGG
+ENC_MAX_0140                 +     92  1.20e-03 CTGGCTGCGG CGCGTG TTTGGGCGGG
+ENC_MAX_0130                 -     17  1.20e-03 TTGGCAGCGC CGCGTG CTCTGAGGGT
+ENC_MAX_0121                 -     69  1.20e-03 GCTCACAGGC CGCGTG ACGTGACTCC
+ENC_MAX_0115                 +     62  1.20e-03 TGGGTGGGAG CGCGTG CTGTTGGGAG
+ENC_MAX_0111                 -     31  1.20e-03 ACTACGAGGA CGCGTG CGGAGAGCTG
+ENC_MAX_0104                 -     82  1.20e-03 CCTGTGCGCA CGCGTG CTTTCCAGTC
+ENC_MAX_0100                 -     77  1.20e-03 GGCCCTTCCG CGCGTG TCAGAGGCTG
+ENC_MAX_0093                 -     89  1.20e-03 AGAGAAACTT CGCGTG GGGGGGAACC
+ENC_MAX_0085                 -     69  1.20e-03 TCCCAACGAG CGCGTG GTGTCTCGCG
+ENC_MAX_0082                 +     73  1.20e-03 CGCCGGCCGC CGCGTG CGAACGTGTG
+ENC_MAX_0081                 -     54  1.20e-03 GACAAGGAGC CGCGTG GCCGACAGCT
+ENC_MAX_0080                 -     80  1.20e-03 CCCGCGGCCC CGCGTG CCCGCAGAAG
+ENC_MAX_0076                 +     39  1.20e-03 TCGAGGCAGC CGCGTG CTGTGGGACC
+ENC_MAX_0075                 -     79  1.20e-03 GCGTCAGCAC CGCGTG CCAGGGCCCT
+ENC_MAX_0065                 +     19  1.20e-03 AGGCAGACGC CGCGTG CTTTCCAGGC
+ENC_MAX_0058                 +    112  1.20e-03 GGGGTCCTGG CGCGTG GTTGGCAGAG
+ENC_MAX_0052                 +     41  1.20e-03 GCGCGACGAC CGCGTG CCCGCTAGTG
+ENC_MAX_0051                 +     64  1.20e-03 CCCAGGAGGG CGCGTG AGGGGCTCAG
+ENC_MAX_0049                 -     31  1.20e-03 GTGACGGAAG CGCGTG CTTAGGCTCA
+ENC_MAX_0047                 +     50  1.20e-03 CAATGGGAAA CGCGTG CCTGCAGGTG
+ENC_MAX_0045                 -     59  1.20e-03 GCGCCAGCGC CGCGTG CGGCCGCTGC
+ENC_MAX_0042                 -    119  1.20e-03       CGCG CGCGTG GTCGGGGCTA
+ENC_MAX_0040                 +     35  1.20e-03 CCTGGCTTCC CGCGTG CCCCTCAGCA
+ENC_MAX_0039                 +     48  1.20e-03 CAGAGGTAAG CGCGTG GAGGAGAGCC
+ENC_MAX_0019                 -    107  1.20e-03 TAACGCCGCC CGCGTG CGTTCACGCT
+ENC_MAX_0018                 +     75  1.20e-03 GGTCCCACCG CGCGTG CTCATCGGCG
+ENC_MAX_0010                 -     57  1.20e-03 GGGATTCTGC CGCGTG CGCTTTCCCG
+ENC_MAX_0009                 +     79  1.20e-03 CGTGCCTGTG CGCGTG CGCGGGGCGC
+ENC_MAX_0240                 +     71  1.54e-03 CATAGCGGGC CTCGTG TCGCTGCTGA
+ENC_MAX_0197                 -     54  1.54e-03 TCTGCTTCTC CTCGTG CTGCAAGTCC
+ENC_MAX_0174                 -     82  1.54e-03 CGGACGCAGC CTCGTG CCGGGAGTCG
+ENC_MAX_0141                 -     98  1.54e-03 CGCCTCTCAC CTCGTG TTCCGAGCAA
+ENC_MAX_0128                 -     57  1.54e-03 GCTGGTTTCC CTCGTG GTGTGTAAAG
+ENC_MAX_0119                 -     79  1.54e-03 CCCCTCCCGC CTCGTG GCCGCTCTCT
+ENC_MAX_0101                 +     52  1.54e-03 GAGAGGCCAC CTCGTG GTCGCGCGCC
+ENC_MAX_0097                 -     74  1.54e-03 TGCCCGGGCC CTCGTG CAGGCGGGCG
+ENC_MAX_0094                 -     63  1.54e-03 CTCCTGGGGC CTCGTG GCTTTCCCGC
+ENC_MAX_0048                 +     52  1.54e-03 CCTTGACGGC CTCGTG CCGGGCGCCG
+ENC_MAX_0030                 -     84  1.54e-03 TCAGGGCGTC CTCGTG CCTTTTCTTG
+ENC_MAX_0003                 +    111  1.54e-03 TGCCTCGCAC CTCGTG ACGTCACAGG
+ENC_MAX_0266                 +     88  1.88e-03 GCCTCAAACG CGCATG CTGTCAAGGG
+ENC_MAX_0249                 -     96  1.88e-03 GAAGCTCCCA CGCATG CGGCTTCCAC
+ENC_MAX_0239                 +     57  1.88e-03 CCGTCACGAC CGCATG CCTTAACCCC
+ENC_MAX_0231                 -    106  1.88e-03 TGGAACGCGA CGCATG CTCTGTGCGG
+ENC_MAX_0227                 +     74  1.88e-03 TGAACCTAGA CGCATG CGCCCAAAGC
+ENC_MAX_0126                 -     94  1.88e-03 AGGCGAGCGG CGCATG TTCGGTGTCC
+ENC_MAX_0006                 +     95  1.88e-03 CGAGAGGTTG CGCATG CCCAGAGGGC
+ENC_MAX_0271                 -     43  2.23e-03 TTGTCTTCGA CACCTG ATTGGCTGTC
+ENC_MAX_0264                 -     70  2.23e-03 CTCGGGGCAG CACCTG GGCAGGCGTC
+ENC_MAX_0253                 -     47  2.23e-03 TGACTCCCGC CACCTG CCTCGGGCCG
+ENC_MAX_0238                 +     61  2.23e-03 TCCTAGCACG CACCTG CGCACGAGCC
+ENC_MAX_0199                 +     35  2.23e-03 GCTCTCCCAC CACCTG CCCAACACTT
+ENC_MAX_0196                 -     79  2.23e-03 TCACCGGCGC CACCTG TTCTTCCTCC
+ENC_MAX_0166                 +     45  2.23e-03 GCGCAGCCCA CACCTG CATTCCAAAG
+ENC_MAX_0149                 -     26  2.23e-03 CCGAGGGCGC CACCTG CCAGGCCTAC
+ENC_MAX_0133                 -    109  2.23e-03 CCACCTGCGC CACCTG CCTCCCAAGC
+ENC_MAX_0079                 +    104  2.23e-03 CCGAGAGGGC CACCTG GTCGAGAGAA
+ENC_MAX_0064                 +     37  2.23e-03 AACATCCGGG CACCTG GGCCGTCGAG
+ENC_MAX_0276                 +     45  2.40e-03 CTTCGCTGCC CAAGTG GTGGCGCCTG
+ENC_MAX_0208                 +    123  2.40e-03 ATGCGAGGAA CAAGTG           
+ENC_MAX_0146                 -     34  2.40e-03 CGCCATCTTG CAAGTG GGCAGGACCC
+ENC_MAX_0038                 +     64  2.40e-03 CCACCCTCGT CAAGTG CGCGACTTCT
+ENC_MAX_0147                 -     58  2.57e-03 CGCCGCGCAC CTCATG GTTCCGGGGA
+ENC_MAX_0117                 +     10  2.57e-03  CTGCGACTG CTCATG CTGTATCCTA
+ENC_MAX_0078                 +     85  2.57e-03 TACCTCCTCA CTCATG TCCTCCCCGC
+ENC_MAX_0272                 +     25  2.66e-03 AGCTCTAGGC CAAATG GTTGGGCCAG
+ENC_MAX_0260                 -     52  4.37e-03 AGTCATCCTT CGCCTG GCGGGACATG
+ENC_MAX_0118                 -     15  4.71e-03 CCCGGCAAAC CGAGTG GCAGCCGCTG
+ENC_MAX_0182                 -     23  4.88e-03 GGCGTCAGGG CAGATG TGGCTTTGCT
+ENC_MAX_0053                 -    114  5.23e-03  CTGCTGCCT CTCCTG GGGGAGGACC
+ENC_MAX_0188                 -    111  5.57e-03 CCTTCCGGGT CACACG GCGAGTGCAC
+ENC_MAX_0298                 -     75  6.60e-03 CCTCGGTGAC CGGGTG GCCGCCGGGA
+ENC_MAX_0159                 +    100  6.60e-03 CTAAGGGTGG CGGGTG TGCGGAGTGG
+ENC_MAX_0228                 +     85  8.13e-03 ACCGCCTGGT CGCGCG ACACAGGCTG
+ENC_MAX_0226                 +     31  8.13e-03 CCAATCAGGG CGCGCG CCGCTTAAAG
+ENC_MAX_0022                 +     46  8.13e-03 ATGGCGCAGG CGCGCG ATGGCCGAGA
+ENC_MAX_0002                 +    115  8.13e-03 CCCACTTCGG CGCGCG CCGCTTAC  
+ENC_MAX_0011                 -    109  8.56e-03 GGCCCCGGCT CTGGTG CCGCTCGTCC
+ENC_MAX_0105                 -     79  9.59e-03 CCCGGTGCCT CTCGCG CCCCCTGGCC
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+ENC_MAX_0296                      0.00034  107_[+1]_15
+ENC_MAX_0294                      0.00034  112_[+1]_10
+ENC_MAX_0293                      0.00034  44_[+1]_78
+ENC_MAX_0292                      0.00034  58_[+1]_64
+ENC_MAX_0289                      0.00034  71_[+1]_51
+ENC_MAX_0287                      0.00034  62_[+1]_60
+ENC_MAX_0286                      0.00034  80_[+1]_42
+ENC_MAX_0282                      0.00034  45_[+1]_77
+ENC_MAX_0281                      0.00034  96_[+1]_26
+ENC_MAX_0280                      0.00034  89_[+1]_33
+ENC_MAX_0279                      0.00034  110_[+1]_12
+ENC_MAX_0278                      0.00034  112_[+1]_10
+ENC_MAX_0277                      0.00034  75_[+1]_47
+ENC_MAX_0275                      0.00034  49_[+1]_73
+ENC_MAX_0274                      0.00034  57_[+1]_65
+ENC_MAX_0273                      0.00034  62_[+1]_60
+ENC_MAX_0270                      0.00034  63_[+1]_59
+ENC_MAX_0267                      0.00034  48_[+1]_74
+ENC_MAX_0263                      0.00034  69_[+1]_53
+ENC_MAX_0262                      0.00034  48_[+1]_74
+ENC_MAX_0261                      0.00034  48_[+1]_74
+ENC_MAX_0259                      0.00034  41_[+1]_81
+ENC_MAX_0258                      0.00034  71_[+1]_51
+ENC_MAX_0257                      0.00034  10_[+1]_112
+ENC_MAX_0256                      0.00034  48_[+1]_74
+ENC_MAX_0255                      0.00034  39_[+1]_83
+ENC_MAX_0254                      0.00034  52_[+1]_70
+ENC_MAX_0251                      0.00034  71_[+1]_51
+ENC_MAX_0250                      0.00034  38_[+1]_84
+ENC_MAX_0248                      0.00034  51_[+1]_71
+ENC_MAX_0247                      0.00034  79_[+1]_43
+ENC_MAX_0245                      0.00034  72_[+1]_50
+ENC_MAX_0244                      0.00034  85_[+1]_37
+ENC_MAX_0243                      0.00034  49_[+1]_73
+ENC_MAX_0241                      0.00034  46_[+1]_76
+ENC_MAX_0237                      0.00034  69_[+1]_53
+ENC_MAX_0236                      0.00034  79_[+1]_43
+ENC_MAX_0235                      0.00034  43_[+1]_79
+ENC_MAX_0233                      0.00034  67_[+1]_55
+ENC_MAX_0230                      0.00034  66_[+1]_56
+ENC_MAX_0225                      0.00034  94_[+1]_28
+ENC_MAX_0224                      0.00034  87_[+1]_35
+ENC_MAX_0222                      0.00034  71_[+1]_51
+ENC_MAX_0221                      0.00034  60_[+1]_62
+ENC_MAX_0220                      0.00034  104_[+1]_18
+ENC_MAX_0219                      0.00034  62_[+1]_60
+ENC_MAX_0218                      0.00034  63_[+1]_59
+ENC_MAX_0215                      0.00034  106_[+1]_16
+ENC_MAX_0209                      0.00034  36_[+1]_86
+ENC_MAX_0203                      0.00034  75_[+1]_47
+ENC_MAX_0202                      0.00034  65_[+1]_57
+ENC_MAX_0200                      0.00034  106_[+1]_16
+ENC_MAX_0198                      0.00034  99_[+1]_23
+ENC_MAX_0194                      0.00034  87_[+1]_35
+ENC_MAX_0193                      0.00034  18_[+1]_104
+ENC_MAX_0191                      0.00034  10_[+1]_112
+ENC_MAX_0190                      0.00034  71_[+1]_51
+ENC_MAX_0189                      0.00034  28_[+1]_94
+ENC_MAX_0187                      0.00034  31_[+1]_91
+ENC_MAX_0184                      0.00034  82_[+1]_40
+ENC_MAX_0183                      0.00034  52_[+1]_70
+ENC_MAX_0181                      0.00034  90_[+1]_32
+ENC_MAX_0180                      0.00034  52_[+1]_70
+ENC_MAX_0178                      0.00034  68_[+1]_54
+ENC_MAX_0173                      0.00034  101_[+1]_21
+ENC_MAX_0169                      0.00034  75_[+1]_47
+ENC_MAX_0168                      0.00034  22_[+1]_100
+ENC_MAX_0167                      0.00034  81_[+1]_41
+ENC_MAX_0165                      0.00034  120_[+1]_2
+ENC_MAX_0164                      0.00034  36_[+1]_86
+ENC_MAX_0163                      0.00034  96_[+1]_26
+ENC_MAX_0161                      0.00034  74_[+1]_48
+ENC_MAX_0160                      0.00034  36_[+1]_86
+ENC_MAX_0158                      0.00034  54_[+1]_68
+ENC_MAX_0157                      0.00034  38_[+1]_84
+ENC_MAX_0156                      0.00034  101_[+1]_21
+ENC_MAX_0155                      0.00034  7_[+1]_115
+ENC_MAX_0151                      0.00034  63_[+1]_59
+ENC_MAX_0150                      0.00034  89_[+1]_33
+ENC_MAX_0148                      0.00034  40_[+1]_82
+ENC_MAX_0145                      0.00034  104_[+1]_18
+ENC_MAX_0143                      0.00034  82_[+1]_40
+ENC_MAX_0139                      0.00034  58_[+1]_64
+ENC_MAX_0137                      0.00034  45_[+1]_77
+ENC_MAX_0136                      0.00034  42_[+1]_80
+ENC_MAX_0135                      0.00034  51_[+1]_71
+ENC_MAX_0134                      0.00034  46_[+1]_76
+ENC_MAX_0132                      0.00034  113_[+1]_9
+ENC_MAX_0131                      0.00034  42_[+1]_80
+ENC_MAX_0129                      0.00034  78_[+1]_44
+ENC_MAX_0125                      0.00034  63_[+1]_59
+ENC_MAX_0124                      0.00034  51_[+1]_71
+ENC_MAX_0123                      0.00034  58_[+1]_64
+ENC_MAX_0122                      0.00034  82_[+1]_40
+ENC_MAX_0120                      0.00034  18_[+1]_104
+ENC_MAX_0116                      0.00034  75_[+1]_47
+ENC_MAX_0114                      0.00034  95_[+1]_27
+ENC_MAX_0113                      0.00034  48_[+1]_74
+ENC_MAX_0110                      0.00034  83_[+1]_39
+ENC_MAX_0109                      0.00034  108_[+1]_14
+ENC_MAX_0108                      0.00034  47_[+1]_75
+ENC_MAX_0106                      0.00034  91_[+1]_31
+ENC_MAX_0102                      0.00034  74_[+1]_48
+ENC_MAX_0099                      0.00034  31_[+1]_91
+ENC_MAX_0098                      0.00034  67_[+1]_55
+ENC_MAX_0096                      0.00034  56_[+1]_66
+ENC_MAX_0095                      0.00034  45_[+1]_77
+ENC_MAX_0092                      0.00034  37_[+1]_85
+ENC_MAX_0091                      0.00034  85_[+1]_37
+ENC_MAX_0090                      0.00034  113_[+1]_9
+ENC_MAX_0089                      0.00034  24_[+1]_98
+ENC_MAX_0087                      0.00034  91_[+1]_31
+ENC_MAX_0086                      0.00034  71_[+1]_51
+ENC_MAX_0084                      0.00034  35_[+1]_87
+ENC_MAX_0077                      0.00034  52_[+1]_70
+ENC_MAX_0074                      0.00034  14_[+1]_108
+ENC_MAX_0073                      0.00034  85_[+1]_37
+ENC_MAX_0072                      0.00034  59_[+1]_63
+ENC_MAX_0071                      0.00034  120_[+1]_2
+ENC_MAX_0070                      0.00034  58_[+1]_64
+ENC_MAX_0067                      0.00034  116_[+1]_6
+ENC_MAX_0066                      0.00034  57_[+1]_65
+ENC_MAX_0063                      0.00034  21_[+1]_101
+ENC_MAX_0062                      0.00034  49_[+1]_73
+ENC_MAX_0061                      0.00034  68_[+1]_54
+ENC_MAX_0060                      0.00034  34_[+1]_88
+ENC_MAX_0059                      0.00034  34_[+1]_88
+ENC_MAX_0057                      0.00034  76_[+1]_46
+ENC_MAX_0055                      0.00034  68_[+1]_54
+ENC_MAX_0046                      0.00034  13_[+1]_109
+ENC_MAX_0044                      0.00034  42_[+1]_80
+ENC_MAX_0043                      0.00034  19_[+1]_103
+ENC_MAX_0041                      0.00034  52_[+1]_70
+ENC_MAX_0037                      0.00034  42_[+1]_80
+ENC_MAX_0034                      0.00034  72_[+1]_50
+ENC_MAX_0033                      0.00034  102_[+1]_20
+ENC_MAX_0032                      0.00034  49_[+1]_73
+ENC_MAX_0028                      0.00034  74_[+1]_48
+ENC_MAX_0027                      0.00034  72_[+1]_50
+ENC_MAX_0026                      0.00034  83_[+1]_39
+ENC_MAX_0025                      0.00034  35_[+1]_87
+ENC_MAX_0024                      0.00034  12_[+1]_110
+ENC_MAX_0023                      0.00034  93_[+1]_29
+ENC_MAX_0021                      0.00034  76_[+1]_46
+ENC_MAX_0020                      0.00034  82_[+1]_40
+ENC_MAX_0017                      0.00034  64_[+1]_58
+ENC_MAX_0016                      0.00034  79_[+1]_43
+ENC_MAX_0015                      0.00034  84_[+1]_38
+ENC_MAX_0013                      0.00034  63_[+1]_59
+ENC_MAX_0012                      0.00034  108_[+1]_14
+ENC_MAX_0008                      0.00034  41_[+1]_81
+ENC_MAX_0007                      0.00034  94_[+1]_28
+ENC_MAX_0005                      0.00034  71_[+1]_51
+ENC_MAX_0004                      0.00034  47_[+1]_75
+ENC_MAX_0001                      0.00034  53_[+1]_69
+ENC_MAX_0291                      0.00051  79_[+1]_43
+ENC_MAX_0285                      0.00051  110_[-1]_12
+ENC_MAX_0283                      0.00051  74_[-1]_48
+ENC_MAX_0269                      0.00051  21_[-1]_101
+ENC_MAX_0246                      0.00051  38_[-1]_84
+ENC_MAX_0242                      0.00051  25_[-1]_97
+ENC_MAX_0229                      0.00051  68_[+1]_54
+ENC_MAX_0223                      0.00051  79_[+1]_43
+ENC_MAX_0217                      0.00051  44_[+1]_78
+ENC_MAX_0216                      0.00051  72_[+1]_50
+ENC_MAX_0214                      0.00051  94_[+1]_28
+ENC_MAX_0211                      0.00051  107_[-1]_15
+ENC_MAX_0210                      0.00051  43_[-1]_79
+ENC_MAX_0195                      0.00051  69_[-1]_53
+ENC_MAX_0185                      0.00051  85_[-1]_37
+ENC_MAX_0179                      0.00051  53_[+1]_69
+ENC_MAX_0171                      0.00051  55_[+1]_67
+ENC_MAX_0170                      0.00051  28_[-1]_94
+ENC_MAX_0153                      0.00051  82_[-1]_40
+ENC_MAX_0152                      0.00051  55_[+1]_67
+ENC_MAX_0138                      0.00051  39_[-1]_83
+ENC_MAX_0127                      0.00051  20_[-1]_102
+ENC_MAX_0112                      0.00051  33_[+1]_89
+ENC_MAX_0107                      0.00051  36_[-1]_86
+ENC_MAX_0103                      0.00051  32_[+1]_90
+ENC_MAX_0088                      0.00051  43_[+1]_79
+ENC_MAX_0083                      0.00051  33_[-1]_89
+ENC_MAX_0069                      0.00051  76_[-1]_46
+ENC_MAX_0068                      0.00051  109_[-1]_13
+ENC_MAX_0056                      0.00051  35_[-1]_87
+ENC_MAX_0054                      0.00051  54_[-1]_68
+ENC_MAX_0050                      0.00051  79_[+1]_43
+ENC_MAX_0036                      0.00051  59_[-1]_63
+ENC_MAX_0035                      0.00051  75_[-1]_47
+ENC_MAX_0031                      0.00051  80_[+1]_42
+ENC_MAX_0029                      0.00051  106_[+1]_16
+ENC_MAX_0014                      0.00051  43_[+1]_79
+ENC_MAX_0300                       0.0012  65_[+1]_57
+ENC_MAX_0299                       0.0012  36_[+1]_86
+ENC_MAX_0297                       0.0012  71_[-1]_51
+ENC_MAX_0295                       0.0012  80_[+1]_42
+ENC_MAX_0290                       0.0012  43_[+1]_79
+ENC_MAX_0288                       0.0012  25_[-1]_97
+ENC_MAX_0284                       0.0012  55_[+1]_67
+ENC_MAX_0268                       0.0012  26_[-1]_96
+ENC_MAX_0265                       0.0012  61_[-1]_61
+ENC_MAX_0252                       0.0012  68_[+1]_54
+ENC_MAX_0234                       0.0012  44_[-1]_78
+ENC_MAX_0232                       0.0012  80_[+1]_42
+ENC_MAX_0213                       0.0012  23_[+1]_99
+ENC_MAX_0212                       0.0012  100_[-1]_22
+ENC_MAX_0207                       0.0012  120_[+1]_2
+ENC_MAX_0206                       0.0012  16_[+1]_106
+ENC_MAX_0205                       0.0012  22_[-1]_100
+ENC_MAX_0204                       0.0012  52_[+1]_70
+ENC_MAX_0201                       0.0012  42_[+1]_80
+ENC_MAX_0192                       0.0012  46_[+1]_76
+ENC_MAX_0186                       0.0012  70_[+1]_52
+ENC_MAX_0177                       0.0012  72_[-1]_50
+ENC_MAX_0176                       0.0012  57_[-1]_65
+ENC_MAX_0175                       0.0012  15_[-1]_107
+ENC_MAX_0172                       0.0012  88_[+1]_34
+ENC_MAX_0162                       0.0012  66_[-1]_56
+ENC_MAX_0154                       0.0012  55_[-1]_67
+ENC_MAX_0144                       0.0012  69_[-1]_53
+ENC_MAX_0142                       0.0012  9_[+1]_113
+ENC_MAX_0140                       0.0012  91_[+1]_31
+ENC_MAX_0130                       0.0012  16_[-1]_106
+ENC_MAX_0121                       0.0012  68_[-1]_54
+ENC_MAX_0115                       0.0012  61_[+1]_61
+ENC_MAX_0111                       0.0012  30_[-1]_92
+ENC_MAX_0104                       0.0012  81_[-1]_41
+ENC_MAX_0100                       0.0012  76_[-1]_46
+ENC_MAX_0093                       0.0012  88_[-1]_34
+ENC_MAX_0085                       0.0012  68_[-1]_54
+ENC_MAX_0082                       0.0012  72_[+1]_50
+ENC_MAX_0081                       0.0012  53_[-1]_69
+ENC_MAX_0080                       0.0012  79_[-1]_43
+ENC_MAX_0076                       0.0012  38_[+1]_84
+ENC_MAX_0075                       0.0012  78_[-1]_44
+ENC_MAX_0065                       0.0012  18_[+1]_104
+ENC_MAX_0058                       0.0012  111_[+1]_11
+ENC_MAX_0052                       0.0012  40_[+1]_82
+ENC_MAX_0051                       0.0012  63_[+1]_59
+ENC_MAX_0049                       0.0012  30_[-1]_92
+ENC_MAX_0047                       0.0012  49_[+1]_73
+ENC_MAX_0045                       0.0012  58_[-1]_64
+ENC_MAX_0042                       0.0012  118_[-1]_4
+ENC_MAX_0040                       0.0012  34_[+1]_88
+ENC_MAX_0039                       0.0012  47_[+1]_75
+ENC_MAX_0019                       0.0012  106_[-1]_16
+ENC_MAX_0018                       0.0012  74_[+1]_48
+ENC_MAX_0010                       0.0012  56_[-1]_66
+ENC_MAX_0009                       0.0012  78_[+1]_44
+ENC_MAX_0240                       0.0015  70_[+1]_52
+ENC_MAX_0197                       0.0015  53_[-1]_69
+ENC_MAX_0174                       0.0015  81_[-1]_41
+ENC_MAX_0141                       0.0015  97_[-1]_25
+ENC_MAX_0128                       0.0015  56_[-1]_66
+ENC_MAX_0119                       0.0015  78_[-1]_44
+ENC_MAX_0101                       0.0015  51_[+1]_71
+ENC_MAX_0097                       0.0015  73_[-1]_49
+ENC_MAX_0094                       0.0015  62_[-1]_60
+ENC_MAX_0048                       0.0015  51_[+1]_71
+ENC_MAX_0030                       0.0015  83_[-1]_39
+ENC_MAX_0003                       0.0015  110_[+1]_12
+ENC_MAX_0266                       0.0019  87_[+1]_35
+ENC_MAX_0249                       0.0019  95_[-1]_27
+ENC_MAX_0239                       0.0019  56_[+1]_66
+ENC_MAX_0231                       0.0019  105_[-1]_17
+ENC_MAX_0227                       0.0019  73_[+1]_49
+ENC_MAX_0126                       0.0019  93_[-1]_29
+ENC_MAX_0006                       0.0019  94_[+1]_28
+ENC_MAX_0271                       0.0022  42_[-1]_80
+ENC_MAX_0264                       0.0022  69_[-1]_53
+ENC_MAX_0253                       0.0022  46_[-1]_76
+ENC_MAX_0238                       0.0022  60_[+1]_62
+ENC_MAX_0199                       0.0022  34_[+1]_88
+ENC_MAX_0196                       0.0022  78_[-1]_44
+ENC_MAX_0166                       0.0022  44_[+1]_78
+ENC_MAX_0149                       0.0022  25_[-1]_97
+ENC_MAX_0133                       0.0022  108_[-1]_14
+ENC_MAX_0079                       0.0022  103_[+1]_19
+ENC_MAX_0064                       0.0022  36_[+1]_86
+ENC_MAX_0276                       0.0024  44_[+1]_78
+ENC_MAX_0208                       0.0024  122_[+1]
+ENC_MAX_0146                       0.0024  33_[-1]_89
+ENC_MAX_0038                       0.0024  63_[+1]_59
+ENC_MAX_0147                       0.0026  57_[-1]_65
+ENC_MAX_0117                       0.0026  9_[+1]_113
+ENC_MAX_0078                       0.0026  84_[+1]_38
+ENC_MAX_0272                       0.0027  24_[+1]_98
+ENC_MAX_0260                       0.0044  51_[-1]_71
+ENC_MAX_0118                       0.0047  14_[-1]_108
+ENC_MAX_0182                       0.0049  22_[-1]_100
+ENC_MAX_0053                       0.0052  113_[-1]_9
+ENC_MAX_0188                       0.0056  110_[-1]_12
+ENC_MAX_0298                       0.0066  74_[-1]_48
+ENC_MAX_0159                       0.0066  99_[+1]_23
+ENC_MAX_0228                       0.0081  84_[+1]_38
+ENC_MAX_0226                       0.0081  30_[+1]_92
+ENC_MAX_0022                       0.0081  45_[+1]_77
+ENC_MAX_0002                       0.0081  114_[+1]_8
+ENC_MAX_0011                       0.0086  108_[-1]_14
+ENC_MAX_0105                       0.0096  78_[-1]_44
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF CACGTG width=6 seqs=300
+ENC_MAX_0296             (  108) CACGTG  1 
+ENC_MAX_0294             (  113) CACGTG  1 
+ENC_MAX_0293             (   45) CACGTG  1 
+ENC_MAX_0292             (   59) CACGTG  1 
+ENC_MAX_0289             (   72) CACGTG  1 
+ENC_MAX_0287             (   63) CACGTG  1 
+ENC_MAX_0286             (   81) CACGTG  1 
+ENC_MAX_0282             (   46) CACGTG  1 
+ENC_MAX_0281             (   97) CACGTG  1 
+ENC_MAX_0280             (   90) CACGTG  1 
+ENC_MAX_0279             (  111) CACGTG  1 
+ENC_MAX_0278             (  113) CACGTG  1 
+ENC_MAX_0277             (   76) CACGTG  1 
+ENC_MAX_0275             (   50) CACGTG  1 
+ENC_MAX_0274             (   58) CACGTG  1 
+ENC_MAX_0273             (   63) CACGTG  1 
+ENC_MAX_0270             (   64) CACGTG  1 
+ENC_MAX_0267             (   49) CACGTG  1 
+ENC_MAX_0263             (   70) CACGTG  1 
+ENC_MAX_0262             (   49) CACGTG  1 
+ENC_MAX_0261             (   49) CACGTG  1 
+ENC_MAX_0259             (   42) CACGTG  1 
+ENC_MAX_0258             (   72) CACGTG  1 
+ENC_MAX_0257             (   11) CACGTG  1 
+ENC_MAX_0256             (   49) CACGTG  1 
+ENC_MAX_0255             (   40) CACGTG  1 
+ENC_MAX_0254             (   53) CACGTG  1 
+ENC_MAX_0251             (   72) CACGTG  1 
+ENC_MAX_0250             (   39) CACGTG  1 
+ENC_MAX_0248             (   52) CACGTG  1 
+ENC_MAX_0247             (   80) CACGTG  1 
+ENC_MAX_0245             (   73) CACGTG  1 
+ENC_MAX_0244             (   86) CACGTG  1 
+ENC_MAX_0243             (   50) CACGTG  1 
+ENC_MAX_0241             (   47) CACGTG  1 
+ENC_MAX_0237             (   70) CACGTG  1 
+ENC_MAX_0236             (   80) CACGTG  1 
+ENC_MAX_0235             (   44) CACGTG  1 
+ENC_MAX_0233             (   68) CACGTG  1 
+ENC_MAX_0230             (   67) CACGTG  1 
+ENC_MAX_0225             (   95) CACGTG  1 
+ENC_MAX_0224             (   88) CACGTG  1 
+ENC_MAX_0222             (   72) CACGTG  1 
+ENC_MAX_0221             (   61) CACGTG  1 
+ENC_MAX_0220             (  105) CACGTG  1 
+ENC_MAX_0219             (   63) CACGTG  1 
+ENC_MAX_0218             (   64) CACGTG  1 
+ENC_MAX_0215             (  107) CACGTG  1 
+ENC_MAX_0209             (   37) CACGTG  1 
+ENC_MAX_0203             (   76) CACGTG  1 
+ENC_MAX_0202             (   66) CACGTG  1 
+ENC_MAX_0200             (  107) CACGTG  1 
+ENC_MAX_0198             (  100) CACGTG  1 
+ENC_MAX_0194             (   88) CACGTG  1 
+ENC_MAX_0193             (   19) CACGTG  1 
+ENC_MAX_0191             (   11) CACGTG  1 
+ENC_MAX_0190             (   72) CACGTG  1 
+ENC_MAX_0189             (   29) CACGTG  1 
+ENC_MAX_0187             (   32) CACGTG  1 
+ENC_MAX_0184             (   83) CACGTG  1 
+ENC_MAX_0183             (   53) CACGTG  1 
+ENC_MAX_0181             (   91) CACGTG  1 
+ENC_MAX_0180             (   53) CACGTG  1 
+ENC_MAX_0178             (   69) CACGTG  1 
+ENC_MAX_0173             (  102) CACGTG  1 
+ENC_MAX_0169             (   76) CACGTG  1 
+ENC_MAX_0168             (   23) CACGTG  1 
+ENC_MAX_0167             (   82) CACGTG  1 
+ENC_MAX_0165             (  121) CACGTG  1 
+ENC_MAX_0164             (   37) CACGTG  1 
+ENC_MAX_0163             (   97) CACGTG  1 
+ENC_MAX_0161             (   75) CACGTG  1 
+ENC_MAX_0160             (   37) CACGTG  1 
+ENC_MAX_0158             (   55) CACGTG  1 
+ENC_MAX_0157             (   39) CACGTG  1 
+ENC_MAX_0156             (  102) CACGTG  1 
+ENC_MAX_0155             (    8) CACGTG  1 
+ENC_MAX_0151             (   64) CACGTG  1 
+ENC_MAX_0150             (   90) CACGTG  1 
+ENC_MAX_0148             (   41) CACGTG  1 
+ENC_MAX_0145             (  105) CACGTG  1 
+ENC_MAX_0143             (   83) CACGTG  1 
+ENC_MAX_0139             (   59) CACGTG  1 
+ENC_MAX_0137             (   46) CACGTG  1 
+ENC_MAX_0136             (   43) CACGTG  1 
+ENC_MAX_0135             (   52) CACGTG  1 
+ENC_MAX_0134             (   47) CACGTG  1 
+ENC_MAX_0132             (  114) CACGTG  1 
+ENC_MAX_0131             (   43) CACGTG  1 
+ENC_MAX_0129             (   79) CACGTG  1 
+ENC_MAX_0125             (   64) CACGTG  1 
+ENC_MAX_0124             (   52) CACGTG  1 
+ENC_MAX_0123             (   59) CACGTG  1 
+ENC_MAX_0122             (   83) CACGTG  1 
+ENC_MAX_0120             (   19) CACGTG  1 
+ENC_MAX_0116             (   76) CACGTG  1 
+ENC_MAX_0114             (   96) CACGTG  1 
+ENC_MAX_0113             (   49) CACGTG  1 
+ENC_MAX_0110             (   84) CACGTG  1 
+ENC_MAX_0109             (  109) CACGTG  1 
+ENC_MAX_0108             (   48) CACGTG  1 
+ENC_MAX_0106             (   92) CACGTG  1 
+ENC_MAX_0102             (   75) CACGTG  1 
+ENC_MAX_0099             (   32) CACGTG  1 
+ENC_MAX_0098             (   68) CACGTG  1 
+ENC_MAX_0096             (   57) CACGTG  1 
+ENC_MAX_0095             (   46) CACGTG  1 
+ENC_MAX_0092             (   38) CACGTG  1 
+ENC_MAX_0091             (   86) CACGTG  1 
+ENC_MAX_0090             (  114) CACGTG  1 
+ENC_MAX_0089             (   25) CACGTG  1 
+ENC_MAX_0087             (   92) CACGTG  1 
+ENC_MAX_0086             (   72) CACGTG  1 
+ENC_MAX_0084             (   36) CACGTG  1 
+ENC_MAX_0077             (   53) CACGTG  1 
+ENC_MAX_0074             (   15) CACGTG  1 
+ENC_MAX_0073             (   86) CACGTG  1 
+ENC_MAX_0072             (   60) CACGTG  1 
+ENC_MAX_0071             (  121) CACGTG  1 
+ENC_MAX_0070             (   59) CACGTG  1 
+ENC_MAX_0067             (  117) CACGTG  1 
+ENC_MAX_0066             (   58) CACGTG  1 
+ENC_MAX_0063             (   22) CACGTG  1 
+ENC_MAX_0062             (   50) CACGTG  1 
+ENC_MAX_0061             (   69) CACGTG  1 
+ENC_MAX_0060             (   35) CACGTG  1 
+ENC_MAX_0059             (   35) CACGTG  1 
+ENC_MAX_0057             (   77) CACGTG  1 
+ENC_MAX_0055             (   69) CACGTG  1 
+ENC_MAX_0046             (   14) CACGTG  1 
+ENC_MAX_0044             (   43) CACGTG  1 
+ENC_MAX_0043             (   20) CACGTG  1 
+ENC_MAX_0041             (   53) CACGTG  1 
+ENC_MAX_0037             (   43) CACGTG  1 
+ENC_MAX_0034             (   73) CACGTG  1 
+ENC_MAX_0033             (  103) CACGTG  1 
+ENC_MAX_0032             (   50) CACGTG  1 
+ENC_MAX_0028             (   75) CACGTG  1 
+ENC_MAX_0027             (   73) CACGTG  1 
+ENC_MAX_0026             (   84) CACGTG  1 
+ENC_MAX_0025             (   36) CACGTG  1 
+ENC_MAX_0024             (   13) CACGTG  1 
+ENC_MAX_0023             (   94) CACGTG  1 
+ENC_MAX_0021             (   77) CACGTG  1 
+ENC_MAX_0020             (   83) CACGTG  1 
+ENC_MAX_0017             (   65) CACGTG  1 
+ENC_MAX_0016             (   80) CACGTG  1 
+ENC_MAX_0015             (   85) CACGTG  1 
+ENC_MAX_0013             (   64) CACGTG  1 
+ENC_MAX_0012             (  109) CACGTG  1 
+ENC_MAX_0008             (   42) CACGTG  1 
+ENC_MAX_0007             (   95) CACGTG  1 
+ENC_MAX_0005             (   72) CACGTG  1 
+ENC_MAX_0004             (   48) CACGTG  1 
+ENC_MAX_0001             (   54) CACGTG  1 
+ENC_MAX_0291             (   80) CACATG  1 
+ENC_MAX_0285             (  111) CACATG  1 
+ENC_MAX_0283             (   75) CACATG  1 
+ENC_MAX_0269             (   22) CACATG  1 
+ENC_MAX_0246             (   39) CACATG  1 
+ENC_MAX_0242             (   26) CACATG  1 
+ENC_MAX_0229             (   69) CACATG  1 
+ENC_MAX_0223             (   80) CACATG  1 
+ENC_MAX_0217             (   45) CACATG  1 
+ENC_MAX_0216             (   73) CACATG  1 
+ENC_MAX_0214             (   95) CACATG  1 
+ENC_MAX_0211             (  108) CACATG  1 
+ENC_MAX_0210             (   44) CACATG  1 
+ENC_MAX_0195             (   70) CACATG  1 
+ENC_MAX_0185             (   86) CACATG  1 
+ENC_MAX_0179             (   54) CACATG  1 
+ENC_MAX_0171             (   56) CACATG  1 
+ENC_MAX_0170             (   29) CACATG  1 
+ENC_MAX_0153             (   83) CACATG  1 
+ENC_MAX_0152             (   56) CACATG  1 
+ENC_MAX_0138             (   40) CACATG  1 
+ENC_MAX_0127             (   21) CACATG  1 
+ENC_MAX_0112             (   34) CACATG  1 
+ENC_MAX_0107             (   37) CACATG  1 
+ENC_MAX_0103             (   33) CACATG  1 
+ENC_MAX_0088             (   44) CACATG  1 
+ENC_MAX_0083             (   34) CACATG  1 
+ENC_MAX_0069             (   77) CACATG  1 
+ENC_MAX_0068             (  110) CACATG  1 
+ENC_MAX_0056             (   36) CACATG  1 
+ENC_MAX_0054             (   55) CACATG  1 
+ENC_MAX_0050             (   80) CACATG  1 
+ENC_MAX_0036             (   60) CACATG  1 
+ENC_MAX_0035             (   76) CACATG  1 
+ENC_MAX_0031             (   81) CACATG  1 
+ENC_MAX_0029             (  107) CACATG  1 
+ENC_MAX_0014             (   44) CACATG  1 
+ENC_MAX_0300             (   66) CGCGTG  1 
+ENC_MAX_0299             (   37) CGCGTG  1 
+ENC_MAX_0297             (   72) CGCGTG  1 
+ENC_MAX_0295             (   81) CGCGTG  1 
+ENC_MAX_0290             (   44) CGCGTG  1 
+ENC_MAX_0288             (   26) CGCGTG  1 
+ENC_MAX_0284             (   56) CGCGTG  1 
+ENC_MAX_0268             (   27) CGCGTG  1 
+ENC_MAX_0265             (   62) CGCGTG  1 
+ENC_MAX_0252             (   69) CGCGTG  1 
+ENC_MAX_0234             (   45) CGCGTG  1 
+ENC_MAX_0232             (   81) CGCGTG  1 
+ENC_MAX_0213             (   24) CGCGTG  1 
+ENC_MAX_0212             (  101) CGCGTG  1 
+ENC_MAX_0207             (  121) CGCGTG  1 
+ENC_MAX_0206             (   17) CGCGTG  1 
+ENC_MAX_0205             (   23) CGCGTG  1 
+ENC_MAX_0204             (   53) CGCGTG  1 
+ENC_MAX_0201             (   43) CGCGTG  1 
+ENC_MAX_0192             (   47) CGCGTG  1 
+ENC_MAX_0186             (   71) CGCGTG  1 
+ENC_MAX_0177             (   73) CGCGTG  1 
+ENC_MAX_0176             (   58) CGCGTG  1 
+ENC_MAX_0175             (   16) CGCGTG  1 
+ENC_MAX_0172             (   89) CGCGTG  1 
+ENC_MAX_0162             (   67) CGCGTG  1 
+ENC_MAX_0154             (   56) CGCGTG  1 
+ENC_MAX_0144             (   70) CGCGTG  1 
+ENC_MAX_0142             (   10) CGCGTG  1 
+ENC_MAX_0140             (   92) CGCGTG  1 
+ENC_MAX_0130             (   17) CGCGTG  1 
+ENC_MAX_0121             (   69) CGCGTG  1 
+ENC_MAX_0115             (   62) CGCGTG  1 
+ENC_MAX_0111             (   31) CGCGTG  1 
+ENC_MAX_0104             (   82) CGCGTG  1 
+ENC_MAX_0100             (   77) CGCGTG  1 
+ENC_MAX_0093             (   89) CGCGTG  1 
+ENC_MAX_0085             (   69) CGCGTG  1 
+ENC_MAX_0082             (   73) CGCGTG  1 
+ENC_MAX_0081             (   54) CGCGTG  1 
+ENC_MAX_0080             (   80) CGCGTG  1 
+ENC_MAX_0076             (   39) CGCGTG  1 
+ENC_MAX_0075             (   79) CGCGTG  1 
+ENC_MAX_0065             (   19) CGCGTG  1 
+ENC_MAX_0058             (  112) CGCGTG  1 
+ENC_MAX_0052             (   41) CGCGTG  1 
+ENC_MAX_0051             (   64) CGCGTG  1 
+ENC_MAX_0049             (   31) CGCGTG  1 
+ENC_MAX_0047             (   50) CGCGTG  1 
+ENC_MAX_0045             (   59) CGCGTG  1 
+ENC_MAX_0042             (  119) CGCGTG  1 
+ENC_MAX_0040             (   35) CGCGTG  1 
+ENC_MAX_0039             (   48) CGCGTG  1 
+ENC_MAX_0019             (  107) CGCGTG  1 
+ENC_MAX_0018             (   75) CGCGTG  1 
+ENC_MAX_0010             (   57) CGCGTG  1 
+ENC_MAX_0009             (   79) CGCGTG  1 
+ENC_MAX_0240             (   71) CTCGTG  1 
+ENC_MAX_0197             (   54) CTCGTG  1 
+ENC_MAX_0174             (   82) CTCGTG  1 
+ENC_MAX_0141             (   98) CTCGTG  1 
+ENC_MAX_0128             (   57) CTCGTG  1 
+ENC_MAX_0119             (   79) CTCGTG  1 
+ENC_MAX_0101             (   52) CTCGTG  1 
+ENC_MAX_0097             (   74) CTCGTG  1 
+ENC_MAX_0094             (   63) CTCGTG  1 
+ENC_MAX_0048             (   52) CTCGTG  1 
+ENC_MAX_0030             (   84) CTCGTG  1 
+ENC_MAX_0003             (  111) CTCGTG  1 
+ENC_MAX_0266             (   88) CGCATG  1 
+ENC_MAX_0249             (   96) CGCATG  1 
+ENC_MAX_0239             (   57) CGCATG  1 
+ENC_MAX_0231             (  106) CGCATG  1 
+ENC_MAX_0227             (   74) CGCATG  1 
+ENC_MAX_0126             (   94) CGCATG  1 
+ENC_MAX_0006             (   95) CGCATG  1 
+ENC_MAX_0271             (   43) CACCTG  1 
+ENC_MAX_0264             (   70) CACCTG  1 
+ENC_MAX_0253             (   47) CACCTG  1 
+ENC_MAX_0238             (   61) CACCTG  1 
+ENC_MAX_0199             (   35) CACCTG  1 
+ENC_MAX_0196             (   79) CACCTG  1 
+ENC_MAX_0166             (   45) CACCTG  1 
+ENC_MAX_0149             (   26) CACCTG  1 
+ENC_MAX_0133             (  109) CACCTG  1 
+ENC_MAX_0079             (  104) CACCTG  1 
+ENC_MAX_0064             (   37) CACCTG  1 
+ENC_MAX_0276             (   45) CAAGTG  1 
+ENC_MAX_0208             (  123) CAAGTG  1 
+ENC_MAX_0146             (   34) CAAGTG  1 
+ENC_MAX_0038             (   64) CAAGTG  1 
+ENC_MAX_0147             (   58) CTCATG  1 
+ENC_MAX_0117             (   10) CTCATG  1 
+ENC_MAX_0078             (   85) CTCATG  1 
+ENC_MAX_0272             (   25) CAAATG  1 
+ENC_MAX_0260             (   52) CGCCTG  1 
+ENC_MAX_0118             (   15) CGAGTG  1 
+ENC_MAX_0182             (   23) CAGATG  1 
+ENC_MAX_0053             (  114) CTCCTG  1 
+ENC_MAX_0188             (  111) CACACG  1 
+ENC_MAX_0298             (   75) CGGGTG  1 
+ENC_MAX_0159             (  100) CGGGTG  1 
+ENC_MAX_0228             (   85) CGCGCG  1 
+ENC_MAX_0226             (   31) CGCGCG  1 
+ENC_MAX_0022             (   46) CGCGCG  1 
+ENC_MAX_0002             (  115) CGCGCG  1 
+ENC_MAX_0011             (  109) CTGGTG  1 
+ENC_MAX_0105             (   79) CTCGCG  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 6 n= 36900 bayes= 6.93074 E= 4.3e-078 
+ -1487    158  -1487  -1487 
+   207  -1487    -47   -147 
+  -306    154   -464  -1487 
+     0   -294    124  -1487 
+ -1487   -406  -1487    256 
+ -1487  -1487    158  -1487 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 6 nsites= 300 E= 4.3e-078 
+ 0.000000  1.000000  0.000000  0.000000 
+ 0.700000  0.000000  0.240000  0.060000 
+ 0.020000  0.966667  0.013333  0.000000 
+ 0.166667  0.043333  0.790000  0.000000 
+ 0.000000  0.020000  0.000000  0.980000 
+ 0.000000  0.000000  1.000000  0.000000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACGTG MEME-1 regular expression
+--------------------------------------------------------------------------------
+C[AG]CGTG
+--------------------------------------------------------------------------------
+
+
+
+
+Time 15.63 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+ENC_MAX_0001                     8.09e-02  128
+ENC_MAX_0002                     6.59e-01  128
+ENC_MAX_0003                     3.16e-01  128
+ENC_MAX_0004                     8.09e-02  128
+ENC_MAX_0005                     8.09e-02  128
+ENC_MAX_0006                     3.71e-01  128
+ENC_MAX_0007                     8.09e-02  128
+ENC_MAX_0008                     8.09e-02  128
+ENC_MAX_0009                     2.56e-01  128
+ENC_MAX_0010                     2.56e-01  128
+ENC_MAX_0011                     8.79e-01  128
+ENC_MAX_0012                     8.09e-02  128
+ENC_MAX_0013                     8.09e-02  128
+ENC_MAX_0014                     1.19e-01  128
+ENC_MAX_0015                     8.09e-02  128
+ENC_MAX_0016                     8.09e-02  128
+ENC_MAX_0017                     8.09e-02  128
+ENC_MAX_0018                     2.56e-01  128
+ENC_MAX_0019                     2.56e-01  128
+ENC_MAX_0020                     8.09e-02  128
+ENC_MAX_0021                     8.09e-02  128
+ENC_MAX_0022                     6.59e-01  128
+ENC_MAX_0023                     8.09e-02  128
+ENC_MAX_0024                     8.09e-02  128
+ENC_MAX_0025                     8.09e-02  128
+ENC_MAX_0026                     8.09e-02  128
+ENC_MAX_0027                     8.09e-02  128
+ENC_MAX_0028                     8.09e-02  128
+ENC_MAX_0029                     1.19e-01  128
+ENC_MAX_0030                     3.16e-01  128
+ENC_MAX_0031                     1.19e-01  128
+ENC_MAX_0032                     8.09e-02  128
+ENC_MAX_0033                     8.09e-02  128
+ENC_MAX_0034                     8.09e-02  128
+ENC_MAX_0035                     1.19e-01  128
+ENC_MAX_0036                     1.19e-01  128
+ENC_MAX_0037                     8.09e-02  128
+ENC_MAX_0038                     4.46e-01  128
+ENC_MAX_0039                     2.56e-01  128
+ENC_MAX_0040                     2.56e-01  128
+ENC_MAX_0041                     8.09e-02  128
+ENC_MAX_0042                     2.56e-01  128
+ENC_MAX_0043                     8.09e-02  128
+ENC_MAX_0044                     8.09e-02  128
+ENC_MAX_0045                     2.56e-01  128
+ENC_MAX_0046                     8.09e-02  128
+ENC_MAX_0047                     2.56e-01  128
+ENC_MAX_0048                     3.16e-01  128
+ENC_MAX_0049                     2.56e-01  128
+ENC_MAX_0050                     1.19e-01  128
+ENC_MAX_0051                     2.56e-01  128
+ENC_MAX_0052                     2.56e-01  128
+ENC_MAX_0053                     7.24e-01  128
+ENC_MAX_0054                     1.19e-01  128
+ENC_MAX_0055                     8.09e-02  128
+ENC_MAX_0056                     1.19e-01  128
+ENC_MAX_0057                     8.09e-02  128
+ENC_MAX_0058                     2.56e-01  128
+ENC_MAX_0059                     8.09e-02  128
+ENC_MAX_0060                     8.09e-02  128
+ENC_MAX_0061                     8.09e-02  128
+ENC_MAX_0062                     8.09e-02  128
+ENC_MAX_0063                     8.09e-02  128
+ENC_MAX_0064                     4.22e-01  128
+ENC_MAX_0065                     2.56e-01  128
+ENC_MAX_0066                     8.09e-02  128
+ENC_MAX_0067                     8.09e-02  128
+ENC_MAX_0068                     1.19e-01  128
+ENC_MAX_0069                     1.19e-01  128
+ENC_MAX_0070                     8.09e-02  128
+ENC_MAX_0071                     8.09e-02  128
+ENC_MAX_0072                     8.09e-02  128
+ENC_MAX_0073                     8.09e-02  128
+ENC_MAX_0074                     8.09e-02  128
+ENC_MAX_0075                     2.56e-01  128
+ENC_MAX_0076                     2.56e-01  128
+ENC_MAX_0077                     8.09e-02  128
+ENC_MAX_0078                     4.69e-01  128
+ENC_MAX_0079                     4.22e-01  128
+ENC_MAX_0080                     2.56e-01  128
+ENC_MAX_0081                     2.56e-01  128
+ENC_MAX_0082                     2.56e-01  128
+ENC_MAX_0083                     1.19e-01  128
+ENC_MAX_0084                     8.09e-02  128
+ENC_MAX_0085                     2.56e-01  128
+ENC_MAX_0086                     8.09e-02  128
+ENC_MAX_0087                     8.09e-02  128
+ENC_MAX_0088                     1.19e-01  128
+ENC_MAX_0089                     8.09e-02  128
+ENC_MAX_0090                     8.09e-02  128
+ENC_MAX_0091                     8.09e-02  128
+ENC_MAX_0092                     8.09e-02  128
+ENC_MAX_0093                     2.56e-01  128
+ENC_MAX_0094                     3.16e-01  128
+ENC_MAX_0095                     8.09e-02  128
+ENC_MAX_0096                     8.09e-02  128
+ENC_MAX_0097                     3.16e-01  128
+ENC_MAX_0098                     8.09e-02  128
+ENC_MAX_0099                     8.09e-02  128
+ENC_MAX_0100                     2.56e-01  128
+ENC_MAX_0101                     3.16e-01  128
+ENC_MAX_0102                     8.09e-02  128
+ENC_MAX_0103                     1.19e-01  128
+ENC_MAX_0104                     2.56e-01  128
+ENC_MAX_0105                     9.07e-01  128
+ENC_MAX_0106                     8.09e-02  128
+ENC_MAX_0107                     1.19e-01  128
+ENC_MAX_0108                     8.09e-02  128
+ENC_MAX_0109                     8.09e-02  128
+ENC_MAX_0110                     8.09e-02  128
+ENC_MAX_0111                     2.56e-01  128
+ENC_MAX_0112                     1.19e-01  128
+ENC_MAX_0113                     8.09e-02  128
+ENC_MAX_0114                     8.09e-02  128
+ENC_MAX_0115                     2.56e-01  128
+ENC_MAX_0116                     8.09e-02  128
+ENC_MAX_0117                     4.69e-01  128
+ENC_MAX_0118                     6.87e-01  128
+ENC_MAX_0119                     3.16e-01  128
+ENC_MAX_0120                     8.09e-02  128
+ENC_MAX_0121                     2.56e-01  128
+ENC_MAX_0122                     8.09e-02  128
+ENC_MAX_0123                     8.09e-02  128
+ENC_MAX_0124                     8.09e-02  128
+ENC_MAX_0125                     8.09e-02  128
+ENC_MAX_0126                     3.71e-01  128
+ENC_MAX_0127                     1.19e-01  128
+ENC_MAX_0128                     3.16e-01  128
+ENC_MAX_0129                     8.09e-02  128
+ENC_MAX_0130                     2.56e-01  128
+ENC_MAX_0131                     8.09e-02  128
+ENC_MAX_0132                     8.09e-02  128
+ENC_MAX_0133                     3.16e-01  128
+ENC_MAX_0134                     8.09e-02  128
+ENC_MAX_0135                     8.09e-02  128
+ENC_MAX_0136                     8.09e-02  128
+ENC_MAX_0137                     8.09e-02  128
+ENC_MAX_0138                     1.19e-01  128
+ENC_MAX_0139                     8.09e-02  128
+ENC_MAX_0140                     2.56e-01  128
+ENC_MAX_0141                     3.16e-01  128
+ENC_MAX_0142                     2.56e-01  128
+ENC_MAX_0143                     8.09e-02  128
+ENC_MAX_0144                     2.56e-01  128
+ENC_MAX_0145                     8.09e-02  128
+ENC_MAX_0146                     4.46e-01  128
+ENC_MAX_0147                     4.69e-01  128
+ENC_MAX_0148                     8.09e-02  128
+ENC_MAX_0149                     3.16e-01  128
+ENC_MAX_0150                     8.09e-02  128
+ENC_MAX_0151                     8.09e-02  128
+ENC_MAX_0152                     1.19e-01  128
+ENC_MAX_0153                     1.19e-01  128
+ENC_MAX_0154                     2.56e-01  128
+ENC_MAX_0155                     8.09e-02  128
+ENC_MAX_0156                     8.09e-02  128
+ENC_MAX_0157                     8.09e-02  128
+ENC_MAX_0158                     8.09e-02  128
+ENC_MAX_0159                     8.04e-01  128
+ENC_MAX_0160                     8.09e-02  128
+ENC_MAX_0161                     8.09e-02  128
+ENC_MAX_0162                     2.56e-01  128
+ENC_MAX_0163                     8.09e-02  128
+ENC_MAX_0164                     8.09e-02  128
+ENC_MAX_0165                     8.09e-02  128
+ENC_MAX_0166                     4.22e-01  128
+ENC_MAX_0167                     8.09e-02  128
+ENC_MAX_0168                     8.09e-02  128
+ENC_MAX_0169                     8.09e-02  128
+ENC_MAX_0170                     1.19e-01  128
+ENC_MAX_0171                     1.19e-01  128
+ENC_MAX_0172                     2.56e-01  128
+ENC_MAX_0173                     8.09e-02  128
+ENC_MAX_0174                     3.16e-01  128
+ENC_MAX_0175                     2.56e-01  128
+ENC_MAX_0176                     2.56e-01  128
+ENC_MAX_0177                     2.56e-01  128
+ENC_MAX_0178                     8.09e-02  128
+ENC_MAX_0179                     1.19e-01  128
+ENC_MAX_0180                     8.09e-02  128
+ENC_MAX_0181                     8.09e-02  128
+ENC_MAX_0182                     7.00e-01  128
+ENC_MAX_0183                     8.09e-02  128
+ENC_MAX_0184                     8.09e-02  128
+ENC_MAX_0185                     1.19e-01  128
+ENC_MAX_0186                     2.56e-01  128
+ENC_MAX_0187                     8.09e-02  128
+ENC_MAX_0188                     3.71e-01  128
+ENC_MAX_0189                     8.09e-02  128
+ENC_MAX_0190                     8.09e-02  128
+ENC_MAX_0191                     8.09e-02  128
+ENC_MAX_0192                     2.56e-01  128
+ENC_MAX_0193                     8.09e-02  128
+ENC_MAX_0194                     8.09e-02  128
+ENC_MAX_0195                     1.19e-01  128
+ENC_MAX_0196                     3.16e-01  128
+ENC_MAX_0197                     3.16e-01  128
+ENC_MAX_0198                     8.09e-02  128
+ENC_MAX_0199                     4.22e-01  128
+ENC_MAX_0200                     8.09e-02  128
+ENC_MAX_0201                     2.56e-01  128
+ENC_MAX_0202                     8.09e-02  128
+ENC_MAX_0203                     8.09e-02  128
+ENC_MAX_0204                     2.56e-01  128
+ENC_MAX_0205                     2.56e-01  128
+ENC_MAX_0206                     2.56e-01  128
+ENC_MAX_0207                     2.56e-01  128
+ENC_MAX_0208                     3.71e-01  128
+ENC_MAX_0209                     8.09e-02  128
+ENC_MAX_0210                     1.19e-01  128
+ENC_MAX_0211                     1.19e-01  128
+ENC_MAX_0212                     2.56e-01  128
+ENC_MAX_0213                     2.56e-01  128
+ENC_MAX_0214                     1.19e-01  128
+ENC_MAX_0215                     8.09e-02  128
+ENC_MAX_0216                     1.19e-01  128
+ENC_MAX_0217                     1.19e-01  128
+ENC_MAX_0218                     8.09e-02  128
+ENC_MAX_0219                     8.09e-02  128
+ENC_MAX_0220                     8.09e-02  128
+ENC_MAX_0221                     8.09e-02  128
+ENC_MAX_0222                     8.09e-02  128
+ENC_MAX_0223                     1.19e-01  128
+ENC_MAX_0224                     8.09e-02  128
+ENC_MAX_0225                     8.09e-02  128
+ENC_MAX_0226                     8.66e-01  128
+ENC_MAX_0227                     3.71e-01  128
+ENC_MAX_0228                     6.59e-01  128
+ENC_MAX_0229                     1.19e-01  128
+ENC_MAX_0230                     8.09e-02  128
+ENC_MAX_0231                     3.71e-01  128
+ENC_MAX_0232                     2.56e-01  128
+ENC_MAX_0233                     8.09e-02  128
+ENC_MAX_0234                     2.56e-01  128
+ENC_MAX_0235                     8.09e-02  128
+ENC_MAX_0236                     8.09e-02  128
+ENC_MAX_0237                     8.09e-02  128
+ENC_MAX_0238                     3.16e-01  128
+ENC_MAX_0239                     3.71e-01  128
+ENC_MAX_0240                     3.16e-01  128
+ENC_MAX_0241                     8.09e-02  128
+ENC_MAX_0242                     1.19e-01  128
+ENC_MAX_0243                     8.09e-02  128
+ENC_MAX_0244                     8.09e-02  128
+ENC_MAX_0245                     8.09e-02  128
+ENC_MAX_0246                     1.19e-01  128
+ENC_MAX_0247                     8.09e-02  128
+ENC_MAX_0248                     8.09e-02  128
+ENC_MAX_0249                     3.71e-01  128
+ENC_MAX_0250                     8.09e-02  128
+ENC_MAX_0251                     8.09e-02  128
+ENC_MAX_0252                     2.56e-01  128
+ENC_MAX_0253                     4.22e-01  128
+ENC_MAX_0254                     8.09e-02  128
+ENC_MAX_0255                     8.09e-02  128
+ENC_MAX_0256                     8.09e-02  128
+ENC_MAX_0257                     8.09e-02  128
+ENC_MAX_0258                     8.09e-02  128
+ENC_MAX_0259                     8.09e-02  128
+ENC_MAX_0260                     6.59e-01  128
+ENC_MAX_0261                     8.09e-02  128
+ENC_MAX_0262                     8.09e-02  128
+ENC_MAX_0263                     8.09e-02  128
+ENC_MAX_0264                     4.22e-01  128
+ENC_MAX_0265                     2.56e-01  128
+ENC_MAX_0266                     3.71e-01  128
+ENC_MAX_0267                     8.09e-02  128
+ENC_MAX_0268                     2.56e-01  128
+ENC_MAX_0269                     1.19e-01  128
+ENC_MAX_0270                     8.09e-02  128
+ENC_MAX_0271                     4.22e-01  128
+ENC_MAX_0272                     4.80e-01  128
+ENC_MAX_0273                     8.09e-02  128
+ENC_MAX_0274                     8.09e-02  128
+ENC_MAX_0275                     8.09e-02  128
+ENC_MAX_0276                     4.46e-01  128
+ENC_MAX_0277                     8.09e-02  128
+ENC_MAX_0278                     8.09e-02  128
+ENC_MAX_0279                     8.09e-02  128
+ENC_MAX_0280                     8.09e-02  128
+ENC_MAX_0281                     8.09e-02  128
+ENC_MAX_0282                     8.09e-02  128
+ENC_MAX_0283                     1.19e-01  128
+ENC_MAX_0284                     2.56e-01  128
+ENC_MAX_0285                     1.19e-01  128
+ENC_MAX_0286                     8.09e-02  128
+ENC_MAX_0287                     8.09e-02  128
+ENC_MAX_0288                     2.56e-01  128
+ENC_MAX_0289                     8.09e-02  128
+ENC_MAX_0290                     2.56e-01  128
+ENC_MAX_0291                     1.19e-01  128
+ENC_MAX_0292                     8.09e-02  128
+ENC_MAX_0293                     8.09e-02  128
+ENC_MAX_0294                     8.09e-02  128
+ENC_MAX_0295                     2.56e-01  128
+ENC_MAX_0296                     8.09e-02  128
+ENC_MAX_0297                     2.56e-01  128
+ENC_MAX_0298                     7.57e-01  128
+ENC_MAX_0299                     2.56e-01  128
+ENC_MAX_0300                     2.56e-01  128
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because requested number of motifs (1) found.
+********************************************************************************
+
+CPU: bars-MacBook-Air.local
+
+********************************************************************************

@@ -1,0 +1,223 @@
+{
+  "device_info": {
+    "cpu_available": true,
+    "mps_available": false,
+    "mps_built": true,
+    "cuda_available": false,
+    "selected_device": "cpu"
+  },
+  "smoke_test": {
+    "passed": true,
+    "num_batches": 2,
+    "batch_losses": [
+      1.472868,
+      1.579771
+    ],
+    "max_grad_norm": 1.7889,
+    "runtime_s": 0.1152
+  },
+  "overfit_test": {
+    "passed": true,
+    "subset_size": 8,
+    "steps": 400,
+    "initial_loss": 1.464235,
+    "final_loss": 6.5e-05,
+    "final_f1": 1.0,
+    "final_iou": 1.0,
+    "runtime_s": 2.7525
+  },
+  "training": {
+    "model_config": {
+      "vocab_size": 5,
+      "seq_length": 128,
+      "d_model": 32,
+      "n_heads": 2,
+      "n_layers": 1,
+      "d_ff": 64,
+      "dropout": 0.1
+    },
+    "training_config": {
+      "batch_size": 64,
+      "max_epochs": 15,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "early_stopping_patience": 3,
+      "seed": 42,
+      "grad_clip_norm": 1.0,
+      "rc_augment_prob": 0.5,
+      "epoch_eval_threshold": 0.5,
+      "checkpoint_metric": "val_loss"
+    },
+    "device": "cpu",
+    "trainable_parameters": 8737,
+    "train_samples": 2100,
+    "val_samples": 450,
+    "train_positive_bases": 23520,
+    "train_negative_bases": 245280,
+    "pos_weight": 10.428571,
+    "checkpoint_selection_criterion": "min val_loss",
+    "best_epoch": 14,
+    "best_val_f1": 0.191727,
+    "best_val_loss": 1.228692,
+    "epochs_completed": 15,
+    "early_stopped": false,
+    "total_training_duration_s": 19.3648,
+    "checkpoint_path": "/Users/baris/Desktop/NodeFlow/MotifLab/checkpoints/transformer_best.pt"
+  },
+  "validation_inference_time_s": 0.041732,
+  "validation_overall_thr_0.5": {
+    "n_sequences": 450,
+    "n_positive": 360,
+    "n_negative": 90,
+    "base_precision": 0.1152,
+    "base_recall": 0.572,
+    "base_f1": 0.1917,
+    "base_iou": 0.106,
+    "mean_localization_iou_pos": 0.1284,
+    "motif_detection_rate": 0.2444,
+    "exact_start_accuracy": 0.0083,
+    "mae_start_matched": 9.045,
+    "n_missed": 272,
+    "neg_fp_sequence_rate": 1.0,
+    "neg_n_fp_sequences": 90,
+    "neg_mean_fp_bases": 54.578,
+    "neg_base_specificity": 0.5736
+  },
+  "validation_threshold_calibration": {
+    "threshold": 0.525,
+    "f1": 0.192799,
+    "precision": 0.117261,
+    "recall": 0.541865,
+    "balanced_accuracy": 0.575356
+  },
+  "validation_overall_thr_calibrated": {
+    "n_sequences": 450,
+    "n_positive": 360,
+    "n_negative": 90,
+    "base_precision": 0.1173,
+    "base_recall": 0.5419,
+    "base_f1": 0.1928,
+    "base_iou": 0.1067,
+    "mean_localization_iou_pos": 0.1289,
+    "motif_detection_rate": 0.2528,
+    "exact_start_accuracy": 0.0056,
+    "mae_start_matched": 9.637,
+    "n_missed": 269,
+    "neg_fp_sequence_rate": 1.0,
+    "neg_n_fp_sequences": 90,
+    "neg_mean_fp_bases": 50.8,
+    "neg_base_specificity": 0.6031
+  },
+  "validation_per_tf": {
+    "MAX": {
+      "threshold_0.5": {
+        "n_sequences": 120,
+        "n_positive": 120,
+        "n_negative": 0,
+        "base_precision": 0.057,
+        "base_recall": 0.5222,
+        "base_f1": 0.1028,
+        "base_iou": 0.0542,
+        "mean_localization_iou_pos": 0.055,
+        "motif_detection_rate": 0.0917,
+        "exact_start_accuracy": 0.0083,
+        "mae_start_matched": 4.0,
+        "n_missed": 109
+      },
+      "threshold_calibrated": {
+        "n_sequences": 120,
+        "n_positive": 120,
+        "n_negative": 0,
+        "base_precision": 0.0569,
+        "base_recall": 0.4861,
+        "base_f1": 0.1018,
+        "base_iou": 0.0536,
+        "mean_localization_iou_pos": 0.0542,
+        "motif_detection_rate": 0.075,
+        "exact_start_accuracy": 0.0,
+        "mae_start_matched": 4.444,
+        "n_missed": 111
+      },
+      "window_arg_max_exact_start_acc": 0.0083,
+      "window_arg_max_mae_start": 33.217
+    },
+    "CTCF": {
+      "threshold_0.5": {
+        "n_sequences": 120,
+        "n_positive": 120,
+        "n_negative": 0,
+        "base_precision": 0.1568,
+        "base_recall": 0.5944,
+        "base_f1": 0.2481,
+        "base_iou": 0.1416,
+        "mean_localization_iou_pos": 0.1436,
+        "motif_detection_rate": 0.3,
+        "exact_start_accuracy": 0.0167,
+        "mae_start_matched": 6.972,
+        "n_missed": 84
+      },
+      "threshold_calibrated": {
+        "n_sequences": 120,
+        "n_positive": 120,
+        "n_negative": 0,
+        "base_precision": 0.1587,
+        "base_recall": 0.5578,
+        "base_f1": 0.2471,
+        "base_iou": 0.141,
+        "mean_localization_iou_pos": 0.1438,
+        "motif_detection_rate": 0.3083,
+        "exact_start_accuracy": 0.0083,
+        "mae_start_matched": 7.27,
+        "n_missed": 83
+      },
+      "window_arg_max_exact_start_acc": 0.0167,
+      "window_arg_max_mae_start": 27.808
+    },
+    "REST": {
+      "threshold_0.5": {
+        "n_sequences": 120,
+        "n_positive": 120,
+        "n_negative": 0,
+        "base_precision": 0.2145,
+        "base_recall": 0.5702,
+        "base_f1": 0.3117,
+        "base_iou": 0.1846,
+        "mean_localization_iou_pos": 0.1865,
+        "motif_detection_rate": 0.3417,
+        "exact_start_accuracy": 0.0,
+        "mae_start_matched": 12.22,
+        "n_missed": 79
+      },
+      "threshold_calibrated": {
+        "n_sequences": 120,
+        "n_positive": 120,
+        "n_negative": 0,
+        "base_precision": 0.2207,
+        "base_recall": 0.5464,
+        "base_f1": 0.3145,
+        "base_iou": 0.1866,
+        "mean_localization_iou_pos": 0.1887,
+        "motif_detection_rate": 0.375,
+        "exact_start_accuracy": 0.0083,
+        "mae_start_matched": 12.622,
+        "n_missed": 75
+      },
+      "window_arg_max_exact_start_acc": 0.025,
+      "window_arg_max_mae_start": 22.067
+    }
+  },
+  "validation_negatives_thr_0.5": {
+    "false_positive_sequence_rate": 1.0,
+    "n_false_positive_sequences": 90.0,
+    "mean_false_positive_bases_per_negative": 54.5778,
+    "base_level_specificity": 0.5736,
+    "empty_mask_agreement_rate": 0.0
+  },
+  "validation_negatives_thr_calibrated": {
+    "false_positive_sequence_rate": 1.0,
+    "n_false_positive_sequences": 90.0,
+    "mean_false_positive_bases_per_negative": 50.8,
+    "base_level_specificity": 0.6031,
+    "empty_mask_agreement_rate": 0.0
+  }
+}

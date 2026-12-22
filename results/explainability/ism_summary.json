@@ -1,0 +1,35 @@
+{
+  "MAX": {
+    "n_real_encode_peaks_analyzed": 10,
+    "mean_ism_vs_jaspar_ic_pearson_r": -0.2345,
+    "mean_motif_vs_flank_importance_ratio": 104.9,
+    "example_sequence_id": "ENC_MAX_0001",
+    "example_motif_interval": [
+      53,
+      59
+    ],
+    "example_strand": "+"
+  },
+  "CTCF": {
+    "n_real_encode_peaks_analyzed": 10,
+    "mean_ism_vs_jaspar_ic_pearson_r": 0.7029,
+    "mean_motif_vs_flank_importance_ratio": 19.88,
+    "example_sequence_id": "ENC_CTCF_0209",
+    "example_motif_interval": [
+      62,
+      77
+    ],
+    "example_strand": "+"
+  },
+  "REST": {
+    "n_real_encode_peaks_analyzed": 10,
+    "mean_ism_vs_jaspar_ic_pearson_r": 0.4641,
+    "mean_motif_vs_flank_importance_ratio": 5.39,
+    "example_sequence_id": "ENC_REST_0482",
+    "example_motif_interval": [
+      43,
+      64
+    ],
+    "example_strand": "-"
+  }
+}

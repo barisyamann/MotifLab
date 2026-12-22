@@ -1,0 +1,1114 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.8 (Release date: Thu May 15 15:01:46 2025 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/EGR1/discovery.fa
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+ENC_EGR1_1501            1.0000    128  ENC_EGR1_1502            1.0000    128  
+ENC_EGR1_1503            1.0000    128  ENC_EGR1_1504            1.0000    128  
+ENC_EGR1_1505            1.0000    128  ENC_EGR1_1506            1.0000    128  
+ENC_EGR1_1507            1.0000    128  ENC_EGR1_1508            1.0000    128  
+ENC_EGR1_1509            1.0000    128  ENC_EGR1_1510            1.0000    128  
+ENC_EGR1_1511            1.0000    128  ENC_EGR1_1512            1.0000    128  
+ENC_EGR1_1513            1.0000    128  ENC_EGR1_1514            1.0000    128  
+ENC_EGR1_1515            1.0000    128  ENC_EGR1_1516            1.0000    128  
+ENC_EGR1_1517            1.0000    128  ENC_EGR1_1518            1.0000    128  
+ENC_EGR1_1519            1.0000    128  ENC_EGR1_1520            1.0000    128  
+ENC_EGR1_1521            1.0000    128  ENC_EGR1_1522            1.0000    128  
+ENC_EGR1_1523            1.0000    128  ENC_EGR1_1524            1.0000    128  
+ENC_EGR1_1525            1.0000    128  ENC_EGR1_1526            1.0000    128  
+ENC_EGR1_1527            1.0000    128  ENC_EGR1_1528            1.0000    128  
+ENC_EGR1_1529            1.0000    128  ENC_EGR1_1530            1.0000    128  
+ENC_EGR1_1531            1.0000    128  ENC_EGR1_1532            1.0000    128  
+ENC_EGR1_1533            1.0000    128  ENC_EGR1_1534            1.0000    128  
+ENC_EGR1_1535            1.0000    128  ENC_EGR1_1536            1.0000    128  
+ENC_EGR1_1537            1.0000    128  ENC_EGR1_1538            1.0000    128  
+ENC_EGR1_1539            1.0000    128  ENC_EGR1_1540            1.0000    128  
+ENC_EGR1_1541            1.0000    128  ENC_EGR1_1542            1.0000    128  
+ENC_EGR1_1543            1.0000    128  ENC_EGR1_1544            1.0000    128  
+ENC_EGR1_1545            1.0000    128  ENC_EGR1_1546            1.0000    128  
+ENC_EGR1_1547            1.0000    128  ENC_EGR1_1548            1.0000    128  
+ENC_EGR1_1549            1.0000    128  ENC_EGR1_1550            1.0000    128  
+ENC_EGR1_1551            1.0000    128  ENC_EGR1_1552            1.0000    128  
+ENC_EGR1_1553            1.0000    128  ENC_EGR1_1554            1.0000    128  
+ENC_EGR1_1555            1.0000    128  ENC_EGR1_1556            1.0000    128  
+ENC_EGR1_1557            1.0000    128  ENC_EGR1_1558            1.0000    128  
+ENC_EGR1_1559            1.0000    128  ENC_EGR1_1560            1.0000    128  
+ENC_EGR1_1561            1.0000    128  ENC_EGR1_1562            1.0000    128  
+ENC_EGR1_1563            1.0000    128  ENC_EGR1_1564            1.0000    128  
+ENC_EGR1_1565            1.0000    128  ENC_EGR1_1566            1.0000    128  
+ENC_EGR1_1567            1.0000    128  ENC_EGR1_1568            1.0000    128  
+ENC_EGR1_1569            1.0000    128  ENC_EGR1_1570            1.0000    128  
+ENC_EGR1_1571            1.0000    128  ENC_EGR1_1572            1.0000    128  
+ENC_EGR1_1573            1.0000    128  ENC_EGR1_1574            1.0000    128  
+ENC_EGR1_1575            1.0000    128  ENC_EGR1_1576            1.0000    128  
+ENC_EGR1_1577            1.0000    128  ENC_EGR1_1578            1.0000    128  
+ENC_EGR1_1579            1.0000    128  ENC_EGR1_1580            1.0000    128  
+ENC_EGR1_1581            1.0000    128  ENC_EGR1_1582            1.0000    128  
+ENC_EGR1_1583            1.0000    128  ENC_EGR1_1584            1.0000    128  
+ENC_EGR1_1585            1.0000    128  ENC_EGR1_1586            1.0000    128  
+ENC_EGR1_1587            1.0000    128  ENC_EGR1_1588            1.0000    128  
+ENC_EGR1_1589            1.0000    128  ENC_EGR1_1590            1.0000    128  
+ENC_EGR1_1591            1.0000    128  ENC_EGR1_1592            1.0000    128  
+ENC_EGR1_1593            1.0000    128  ENC_EGR1_1594            1.0000    128  
+ENC_EGR1_1595            1.0000    128  ENC_EGR1_1596            1.0000    128  
+ENC_EGR1_1597            1.0000    128  ENC_EGR1_1598            1.0000    128  
+ENC_EGR1_1599            1.0000    128  ENC_EGR1_1600            1.0000    128  
+ENC_EGR1_1601            1.0000    128  ENC_EGR1_1602            1.0000    128  
+ENC_EGR1_1603            1.0000    128  ENC_EGR1_1604            1.0000    128  
+ENC_EGR1_1605            1.0000    128  ENC_EGR1_1606            1.0000    128  
+ENC_EGR1_1607            1.0000    128  ENC_EGR1_1608            1.0000    128  
+ENC_EGR1_1609            1.0000    128  ENC_EGR1_1610            1.0000    128  
+ENC_EGR1_1611            1.0000    128  ENC_EGR1_1612            1.0000    128  
+ENC_EGR1_1613            1.0000    128  ENC_EGR1_1614            1.0000    128  
+ENC_EGR1_1615            1.0000    128  ENC_EGR1_1616            1.0000    128  
+ENC_EGR1_1617            1.0000    128  ENC_EGR1_1618            1.0000    128  
+ENC_EGR1_1619            1.0000    128  ENC_EGR1_1620            1.0000    128  
+ENC_EGR1_1621            1.0000    128  ENC_EGR1_1622            1.0000    128  
+ENC_EGR1_1623            1.0000    128  ENC_EGR1_1624            1.0000    128  
+ENC_EGR1_1625            1.0000    128  ENC_EGR1_1626            1.0000    128  
+ENC_EGR1_1627            1.0000    128  ENC_EGR1_1628            1.0000    128  
+ENC_EGR1_1629            1.0000    128  ENC_EGR1_1630            1.0000    128  
+ENC_EGR1_1631            1.0000    128  ENC_EGR1_1632            1.0000    128  
+ENC_EGR1_1633            1.0000    128  ENC_EGR1_1634            1.0000    128  
+ENC_EGR1_1635            1.0000    128  ENC_EGR1_1636            1.0000    128  
+ENC_EGR1_1637            1.0000    128  ENC_EGR1_1638            1.0000    128  
+ENC_EGR1_1639            1.0000    128  ENC_EGR1_1640            1.0000    128  
+ENC_EGR1_1641            1.0000    128  ENC_EGR1_1642            1.0000    128  
+ENC_EGR1_1643            1.0000    128  ENC_EGR1_1644            1.0000    128  
+ENC_EGR1_1645            1.0000    128  ENC_EGR1_1646            1.0000    128  
+ENC_EGR1_1647            1.0000    128  ENC_EGR1_1648            1.0000    128  
+ENC_EGR1_1649            1.0000    128  ENC_EGR1_1650            1.0000    128  
+ENC_EGR1_1651            1.0000    128  ENC_EGR1_1652            1.0000    128  
+ENC_EGR1_1653            1.0000    128  ENC_EGR1_1654            1.0000    128  
+ENC_EGR1_1655            1.0000    128  ENC_EGR1_1656            1.0000    128  
+ENC_EGR1_1657            1.0000    128  ENC_EGR1_1658            1.0000    128  
+ENC_EGR1_1659            1.0000    128  ENC_EGR1_1660            1.0000    128  
+ENC_EGR1_1661            1.0000    128  ENC_EGR1_1662            1.0000    128  
+ENC_EGR1_1663            1.0000    128  ENC_EGR1_1664            1.0000    128  
+ENC_EGR1_1665            1.0000    128  ENC_EGR1_1666            1.0000    128  
+ENC_EGR1_1667            1.0000    128  ENC_EGR1_1668            1.0000    128  
+ENC_EGR1_1669            1.0000    128  ENC_EGR1_1670            1.0000    128  
+ENC_EGR1_1671            1.0000    128  ENC_EGR1_1672            1.0000    128  
+ENC_EGR1_1673            1.0000    128  ENC_EGR1_1674            1.0000    128  
+ENC_EGR1_1675            1.0000    128  ENC_EGR1_1676            1.0000    128  
+ENC_EGR1_1677            1.0000    128  ENC_EGR1_1678            1.0000    128  
+ENC_EGR1_1679            1.0000    128  ENC_EGR1_1680            1.0000    128  
+ENC_EGR1_1681            1.0000    128  ENC_EGR1_1682            1.0000    128  
+ENC_EGR1_1683            1.0000    128  ENC_EGR1_1684            1.0000    128  
+ENC_EGR1_1685            1.0000    128  ENC_EGR1_1686            1.0000    128  
+ENC_EGR1_1687            1.0000    128  ENC_EGR1_1688            1.0000    128  
+ENC_EGR1_1689            1.0000    128  ENC_EGR1_1690            1.0000    128  
+ENC_EGR1_1691            1.0000    128  ENC_EGR1_1692            1.0000    128  
+ENC_EGR1_1693            1.0000    128  ENC_EGR1_1694            1.0000    128  
+ENC_EGR1_1695            1.0000    128  ENC_EGR1_1696            1.0000    128  
+ENC_EGR1_1697            1.0000    128  ENC_EGR1_1698            1.0000    128  
+ENC_EGR1_1699            1.0000    128  ENC_EGR1_1700            1.0000    128  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/EGR1/discovery.fa -dna -mod oops -nmotifs 1 -w 14 -revcomp -oc /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/EGR1/meme -seed 42 
+
+model:  mod=          oops    nmotifs=         1    evt=           inf
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: + -
+width:  minw=           14    maxw=           14
+nsites: minsites=      200    maxsites=      200    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=           25600    N=             200
+sample: seed=           42    hsfrac=          0
+        searchsize=  25600    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.166 C 0.334 G 0.334 T 0.166 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.166 C 0.334 G 0.334 T 0.166 
+Background model order: 0
+********************************************************************************
+
+
+********************************************************************************
+MOTIF CBCCGCCCMCGCMB MEME-1	width =  14  sites = 200  llr = 1762  E-value = 1.8e-243
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif CBCCGCCCMCGCMB MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  222:2:::5:2:42
+pos.-specific     C  547a:aaa5a:a34
+probability       G  22::7:::::8:22
+matrix            T  231:1:::::1:13
+
+         bits    2.6               
+                 2.3               
+                 2.1               
+                 1.8               
+Relative         1.6    * **  *    
+Entropy          1.3    * *** * *  
+(12.7 bits)      1.0    * ***** *  
+                 0.8   **********  
+                 0.5   **********  
+                 0.3   *********** 
+                 0.0 --------------
+
+Multilevel           CCCCGCCCACGCAC
+consensus            GT      C   CT
+sequence                          G
+                                   
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CBCCGCCCMCGCMB MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value                 Site   
+-------------            ------  ----- ---------            --------------
+ENC_EGR1_1651                +     42  2.83e-07 CCGCCCACCC GTCCGCCCACGCAT CAGCCGGCGG
+ENC_EGR1_1681                +     57  4.02e-07 AGCGCGCCTT CTCCACCCACGCAC GGGCCTCGGA
+ENC_EGR1_1641                -     76  4.02e-07 CAGCCCCCGC CACCGCCCACGCAC GCGCGCACGC
+ENC_EGR1_1617                +     68  4.02e-07 CGCGGGAAGT CTCCGCCCACGCCT TGGAATGTAG
+ENC_EGR1_1611                -     67  4.02e-07 TCCTGTCTGT CTCCACCCACGCAC AGGCCCTAGC
+ENC_EGR1_1556                -     51  4.54e-07 GACTCAGCAA TTCCACCCACGCAT CCCACAGAAA
+ENC_EGR1_1516                +     28  4.54e-07 CCTCGCCACC CTCCACCCACGCAA GGCCACGCCT
+ENC_EGR1_1571                -     82  8.83e-07 GCCCGCTCTC TTCCGCCCCCGCAT GCCCGTCTGT
+ENC_EGR1_1683                +     62  1.16e-06 CGGCTCCAAG CTCCGCCCACGCCA CGCCACGCCA
+ENC_EGR1_1587                -     68  1.42e-06 CAACTGAGAT GTCCACCCACGCAT TAGGCTATCT
+ENC_EGR1_1577                +     63  1.42e-06 CCTCCGCCCC CGCCGCCCACGCAC TCGTCTTCGA
+ENC_EGR1_1523                -     85  1.42e-06 GACACACACG CGCCGCCCACGCAC GCGCTCCCCT
+ENC_EGR1_1696                +     64  1.79e-06 ACCCAAGCAA CTCCGCCCCCGCAG CGGGCGGGGG
+ENC_EGR1_1555                -     56  1.79e-06 CCTCAGCTCC CTCCGCCCCCGCAG CCGCCTGCGT
+ENC_EGR1_1690                +     25  2.31e-06 TGAGGAGGCA GCCCGCCCACGCAC CGCGCGAGGC
+ENC_EGR1_1593                +     59  2.31e-06 CGGGGCGGGG CTCCGCCCACGCTC TCAGGGGCTA
+ENC_EGR1_1567                -     70  2.31e-06 GGGCCGGCCT CTCCGCCCACGCCG TCGCTGCGTC
+ENC_EGR1_1659                -     61  2.96e-06 CTCCTCCGCC CTCCACCCCCGCAC TGCGCAAGCG
+ENC_EGR1_1649                -     48  2.96e-06 GCGATTTCTC CTCCGCCCACACCT GCGGACTGGC
+ENC_EGR1_1648                +     55  2.96e-06 GGGGGCGGGC CTCCGCCCCCGCCT GTCGGCTCCT
+ENC_EGR1_1626                -     32  2.96e-06 GGGCCGCAAG CTCCGCCCCCGCCT CCCTGGGGCG
+ENC_EGR1_1603                +     54  2.96e-06 CAGGCCGAGC CTCCGCCCCCGCCT TCGCGGCCGT
+ENC_EGR1_1598                -     14  2.96e-06 GCGGACTCCG CTCCGCCCCCGCCT CCTTCCTCCT
+ENC_EGR1_1570                +     62  2.96e-06 TGACCGCCCC CTCCACCCACACAC CTCACTGAGG
+ENC_EGR1_1558                +     11  2.96e-06 CCCGAAGCTC CTCCGCCCACACCT TGTACAGGCG
+ENC_EGR1_1528                +     50  2.96e-06 CACGATTCAC CACCGCCCCCGCAC AGTGTCCTTG
+ENC_EGR1_1522                -     51  2.96e-06 CGGGGCCAGA CACCGCCCCCGCAC GCGGGGAGGT
+ENC_EGR1_1677                -     47  3.61e-06 ACCTCATCCC CTCCTCCCACGCAA GCTTTGGAGC
+ENC_EGR1_1639                -     47  3.61e-06 TTGCCCACGC CTCCACCCACACAA CAACCCTAGG
+ENC_EGR1_1532                +     64  3.61e-06 CGGGCCGCTG CTCCGCCCACGCGC TGGGGTATTT
+ENC_EGR1_1537                -     46  4.27e-06 CTCCGCGCGG TTCCGCCCCCGCAG CGCGCGCCCG
+ENC_EGR1_1524                -     66  4.27e-06 CACGTGATCC CACCGCCCACGCCA GAGGCCGAGG
+ENC_EGR1_1518                +     52  4.27e-06 CATGTGACAG CTACGCCCACGCCC AGGCTACACG
+ENC_EGR1_1699                +     59  5.29e-06 GCCCCGCCGC CTCCGCCCACGCTG GCCCTCGGGA
+ENC_EGR1_1668                +     69  5.29e-06 GGGCCGCGGC CCCCGCCCCCGCAG ACCGGCACCA
+ENC_EGR1_1667                +     10  5.29e-06  TGTGTCTGG CACCACCCACACAT CCATGTCTCC
+ENC_EGR1_1605                -     67  5.29e-06 CACGAAGTAA CTCCGCCCACACCC GCCGTGCCCC
+ENC_EGR1_1602                +     58  5.29e-06 CAAAGCACTT CCCCACCCACGCCT TCTCTGCATC
+ENC_EGR1_1575                +     62  5.29e-06 GCGCTAAGGC GCCCGCCCACGCAG TGGGCGGGCT
+ENC_EGR1_1561                +     17  5.29e-06 CCGCAGGCCG CCCCGCCCCCGCAG CGGCGCGCGC
+ENC_EGR1_1549                -     44  5.29e-06 GCAGAACCAA CTCCGCCCACGCTG CTAACGGCGC
+ENC_EGR1_1533                +     54  5.29e-06 CACCTCCTAC ACCCGCCCACACAC ACATCTCCAC
+ENC_EGR1_1505                +     67  5.29e-06 CTGCGGCCGT CAACGCCCACGCAG CAGGGAGAGA
+ENC_EGR1_1563                -     56  6.43e-06 TGTCAGAGAG AACCGCCCCCGCAC GGCGAGCGCG
+ENC_EGR1_1529                +     66  6.43e-06 GTGACGAAAT CCCCGCCCACGCTC CGGGTCCGGG
+ENC_EGR1_1525                +    109  6.43e-06 GAACGAGGAA ACCCGCCCACGCCC AGCCTC    
+ENC_EGR1_1521                -     52  6.43e-06 GCCGAATTCC CTCCGCCCCCGCCA GCCAAACCGA
+ENC_EGR1_1664                +     57  7.78e-06 TTAGGTGGGC CGACGCCCACGCAA CCAATCAGAG
+ENC_EGR1_1658                +     48  7.78e-06 AGCCTTCCCT AACCGCCCCCGCAA CACAAGGCGG
+ENC_EGR1_1636                -     62  7.78e-06 CTGGCACCGC CACCGCCCACGCCG ACAGCAGGTT
+ENC_EGR1_1609                -     73  7.78e-06 GCAGCTCCAC CCCCACCCCCGCAC CGCTCTTGAC
+ENC_EGR1_1573                +     37  7.78e-06 AACGGGGCTG GCCCGCCCACGCCT CGGAGCCCTA
+ENC_EGR1_1565                +     64  7.78e-06 GCCATAAGAG TCCCACCCACGCAG TTCACCCAGA
+ENC_EGR1_1552                +     60  7.78e-06 CACAGTCACC TTCCTCCCACGCAA GCCCCAGCAA
+ENC_EGR1_1542                +     59  7.78e-06 GGGAATGACA CAACGCCCACGCCT AGAGCGGGCT
+ENC_EGR1_1507                +     55  7.78e-06 GGCCACCCCC ACCCACCCACGCAG TACCAGGAAA
+ENC_EGR1_1652                +     56  9.15e-06 GGCAGGTCAT TACCACCCACGCAG CCCCAGGGCC
+ENC_EGR1_1614                +     57  9.15e-06 GCGCCTCCGC CACCGCCCACTCAC ACAGTGCAGC
+ENC_EGR1_1572                -     48  9.15e-06 GCTCCGGGCT CCCCGCCCACGCGC AGAGCTTTCC
+ENC_EGR1_1536                -     34  9.15e-06 CGGAGAGCTG CACCGCCCACTCAC CACCCCCCCC
+ENC_EGR1_1670                -     67  1.08e-05 CTTCCTGCTC TCCCACCCACGCCT CAGCAACAGC
+ENC_EGR1_1655                +     58  1.08e-05 CCCTCCTTGC TGCCACCCACGCAC ACCCCAGCTG
+ENC_EGR1_1644                +     59  1.08e-05 CACCGCCCCC CCCCGCCCCCACAC ACACACCGAT
+ENC_EGR1_1624                -     58  1.08e-05 GTGCCGCCCG CTCCGCCCCCGCCG TTTCCCGCGG
+ENC_EGR1_1546                +     39  1.08e-05 CGGCACAAGC CGCCACCCACGCAG CCCGGTCACC
+ENC_EGR1_1541                +     68  1.08e-05 CCTCCCACAT GTACGCCCACGCCT GACCTCTGCT
+ENC_EGR1_1689                +     56  1.26e-05 CAAGGGACTC TCACGCCCACGCCT CTCGGCCGAG
+ENC_EGR1_1672                +     63  1.26e-05 TCGAGATCTT CTCCGCCCCCGCTA CCGGCGCCTC
+ENC_EGR1_1661                +     26  1.26e-05 GGCCCAGCCG CTCCTCCCCCGCAC TCCCGGTTCG
+ENC_EGR1_1584                +     50  1.26e-05 CATGCGCAAT TTCCGCCCCCGCCA CAGTCTTGGG
+ENC_EGR1_1544                +     46  1.26e-05 CGCGACCTGT CGCCTCCCACGCAT GTTGTGGCTG
+ENC_EGR1_1662                -     54  1.50e-05 CTTCATTCAT TCCCGCCCACTCAC AGCACAAGCC
+ENC_EGR1_1634                +     56  1.50e-05 TTCAGGCAGG CTACGCCCACGCGA CCCCTCCCGT
+ENC_EGR1_1580                -     67  1.50e-05 GAGCCCGCAC CGCCGCCCCCGCAG CCCTCCCTCC
+ENC_EGR1_1560                +     72  1.50e-05 GGCTTTGCCT CTCCGCCCACACGC CCGTGTTCAC
+ENC_EGR1_1547                +     97  1.50e-05 CCACCGCCCT CTCCGCCCCCGCGC GGCGCCCGAG
+ENC_EGR1_1526                +     40  1.50e-05 CACACCCACC ACCCACCCACACAC ACACACACAC
+ENC_EGR1_1509                -     63  1.50e-05 ATCTCCCCAC GTCCACCCACGCCC AGGGTGTGTT
+ENC_EGR1_1508                +     64  1.50e-05 CACCCCCGCC CGACGCCCCCGCAT GTCCGTTTAT
+ENC_EGR1_1632                -     50  1.72e-05 CTTCCTCCGC TGCCGCCCCCGCAA GGCTTCGCCG
+ENC_EGR1_1615                -     62  1.72e-05 CGGTGGCTCC TCCCGCCCACGCGC CAGAGTCGCA
+ENC_EGR1_1610                +     70  1.72e-05 TTCTGACACC TCCCACCCACGCCC CACTCCCACA
+ENC_EGR1_1599                -     63  1.72e-05 AGAATAGGGT GCCCACCCCCGCAT TCTCGCCACT
+ENC_EGR1_1511                -     73  1.72e-05 CGACGCCCAC ACACGCCCACACAC ACCCACACAC
+ENC_EGR1_1675                -     62  1.97e-05 GGCCCCGCCC CGCCGCCCCCGCCT TCAGCACTAG
+ENC_EGR1_1674                -     44  1.97e-05 CAGCTGCCCT CACCGCCCCCTCAT TCTGCTCAGA
+ENC_EGR1_1656                +     61  1.97e-05 CGGCTCCCCG CGCCGCCCCCGCCT TCTCCCACTC
+ENC_EGR1_1607                -     41  1.97e-05 CGCGCGCTGC GCCCGCCCCCGCAG CACCTGGGCA
+ENC_EGR1_1600                +     63  2.26e-05 CCAACCCTTA ACCCGCCCCCACAA CCGCGCCACT
+ENC_EGR1_1557                -     42  2.26e-05 GGGCGCGCCG GCCCGCCCCCACAT TTCCCTGCCG
+ENC_EGR1_1535                -     15  2.26e-05 CGCTCGGTTT CCCCGCCCCCGCCG GGCTTAACGC
+ENC_EGR1_1514                +     56  2.26e-05 GCAAGTCCCT GCCCGCCCACGCCG ACTCCGGGAA
+ENC_EGR1_1694                -     63  2.60e-05 AACGTCACGA TCCCGCCCCCGCCA GCGCTCCGAC
+ENC_EGR1_1685                +    108  2.60e-05 CGAGTCCAGG TCCCGCCCACACCA AGCGCCA   
+ENC_EGR1_1676                +     47  2.60e-05 TGAGCCAAGC CTCCACCCACACCG TCCCTCCCCG
+ENC_EGR1_1643                +     61  2.60e-05 CAGTAGTTAA GCCCGCCCACGCTA AAGGATGGGG
+ENC_EGR1_1630                -     71  2.60e-05 ACCCCAACGC ATCCGCCCACTCCC GACGCCCGCT
+ENC_EGR1_1620                -     63  2.60e-05 ACCTTCCGAC GCCCGCCCCCGCCT CGGGCTTGGG
+ENC_EGR1_1601                -     51  2.60e-05 TCTCTGAATC ACCCGCCCACACCA GGTGTCTCAG
+ENC_EGR1_1590                +     59  2.60e-05 GCGGCTCTTA TTCCTCCCCCGCAA GGCCGCCCAC
+ENC_EGR1_1569                +     63  2.60e-05 GGCGCCGCTG ACCCGCCCCCGCCA TCCCTGCAAC
+ENC_EGR1_1568                -     61  2.60e-05 CAGTGCTCTA TGACGCCCCCGCAT ACCGAGTGAA
+ENC_EGR1_1520                +     66  2.60e-05 CCTCCACCCC CTCCGCCCACTCTC ACGTGACTCT
+ENC_EGR1_1697                -     56  2.95e-05 CGGCCACCAC ATCCGCCCACTCTT GTCTCTGCTG
+ENC_EGR1_1650                +     64  2.95e-05 GGAAGAAGGC GCCCACCCCCGCAA AGGGAAAGCC
+ENC_EGR1_1576                -     41  2.95e-05 TTCCGGATCC GTCCACCCCCGCCT CCCTCCTAGT
+ENC_EGR1_1574                +     44  2.95e-05 CTTCCCCCGC CCCCACCCACGCTG CAAGAGGCGA
+ENC_EGR1_1564                +     64  2.95e-05 GAGCACGCAC TTCCTCCCACGCTT TCCTCACAGC
+ENC_EGR1_1562                +     57  2.95e-05 ACACACGCCC CCTCACCCACGCAC TCCGGCCTCC
+ENC_EGR1_1543                +     60  2.95e-05 AGGGACAGGG AGCCGCCCACGCCG GGCTCCGCGG
+ENC_EGR1_1513                +     64  2.95e-05 CGCGCACTCA TCCCGCCCACGCGG GCCCAGTTTC
+ENC_EGR1_1506                -     48  2.95e-05 GTGCACCCAC ACACGCCCACACAG GCTCTTTCCA
+ENC_EGR1_1504                -     66  2.95e-05 CCCGCCCCAT CGCCGCCCCCGCCC TCTCGGCGCT
+ENC_EGR1_1687                -     54  3.31e-05 GCGCCGGCGC CACCGCCCCCGCGC CCGCCTAGAT
+ENC_EGR1_1608                -     52  3.31e-05 TGTCTGTTCT TCCCGCCCACTCCT GCCACCCCCA
+ENC_EGR1_1503                +     43  3.31e-05 CTAGTCCCTC TACCGCCCACGCGG CGCCACTGCG
+ENC_EGR1_1583                -     55  3.69e-05 AGAGCCTGGG CACCGCCCCCGCGA AGCCTGCTCT
+ENC_EGR1_1579                -     47  3.69e-05 CCCGCCATGG CCACGCCCCCGCCA CGGGGATGGG
+ENC_EGR1_1538                +     53  3.69e-05 TATTGGTCAG AGCCGCCCACGCGC GGCAAGTGGC
+ENC_EGR1_1531                -     45  3.69e-05 CCTGCGCAAG GCACGCCCACGCTT TTTTTAAAAA
+ENC_EGR1_1673                -     52  4.13e-05 CTCCTCCCCG GTCCGCCCCCGCGC CGGCGGCTCT
+ENC_EGR1_1657                -     50  4.13e-05 CAGCTGGGAG GAACACCCACGCAG GCAAATGACG
+ENC_EGR1_1515                +     59  4.13e-05 GCGCCCCCCA CGCCTCCCACGCCT CCCACGCCGC
+ENC_EGR1_1501                +     72  4.13e-05 ACCCCCAGGA ACCCTCCCACACAC TCTGGGTAAA
+ENC_EGR1_1688                +     41  4.61e-05 GGCCTTTTTG CCCCGCCCCCGCGG CCCGGCTCCT
+ENC_EGR1_1669                -     57  4.61e-05 GGGGGGACCG TGCCGCCCCCGCCC AGCCTCTCCG
+ENC_EGR1_1654                +     10  4.61e-05  GCAGACAAG CTCCGCCCCCACGA GGGCCTGCTC
+ENC_EGR1_1653                +     43  4.61e-05 CCGCCCGCAC CCCCGCCCCCGCGG GGTTAAGATC
+ENC_EGR1_1638                +     62  4.61e-05 GGCGCCCTCC TCCCGCCCCCGCGC CGCGCGGGCG
+ENC_EGR1_1548                -     54  4.61e-05 CGCCCCGCAG ACCCGCCCACTCCC TTGGGGGCGG
+ENC_EGR1_1512                -     73  4.61e-05 TCACCATGGA AACCGCCCCCTCAC TCCCGCCCCC
+ENC_EGR1_1510                +     76  4.61e-05 ATCATCACGC TCCCGCCCCCGCGC ATCGCGGTCT
+ENC_EGR1_1679                -     60  5.08e-05 CATTGCCTGC ACACGCCCCCGCCC CGCCTGCCGC
+ENC_EGR1_1640                -     70  5.08e-05 GACCGCGCGC CACCGCCCCCGCGG GAACCGCAGG
+ENC_EGR1_1621                +     56  5.08e-05 GCGTACCCGA GAACGCCCCCGCAG GGGCGGTGCT
+ENC_EGR1_1545                +     66  5.08e-05 GCGGAAGATA AGCCGCCCCCGCCA GCCCTGTGGA
+ENC_EGR1_1527                -     26  5.08e-05 TGAGCTGCGG CACCGCCCCCGCGG GTCCTTCCAG
+ENC_EGR1_1692                +     43  5.60e-05 CTCGCCTCCA GGCCACCCACGCCC CCACCACCCG
+ENC_EGR1_1629                +     72  5.60e-05 CCACCCACGC GCCCGCCCCCGCTC GCCCGGGACG
+ENC_EGR1_1622                -     64  5.60e-05 TCCGCCGGCG CGCCTCCCACGCCC TCCGCGCGCC
+ENC_EGR1_1586                +     73  5.60e-05 GGCCGCACTT GTCCACCCACACGT TTTACTGAGA
+ENC_EGR1_1551                -     67  5.60e-05 GCCTCCATGC ATCCGCCTCCGCAT CCGCCTCCAT
+ENC_EGR1_1678                -     67  6.13e-05 CGTTTGCTCT CTACTCCCACGCTA TAGAACACAG
+ENC_EGR1_1628                +     61  6.13e-05 CTGTAGGCCT GAACGCCCACACCT GGCCTCTCCA
+ENC_EGR1_1680                -    100  6.73e-05 GGTAAAGTGG CGCCGCCTACGCAC CGGCACAGCC
+ENC_EGR1_1647                -     66  6.73e-05 CCAGCGCCGG CATCGCCCACGCCG GCGACCAGGC
+ENC_EGR1_1613                +     49  6.73e-05 ATCCGCCTCC TGACGCCCCCGCCT GCAGTCAGCC
+ENC_EGR1_1606                +     66  6.73e-05 TTTATAGACG ACTCACCCACGCAG TCGTAGCAGA
+ENC_EGR1_1642                -     65  7.92e-05 ATCGGCAGAG CGACGCCCCCGCGT CCCCAACTCC
+ENC_EGR1_1618                +     59  7.92e-05 CCTGACAGAA GCCCGCCCCCGCTG GCGCTCGTGC
+ENC_EGR1_1695                -     89  8.55e-05 CCTGCGCCTG CAGCGCCCACGCAG GTCGGAGAAT
+ENC_EGR1_1682                -     83  8.55e-05 TGCCCTCCGC GTCCTCCCCCGCCC CTTCCCACCT
+ENC_EGR1_1517                -     35  8.55e-05 ACCGCCCCGA TTCCGCCCCCTCTC CCTGCCCCCG
+ENC_EGR1_1693                +     58  9.27e-05 GGGCGGAGGC AGACACCCCCGCAG CCCATGCAGT
+ENC_EGR1_1625                +     50  9.27e-05 ACGTGGGCTT GCACACCCACTCAC TCCCTGAAGT
+ENC_EGR1_1559                +     60  9.27e-05 GCCCCCGTGC GTACGCCCCCGCTG CCGCCACCTT
+ENC_EGR1_1502                -     72  9.27e-05 GCAGAACACC GCTCGCCCACGCTT CCTCTTGGGA
+ENC_EGR1_1616                -     48  9.93e-05 GAGGAGGGGG AGGCGCCCACGCAT CTGGGGCTGA
+ENC_EGR1_1665                -     63  1.07e-04 ACTTCCTTGC AACTGCCCACGCAT TCCTGGGCCC
+ENC_EGR1_1550                +     41  1.07e-04 GCGTCAGCCC GGCCGCCCCCGCGC TGACGTTTCC
+ENC_EGR1_1534                -     40  1.07e-04 AAACCCAGAA AAGCACCCACGCAT TCAAAAAACT
+ENC_EGR1_1635                +     39  1.14e-04 CCTCCGCCGT AGACGCCCCCGCTC ATAGTGCCCG
+ENC_EGR1_1627                +     56  1.14e-04 TCCCCCTCTT CCTCACCCACTCAA CCAACCACAT
+ENC_EGR1_1596                +     44  1.14e-04 AGCGCGCGCG CACCTCCCCCGCGC TCCGCTGTGC
+ENC_EGR1_1554                +     60  1.14e-04 CGAATGCCTT AAACACCCCCGCGT CATGACTCAT
+ENC_EGR1_1637                -     63  1.23e-04 CTCCTGCCCC GGTCGCCCCCGCAC TCACATGATT
+ENC_EGR1_1623                -     78  1.23e-04 GAGCCCGCCT TCCTGCCCACGCAC TTACGCATGA
+ENC_EGR1_1612                +     48  1.23e-04 CGGGGCCTAG GAACGCCCCCGCGC CCCGCGCCGG
+ENC_EGR1_1700                -     68  1.30e-04 CTGACCCTAT TTGCGCCCCCGCAG CCGCGCGGCT
+ENC_EGR1_1666                +     75  1.30e-04 CCCCCGCTCC GGCCTCCCACACAG ATGGCTGTCA
+ENC_EGR1_1588                +     60  1.30e-04 GCGTGCGTAG AGACGCCCACACGC CCGCTGATGC
+ENC_EGR1_1585                +     87  1.30e-04 CCGCACGCCG CTCCTCCCCCTCCC CTCCGTCGGC
+ENC_EGR1_1519                -     60  1.30e-04 AGAAGGTCCC CACCGCCCACGGCC AGCGCGCACC
+ENC_EGR1_1684                +     57  1.39e-04 AGTCCCGCCC CGCCGCCCCCGGAT CCGCGCGGCT
+ENC_EGR1_1619                +     56  1.39e-04 GCTCCTGTCA CCTCTCCCACGCCA CCCACCCCTT
+ENC_EGR1_1540                +     70  1.39e-04 TCAGTATCTG TATCGCCCCCTCAT TTCCAGATGG
+ENC_EGR1_1671                -     84  1.48e-04 CCTGAGCAAG CCCCGCCCCCGGAG ACGCCTGCCT
+ENC_EGR1_1631                +     16  1.48e-04 TCGGGGGCGC GCACACCCACACCG CGCCACGTGC
+ENC_EGR1_1582                -     11  1.48e-04 GGGGTTGCCT GTCCTCCCCCACCC TGTTGAGGCC
+ENC_EGR1_1530                -     28  1.58e-04 CCCCCGCTTC GCTCTCCCACGCAG CCCTGACAGA
+ENC_EGR1_1663                -     51  1.68e-04 CATGCGCAGG ACTCGCCCCCGCGC ACCCTTCCCG
+ENC_EGR1_1595                -     68  1.78e-04 TTGCTGCAGG CCCAGCCCACGCTT TTGCGCTTCC
+ENC_EGR1_1691                -     38  2.01e-04 CCAGCCTCCT GCCCGCCTCCGCCT TCGGAGGCTG
+ENC_EGR1_1592                -     53  2.13e-04 CGTGGGCGAG CTACGCCTCCGCCG GTTGCCATGG
+ENC_EGR1_1578                -     48  2.13e-04 CCCGCCCACG GGACGCCCCCGCGG CCCCACAGCC
+ENC_EGR1_1589                -     70  2.26e-04 TGGGTGCGAT AGCCGCCTCCGCCT CTGCCGCCTC
+ENC_EGR1_1660                -     69  2.39e-04 TGCCCGGAGT TCCCGCCCCCAGAC AGAACCCTGG
+ENC_EGR1_1566                +     50  2.39e-04 CGTCTTCCTG GGCCACCTCCGCAT CCCACCCCCG
+ENC_EGR1_1686                -     48  2.54e-04 GGGACAGCGC CACCGCCCACGTGC AGGGGGTGGG
+ENC_EGR1_1645                +     42  2.54e-04 TGGAGAGGAA CCCAGCCCCCACAC TCGGGGGAGG
+ENC_EGR1_1597                +     60  2.54e-04 CGCCTGCGCT TTGCGCCCCCGCGC GGCCTAGGGC
+ENC_EGR1_1581                -     77  2.87e-04 GCCCACTCAC CGCCGCCCACAGCC GGGCTCCAGG
+ENC_EGR1_1698                -     68  3.03e-04 GATTACCAGC ACCCGCCCCCAGAG TCGCGACCCT
+ENC_EGR1_1646                +     77  3.03e-04 ACGCATCCTG CCTCACCCCCACGC ATCCTGCCTC
+ENC_EGR1_1591                -     54  4.26e-04 CCCCCGCACT CCGCGCCCCCACGC ACAGCGTGTC
+ENC_EGR1_1594                -     41  5.01e-04 CCACTTAGGA CCACGGCCACACAA GAGTCAGCCA
+ENC_EGR1_1539                +     64  5.85e-04 GCTTCCAACA GGACGCCCACGTTT GACACGTTCC
+ENC_EGR1_1633                -     51  6.75e-04 AGCAACCGCG GCACGCCCCCGGGA AACGCCTCGG
+ENC_EGR1_1553                +    110  6.75e-04 GCCCAATGAG TTCCGCCCTCTCTA GCGCG     
+ENC_EGR1_1604                +     49  8.07e-04 CCGCCCTTGG CCACGCCCGCTCAG GCCCAGGCAA
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CBCCGCCCMCGCMB MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+ENC_EGR1_1651                     2.8e-07  41_[+1]_73
+ENC_EGR1_1681                       4e-07  56_[+1]_58
+ENC_EGR1_1641                       4e-07  75_[-1]_39
+ENC_EGR1_1617                       4e-07  67_[+1]_47
+ENC_EGR1_1611                       4e-07  66_[-1]_48
+ENC_EGR1_1556                     4.5e-07  50_[-1]_64
+ENC_EGR1_1516                     4.5e-07  27_[+1]_87
+ENC_EGR1_1571                     8.8e-07  81_[-1]_33
+ENC_EGR1_1683                     1.2e-06  61_[+1]_53
+ENC_EGR1_1587                     1.4e-06  67_[-1]_47
+ENC_EGR1_1577                     1.4e-06  62_[+1]_52
+ENC_EGR1_1523                     1.4e-06  84_[-1]_30
+ENC_EGR1_1696                     1.8e-06  63_[+1]_51
+ENC_EGR1_1555                     1.8e-06  55_[-1]_59
+ENC_EGR1_1690                     2.3e-06  24_[+1]_90
+ENC_EGR1_1593                     2.3e-06  58_[+1]_56
+ENC_EGR1_1567                     2.3e-06  69_[-1]_45
+ENC_EGR1_1659                       3e-06  60_[-1]_54
+ENC_EGR1_1649                       3e-06  47_[-1]_67
+ENC_EGR1_1648                       3e-06  54_[+1]_60
+ENC_EGR1_1626                       3e-06  31_[-1]_83
+ENC_EGR1_1603                       3e-06  53_[+1]_61
+ENC_EGR1_1598                       3e-06  13_[-1]_101
+ENC_EGR1_1570                       3e-06  61_[+1]_53
+ENC_EGR1_1558                       3e-06  10_[+1]_104
+ENC_EGR1_1528                       3e-06  49_[+1]_65
+ENC_EGR1_1522                       3e-06  50_[-1]_64
+ENC_EGR1_1677                     3.6e-06  46_[-1]_68
+ENC_EGR1_1639                     3.6e-06  46_[-1]_68
+ENC_EGR1_1532                     3.6e-06  63_[+1]_51
+ENC_EGR1_1537                     4.3e-06  45_[-1]_69
+ENC_EGR1_1524                     4.3e-06  65_[-1]_49
+ENC_EGR1_1518                     4.3e-06  51_[+1]_63
+ENC_EGR1_1699                     5.3e-06  58_[+1]_56
+ENC_EGR1_1668                     5.3e-06  68_[+1]_46
+ENC_EGR1_1667                     5.3e-06  9_[+1]_105
+ENC_EGR1_1605                     5.3e-06  66_[-1]_48
+ENC_EGR1_1602                     5.3e-06  57_[+1]_57
+ENC_EGR1_1575                     5.3e-06  61_[+1]_53
+ENC_EGR1_1561                     5.3e-06  16_[+1]_98
+ENC_EGR1_1549                     5.3e-06  43_[-1]_71
+ENC_EGR1_1533                     5.3e-06  53_[+1]_61
+ENC_EGR1_1505                     5.3e-06  66_[+1]_48
+ENC_EGR1_1563                     6.4e-06  55_[-1]_59
+ENC_EGR1_1529                     6.4e-06  65_[+1]_49
+ENC_EGR1_1525                     6.4e-06  108_[+1]_6
+ENC_EGR1_1521                     6.4e-06  51_[-1]_63
+ENC_EGR1_1664                     7.8e-06  56_[+1]_58
+ENC_EGR1_1658                     7.8e-06  47_[+1]_67
+ENC_EGR1_1636                     7.8e-06  61_[-1]_53
+ENC_EGR1_1609                     7.8e-06  72_[-1]_42
+ENC_EGR1_1573                     7.8e-06  36_[+1]_78
+ENC_EGR1_1565                     7.8e-06  63_[+1]_51
+ENC_EGR1_1552                     7.8e-06  59_[+1]_55
+ENC_EGR1_1542                     7.8e-06  58_[+1]_56
+ENC_EGR1_1507                     7.8e-06  54_[+1]_60
+ENC_EGR1_1652                     9.1e-06  55_[+1]_59
+ENC_EGR1_1614                     9.1e-06  56_[+1]_58
+ENC_EGR1_1572                     9.1e-06  47_[-1]_67
+ENC_EGR1_1536                     9.1e-06  33_[-1]_81
+ENC_EGR1_1670                     1.1e-05  66_[-1]_48
+ENC_EGR1_1655                     1.1e-05  57_[+1]_57
+ENC_EGR1_1644                     1.1e-05  58_[+1]_56
+ENC_EGR1_1624                     1.1e-05  57_[-1]_57
+ENC_EGR1_1546                     1.1e-05  38_[+1]_76
+ENC_EGR1_1541                     1.1e-05  67_[+1]_47
+ENC_EGR1_1689                     1.3e-05  55_[+1]_59
+ENC_EGR1_1672                     1.3e-05  62_[+1]_52
+ENC_EGR1_1661                     1.3e-05  25_[+1]_89
+ENC_EGR1_1584                     1.3e-05  49_[+1]_65
+ENC_EGR1_1544                     1.3e-05  45_[+1]_69
+ENC_EGR1_1662                     1.5e-05  53_[-1]_61
+ENC_EGR1_1634                     1.5e-05  55_[+1]_59
+ENC_EGR1_1580                     1.5e-05  66_[-1]_48
+ENC_EGR1_1560                     1.5e-05  71_[+1]_43
+ENC_EGR1_1547                     1.5e-05  96_[+1]_18
+ENC_EGR1_1526                     1.5e-05  39_[+1]_75
+ENC_EGR1_1509                     1.5e-05  62_[-1]_52
+ENC_EGR1_1508                     1.5e-05  63_[+1]_51
+ENC_EGR1_1632                     1.7e-05  49_[-1]_65
+ENC_EGR1_1615                     1.7e-05  61_[-1]_53
+ENC_EGR1_1610                     1.7e-05  69_[+1]_45
+ENC_EGR1_1599                     1.7e-05  62_[-1]_52
+ENC_EGR1_1511                     1.7e-05  72_[-1]_42
+ENC_EGR1_1675                       2e-05  61_[-1]_53
+ENC_EGR1_1674                       2e-05  43_[-1]_71
+ENC_EGR1_1656                       2e-05  60_[+1]_54
+ENC_EGR1_1607                       2e-05  40_[-1]_74
+ENC_EGR1_1600                     2.3e-05  62_[+1]_52
+ENC_EGR1_1557                     2.3e-05  41_[-1]_73
+ENC_EGR1_1535                     2.3e-05  14_[-1]_100
+ENC_EGR1_1514                     2.3e-05  55_[+1]_59
+ENC_EGR1_1694                     2.6e-05  62_[-1]_52
+ENC_EGR1_1685                     2.6e-05  107_[+1]_7
+ENC_EGR1_1676                     2.6e-05  46_[+1]_68
+ENC_EGR1_1643                     2.6e-05  60_[+1]_54
+ENC_EGR1_1630                     2.6e-05  70_[-1]_44
+ENC_EGR1_1620                     2.6e-05  62_[-1]_52
+ENC_EGR1_1601                     2.6e-05  50_[-1]_64
+ENC_EGR1_1590                     2.6e-05  58_[+1]_56
+ENC_EGR1_1569                     2.6e-05  62_[+1]_52
+ENC_EGR1_1568                     2.6e-05  60_[-1]_54
+ENC_EGR1_1520                     2.6e-05  65_[+1]_49
+ENC_EGR1_1697                     2.9e-05  55_[-1]_59
+ENC_EGR1_1650                     2.9e-05  63_[+1]_51
+ENC_EGR1_1576                     2.9e-05  40_[-1]_74
+ENC_EGR1_1574                     2.9e-05  43_[+1]_71
+ENC_EGR1_1564                     2.9e-05  63_[+1]_51
+ENC_EGR1_1562                     2.9e-05  56_[+1]_58
+ENC_EGR1_1543                     2.9e-05  59_[+1]_55
+ENC_EGR1_1513                     2.9e-05  63_[+1]_51
+ENC_EGR1_1506                     2.9e-05  47_[-1]_67
+ENC_EGR1_1504                     2.9e-05  65_[-1]_49
+ENC_EGR1_1687                     3.3e-05  53_[-1]_61
+ENC_EGR1_1608                     3.3e-05  51_[-1]_63
+ENC_EGR1_1503                     3.3e-05  42_[+1]_72
+ENC_EGR1_1583                     3.7e-05  54_[-1]_60
+ENC_EGR1_1579                     3.7e-05  46_[-1]_68
+ENC_EGR1_1538                     3.7e-05  52_[+1]_62
+ENC_EGR1_1531                     3.7e-05  44_[-1]_70
+ENC_EGR1_1673                     4.1e-05  51_[-1]_63
+ENC_EGR1_1657                     4.1e-05  49_[-1]_65
+ENC_EGR1_1515                     4.1e-05  58_[+1]_56
+ENC_EGR1_1501                     4.1e-05  71_[+1]_43
+ENC_EGR1_1688                     4.6e-05  40_[+1]_74
+ENC_EGR1_1669                     4.6e-05  56_[-1]_58
+ENC_EGR1_1654                     4.6e-05  9_[+1]_105
+ENC_EGR1_1653                     4.6e-05  42_[+1]_72
+ENC_EGR1_1638                     4.6e-05  61_[+1]_53
+ENC_EGR1_1548                     4.6e-05  53_[-1]_61
+ENC_EGR1_1512                     4.6e-05  72_[-1]_42
+ENC_EGR1_1510                     4.6e-05  75_[+1]_39
+ENC_EGR1_1679                     5.1e-05  59_[-1]_55
+ENC_EGR1_1640                     5.1e-05  69_[-1]_45
+ENC_EGR1_1621                     5.1e-05  55_[+1]_59
+ENC_EGR1_1545                     5.1e-05  65_[+1]_49
+ENC_EGR1_1527                     5.1e-05  25_[-1]_89
+ENC_EGR1_1692                     5.6e-05  42_[+1]_72
+ENC_EGR1_1629                     5.6e-05  71_[+1]_43
+ENC_EGR1_1622                     5.6e-05  63_[-1]_51
+ENC_EGR1_1586                     5.6e-05  72_[+1]_42
+ENC_EGR1_1551                     5.6e-05  66_[-1]_48
+ENC_EGR1_1678                     6.1e-05  66_[-1]_48
+ENC_EGR1_1628                     6.1e-05  60_[+1]_54
+ENC_EGR1_1680                     6.7e-05  99_[-1]_15
+ENC_EGR1_1647                     6.7e-05  65_[-1]_49
+ENC_EGR1_1613                     6.7e-05  48_[+1]_66
+ENC_EGR1_1606                     6.7e-05  65_[+1]_49
+ENC_EGR1_1642                     7.9e-05  64_[-1]_50
+ENC_EGR1_1618                     7.9e-05  58_[+1]_56
+ENC_EGR1_1695                     8.6e-05  88_[-1]_26
+ENC_EGR1_1682                     8.6e-05  82_[-1]_32
+ENC_EGR1_1517                     8.6e-05  34_[-1]_80
+ENC_EGR1_1693                     9.3e-05  57_[+1]_57
+ENC_EGR1_1625                     9.3e-05  49_[+1]_65
+ENC_EGR1_1559                     9.3e-05  59_[+1]_55
+ENC_EGR1_1502                     9.3e-05  71_[-1]_43
+ENC_EGR1_1616                     9.9e-05  47_[-1]_67
+ENC_EGR1_1665                     0.00011  62_[-1]_52
+ENC_EGR1_1550                     0.00011  40_[+1]_74
+ENC_EGR1_1534                     0.00011  39_[-1]_75
+ENC_EGR1_1635                     0.00011  38_[+1]_76
+ENC_EGR1_1627                     0.00011  55_[+1]_59
+ENC_EGR1_1596                     0.00011  43_[+1]_71
+ENC_EGR1_1554                     0.00011  59_[+1]_55
+ENC_EGR1_1637                     0.00012  62_[-1]_52
+ENC_EGR1_1623                     0.00012  77_[-1]_37
+ENC_EGR1_1612                     0.00012  47_[+1]_67
+ENC_EGR1_1700                     0.00013  67_[-1]_47
+ENC_EGR1_1666                     0.00013  74_[+1]_40
+ENC_EGR1_1588                     0.00013  59_[+1]_55
+ENC_EGR1_1585                     0.00013  86_[+1]_28
+ENC_EGR1_1519                     0.00013  59_[-1]_55
+ENC_EGR1_1684                     0.00014  56_[+1]_58
+ENC_EGR1_1619                     0.00014  55_[+1]_59
+ENC_EGR1_1540                     0.00014  69_[+1]_45
+ENC_EGR1_1671                     0.00015  83_[-1]_31
+ENC_EGR1_1631                     0.00015  15_[+1]_99
+ENC_EGR1_1582                     0.00015  10_[-1]_104
+ENC_EGR1_1530                     0.00016  27_[-1]_87
+ENC_EGR1_1663                     0.00017  50_[-1]_64
+ENC_EGR1_1595                     0.00018  67_[-1]_47
+ENC_EGR1_1691                      0.0002  37_[-1]_77
+ENC_EGR1_1592                     0.00021  52_[-1]_62
+ENC_EGR1_1578                     0.00021  47_[-1]_67
+ENC_EGR1_1589                     0.00023  69_[-1]_45
+ENC_EGR1_1660                     0.00024  68_[-1]_46
+ENC_EGR1_1566                     0.00024  49_[+1]_65
+ENC_EGR1_1686                     0.00025  47_[-1]_67
+ENC_EGR1_1645                     0.00025  41_[+1]_73
+ENC_EGR1_1597                     0.00025  59_[+1]_55
+ENC_EGR1_1581                     0.00029  76_[-1]_38
+ENC_EGR1_1698                      0.0003  67_[-1]_47
+ENC_EGR1_1646                      0.0003  76_[+1]_38
+ENC_EGR1_1591                     0.00043  53_[-1]_61
+ENC_EGR1_1594                      0.0005  40_[-1]_74
+ENC_EGR1_1539                     0.00058  63_[+1]_51
+ENC_EGR1_1633                     0.00067  50_[-1]_64
+ENC_EGR1_1553                     0.00067  109_[+1]_5
+ENC_EGR1_1604                     0.00081  48_[+1]_66
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CBCCGCCCMCGCMB MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF CBCCGCCCMCGCMB width=14 seqs=200
+ENC_EGR1_1651            (   42) GTCCGCCCACGCAT  1 
+ENC_EGR1_1681            (   57) CTCCACCCACGCAC  1 
+ENC_EGR1_1641            (   76) CACCGCCCACGCAC  1 
+ENC_EGR1_1617            (   68) CTCCGCCCACGCCT  1 
+ENC_EGR1_1611            (   67) CTCCACCCACGCAC  1 
+ENC_EGR1_1556            (   51) TTCCACCCACGCAT  1 
+ENC_EGR1_1516            (   28) CTCCACCCACGCAA  1 
+ENC_EGR1_1571            (   82) TTCCGCCCCCGCAT  1 
+ENC_EGR1_1683            (   62) CTCCGCCCACGCCA  1 
+ENC_EGR1_1587            (   68) GTCCACCCACGCAT  1 
+ENC_EGR1_1577            (   63) CGCCGCCCACGCAC  1 
+ENC_EGR1_1523            (   85) CGCCGCCCACGCAC  1 
+ENC_EGR1_1696            (   64) CTCCGCCCCCGCAG  1 
+ENC_EGR1_1555            (   56) CTCCGCCCCCGCAG  1 
+ENC_EGR1_1690            (   25) GCCCGCCCACGCAC  1 
+ENC_EGR1_1593            (   59) CTCCGCCCACGCTC  1 
+ENC_EGR1_1567            (   70) CTCCGCCCACGCCG  1 
+ENC_EGR1_1659            (   61) CTCCACCCCCGCAC  1 
+ENC_EGR1_1649            (   48) CTCCGCCCACACCT  1 
+ENC_EGR1_1648            (   55) CTCCGCCCCCGCCT  1 
+ENC_EGR1_1626            (   32) CTCCGCCCCCGCCT  1 
+ENC_EGR1_1603            (   54) CTCCGCCCCCGCCT  1 
+ENC_EGR1_1598            (   14) CTCCGCCCCCGCCT  1 
+ENC_EGR1_1570            (   62) CTCCACCCACACAC  1 
+ENC_EGR1_1558            (   11) CTCCGCCCACACCT  1 
+ENC_EGR1_1528            (   50) CACCGCCCCCGCAC  1 
+ENC_EGR1_1522            (   51) CACCGCCCCCGCAC  1 
+ENC_EGR1_1677            (   47) CTCCTCCCACGCAA  1 
+ENC_EGR1_1639            (   47) CTCCACCCACACAA  1 
+ENC_EGR1_1532            (   64) CTCCGCCCACGCGC  1 
+ENC_EGR1_1537            (   46) TTCCGCCCCCGCAG  1 
+ENC_EGR1_1524            (   66) CACCGCCCACGCCA  1 
+ENC_EGR1_1518            (   52) CTACGCCCACGCCC  1 
+ENC_EGR1_1699            (   59) CTCCGCCCACGCTG  1 
+ENC_EGR1_1668            (   69) CCCCGCCCCCGCAG  1 
+ENC_EGR1_1667            (   10) CACCACCCACACAT  1 
+ENC_EGR1_1605            (   67) CTCCGCCCACACCC  1 
+ENC_EGR1_1602            (   58) CCCCACCCACGCCT  1 
+ENC_EGR1_1575            (   62) GCCCGCCCACGCAG  1 
+ENC_EGR1_1561            (   17) CCCCGCCCCCGCAG  1 
+ENC_EGR1_1549            (   44) CTCCGCCCACGCTG  1 
+ENC_EGR1_1533            (   54) ACCCGCCCACACAC  1 
+ENC_EGR1_1505            (   67) CAACGCCCACGCAG  1 
+ENC_EGR1_1563            (   56) AACCGCCCCCGCAC  1 
+ENC_EGR1_1529            (   66) CCCCGCCCACGCTC  1 
+ENC_EGR1_1525            (  109) ACCCGCCCACGCCC  1 
+ENC_EGR1_1521            (   52) CTCCGCCCCCGCCA  1 
+ENC_EGR1_1664            (   57) CGACGCCCACGCAA  1 
+ENC_EGR1_1658            (   48) AACCGCCCCCGCAA  1 
+ENC_EGR1_1636            (   62) CACCGCCCACGCCG  1 
+ENC_EGR1_1609            (   73) CCCCACCCCCGCAC  1 
+ENC_EGR1_1573            (   37) GCCCGCCCACGCCT  1 
+ENC_EGR1_1565            (   64) TCCCACCCACGCAG  1 
+ENC_EGR1_1552            (   60) TTCCTCCCACGCAA  1 
+ENC_EGR1_1542            (   59) CAACGCCCACGCCT  1 
+ENC_EGR1_1507            (   55) ACCCACCCACGCAG  1 
+ENC_EGR1_1652            (   56) TACCACCCACGCAG  1 
+ENC_EGR1_1614            (   57) CACCGCCCACTCAC  1 
+ENC_EGR1_1572            (   48) CCCCGCCCACGCGC  1 
+ENC_EGR1_1536            (   34) CACCGCCCACTCAC  1 
+ENC_EGR1_1670            (   67) TCCCACCCACGCCT  1 
+ENC_EGR1_1655            (   58) TGCCACCCACGCAC  1 
+ENC_EGR1_1644            (   59) CCCCGCCCCCACAC  1 
+ENC_EGR1_1624            (   58) CTCCGCCCCCGCCG  1 
+ENC_EGR1_1546            (   39) CGCCACCCACGCAG  1 
+ENC_EGR1_1541            (   68) GTACGCCCACGCCT  1 
+ENC_EGR1_1689            (   56) TCACGCCCACGCCT  1 
+ENC_EGR1_1672            (   63) CTCCGCCCCCGCTA  1 
+ENC_EGR1_1661            (   26) CTCCTCCCCCGCAC  1 
+ENC_EGR1_1584            (   50) TTCCGCCCCCGCCA  1 
+ENC_EGR1_1544            (   46) CGCCTCCCACGCAT  1 
+ENC_EGR1_1662            (   54) TCCCGCCCACTCAC  1 
+ENC_EGR1_1634            (   56) CTACGCCCACGCGA  1 
+ENC_EGR1_1580            (   67) CGCCGCCCCCGCAG  1 
+ENC_EGR1_1560            (   72) CTCCGCCCACACGC  1 
+ENC_EGR1_1547            (   97) CTCCGCCCCCGCGC  1 
+ENC_EGR1_1526            (   40) ACCCACCCACACAC  1 
+ENC_EGR1_1509            (   63) GTCCACCCACGCCC  1 
+ENC_EGR1_1508            (   64) CGACGCCCCCGCAT  1 
+ENC_EGR1_1632            (   50) TGCCGCCCCCGCAA  1 
+ENC_EGR1_1615            (   62) TCCCGCCCACGCGC  1 
+ENC_EGR1_1610            (   70) TCCCACCCACGCCC  1 
+ENC_EGR1_1599            (   63) GCCCACCCCCGCAT  1 
+ENC_EGR1_1511            (   73) ACACGCCCACACAC  1 
+ENC_EGR1_1675            (   62) CGCCGCCCCCGCCT  1 
+ENC_EGR1_1674            (   44) CACCGCCCCCTCAT  1 
+ENC_EGR1_1656            (   61) CGCCGCCCCCGCCT  1 
+ENC_EGR1_1607            (   41) GCCCGCCCCCGCAG  1 
+ENC_EGR1_1600            (   63) ACCCGCCCCCACAA  1 
+ENC_EGR1_1557            (   42) GCCCGCCCCCACAT  1 
+ENC_EGR1_1535            (   15) CCCCGCCCCCGCCG  1 
+ENC_EGR1_1514            (   56) GCCCGCCCACGCCG  1 
+ENC_EGR1_1694            (   63) TCCCGCCCCCGCCA  1 
+ENC_EGR1_1685            (  108) TCCCGCCCACACCA  1 
+ENC_EGR1_1676            (   47) CTCCACCCACACCG  1 
+ENC_EGR1_1643            (   61) GCCCGCCCACGCTA  1 
+ENC_EGR1_1630            (   71) ATCCGCCCACTCCC  1 
+ENC_EGR1_1620            (   63) GCCCGCCCCCGCCT  1 
+ENC_EGR1_1601            (   51) ACCCGCCCACACCA  1 
+ENC_EGR1_1590            (   59) TTCCTCCCCCGCAA  1 
+ENC_EGR1_1569            (   63) ACCCGCCCCCGCCA  1 
+ENC_EGR1_1568            (   61) TGACGCCCCCGCAT  1 
+ENC_EGR1_1520            (   66) CTCCGCCCACTCTC  1 
+ENC_EGR1_1697            (   56) ATCCGCCCACTCTT  1 
+ENC_EGR1_1650            (   64) GCCCACCCCCGCAA  1 
+ENC_EGR1_1576            (   41) GTCCACCCCCGCCT  1 
+ENC_EGR1_1574            (   44) CCCCACCCACGCTG  1 
+ENC_EGR1_1564            (   64) TTCCTCCCACGCTT  1 
+ENC_EGR1_1562            (   57) CCTCACCCACGCAC  1 
+ENC_EGR1_1543            (   60) AGCCGCCCACGCCG  1 
+ENC_EGR1_1513            (   64) TCCCGCCCACGCGG  1 
+ENC_EGR1_1506            (   48) ACACGCCCACACAG  1 
+ENC_EGR1_1504            (   66) CGCCGCCCCCGCCC  1 
+ENC_EGR1_1687            (   54) CACCGCCCCCGCGC  1 
+ENC_EGR1_1608            (   52) TCCCGCCCACTCCT  1 
+ENC_EGR1_1503            (   43) TACCGCCCACGCGG  1 
+ENC_EGR1_1583            (   55) CACCGCCCCCGCGA  1 
+ENC_EGR1_1579            (   47) CCACGCCCCCGCCA  1 
+ENC_EGR1_1538            (   53) AGCCGCCCACGCGC  1 
+ENC_EGR1_1531            (   45) GCACGCCCACGCTT  1 
+ENC_EGR1_1673            (   52) GTCCGCCCCCGCGC  1 
+ENC_EGR1_1657            (   50) GAACACCCACGCAG  1 
+ENC_EGR1_1515            (   59) CGCCTCCCACGCCT  1 
+ENC_EGR1_1501            (   72) ACCCTCCCACACAC  1 
+ENC_EGR1_1688            (   41) CCCCGCCCCCGCGG  1 
+ENC_EGR1_1669            (   57) TGCCGCCCCCGCCC  1 
+ENC_EGR1_1654            (   10) CTCCGCCCCCACGA  1 
+ENC_EGR1_1653            (   43) CCCCGCCCCCGCGG  1 
+ENC_EGR1_1638            (   62) TCCCGCCCCCGCGC  1 
+ENC_EGR1_1548            (   54) ACCCGCCCACTCCC  1 
+ENC_EGR1_1512            (   73) AACCGCCCCCTCAC  1 
+ENC_EGR1_1510            (   76) TCCCGCCCCCGCGC  1 
+ENC_EGR1_1679            (   60) ACACGCCCCCGCCC  1 
+ENC_EGR1_1640            (   70) CACCGCCCCCGCGG  1 
+ENC_EGR1_1621            (   56) GAACGCCCCCGCAG  1 
+ENC_EGR1_1545            (   66) AGCCGCCCCCGCCA  1 
+ENC_EGR1_1527            (   26) CACCGCCCCCGCGG  1 
+ENC_EGR1_1692            (   43) GGCCACCCACGCCC  1 
+ENC_EGR1_1629            (   72) GCCCGCCCCCGCTC  1 
+ENC_EGR1_1622            (   64) CGCCTCCCACGCCC  1 
+ENC_EGR1_1586            (   73) GTCCACCCACACGT  1 
+ENC_EGR1_1551            (   67) ATCCGCCTCCGCAT  1 
+ENC_EGR1_1678            (   67) CTACTCCCACGCTA  1 
+ENC_EGR1_1628            (   61) GAACGCCCACACCT  1 
+ENC_EGR1_1680            (  100) CGCCGCCTACGCAC  1 
+ENC_EGR1_1647            (   66) CATCGCCCACGCCG  1 
+ENC_EGR1_1613            (   49) TGACGCCCCCGCCT  1 
+ENC_EGR1_1606            (   66) ACTCACCCACGCAG  1 
+ENC_EGR1_1642            (   65) CGACGCCCCCGCGT  1 
+ENC_EGR1_1618            (   59) GCCCGCCCCCGCTG  1 
+ENC_EGR1_1695            (   89) CAGCGCCCACGCAG  1 
+ENC_EGR1_1682            (   83) GTCCTCCCCCGCCC  1 
+ENC_EGR1_1517            (   35) TTCCGCCCCCTCTC  1 
+ENC_EGR1_1693            (   58) AGACACCCCCGCAG  1 
+ENC_EGR1_1625            (   50) GCACACCCACTCAC  1 
+ENC_EGR1_1559            (   60) GTACGCCCCCGCTG  1 
+ENC_EGR1_1502            (   72) GCTCGCCCACGCTT  1 
+ENC_EGR1_1616            (   48) AGGCGCCCACGCAT  1 
+ENC_EGR1_1665            (   63) AACTGCCCACGCAT  1 
+ENC_EGR1_1550            (   41) GGCCGCCCCCGCGC  1 
+ENC_EGR1_1534            (   40) AAGCACCCACGCAT  1 
+ENC_EGR1_1635            (   39) AGACGCCCCCGCTC  1 
+ENC_EGR1_1627            (   56) CCTCACCCACTCAA  1 
+ENC_EGR1_1596            (   44) CACCTCCCCCGCGC  1 
+ENC_EGR1_1554            (   60) AAACACCCCCGCGT  1 
+ENC_EGR1_1637            (   63) GGTCGCCCCCGCAC  1 
+ENC_EGR1_1623            (   78) TCCTGCCCACGCAC  1 
+ENC_EGR1_1612            (   48) GAACGCCCCCGCGC  1 
+ENC_EGR1_1700            (   68) TTGCGCCCCCGCAG  1 
+ENC_EGR1_1666            (   75) GGCCTCCCACACAG  1 
+ENC_EGR1_1588            (   60) AGACGCCCACACGC  1 
+ENC_EGR1_1585            (   87) CTCCTCCCCCTCCC  1 
+ENC_EGR1_1519            (   60) CACCGCCCACGGCC  1 
+ENC_EGR1_1684            (   57) CGCCGCCCCCGGAT  1 
+ENC_EGR1_1619            (   56) CCTCTCCCACGCCA  1 
+ENC_EGR1_1540            (   70) TATCGCCCCCTCAT  1 
+ENC_EGR1_1671            (   84) CCCCGCCCCCGGAG  1 
+ENC_EGR1_1631            (   16) GCACACCCACACCG  1 
+ENC_EGR1_1582            (   11) GTCCTCCCCCACCC  1 
+ENC_EGR1_1530            (   28) GCTCTCCCACGCAG  1 
+ENC_EGR1_1663            (   51) ACTCGCCCCCGCGC  1 
+ENC_EGR1_1595            (   68) CCCAGCCCACGCTT  1 
+ENC_EGR1_1691            (   38) GCCCGCCTCCGCCT  1 
+ENC_EGR1_1592            (   53) CTACGCCTCCGCCG  1 
+ENC_EGR1_1578            (   48) GGACGCCCCCGCGG  1 
+ENC_EGR1_1589            (   70) AGCCGCCTCCGCCT  1 
+ENC_EGR1_1660            (   69) TCCCGCCCCCAGAC  1 
+ENC_EGR1_1566            (   50) GGCCACCTCCGCAT  1 
+ENC_EGR1_1686            (   48) CACCGCCCACGTGC  1 
+ENC_EGR1_1645            (   42) CCCAGCCCCCACAC  1 
+ENC_EGR1_1597            (   60) TTGCGCCCCCGCGC  1 
+ENC_EGR1_1581            (   77) CGCCGCCCACAGCC  1 
+ENC_EGR1_1698            (   68) ACCCGCCCCCAGAG  1 
+ENC_EGR1_1646            (   77) CCTCACCCCCACGC  1 
+ENC_EGR1_1591            (   54) CCGCGCCCCCACGC  1 
+ENC_EGR1_1594            (   41) CCACGGCCACACAA  1 
+ENC_EGR1_1539            (   64) GGACGCCCACGTTT  1 
+ENC_EGR1_1633            (   51) GCACGCCCCCGGGA  1 
+ENC_EGR1_1553            (  110) TTCCGCCCTCTCTA  1 
+ENC_EGR1_1604            (   49) CCACGCCCGCTCAG  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CBCCGCCCMCGCMB MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 14 n= 23000 bayes= 6.83289 E= 1.8e-243 
+    -6     51    -74     -1 
+    -1      7    -89     87 
+     3    116   -347   -160 
+  -406    156  -1429   -406 
+    19  -1429    112    -97 
+ -1429    158   -605  -1429 
+ -1429    158  -1429  -1429 
+ -1429    154  -1429   -247 
+   167     46   -605   -506 
+ -1429    158  -1429  -1429 
+    -6  -1429    118    -97 
+ -1429    152   -325   -406 
+   135    -13   -102    -67 
+   -10     11    -51     59 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CBCCGCCCMCGCMB MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 14 nsites= 200 E= 1.8e-243 
+ 0.160000  0.475000  0.200000  0.165000 
+ 0.165000  0.350000  0.180000  0.305000 
+ 0.170000  0.745000  0.030000  0.055000 
+ 0.010000  0.980000  0.000000  0.010000 
+ 0.190000  0.000000  0.725000  0.085000 
+ 0.000000  0.995000  0.005000  0.000000 
+ 0.000000  1.000000  0.000000  0.000000 
+ 0.000000  0.970000  0.000000  0.030000 
+ 0.530000  0.460000  0.005000  0.005000 
+ 0.000000  1.000000  0.000000  0.000000 
+ 0.160000  0.000000  0.755000  0.085000 
+ 0.000000  0.955000  0.035000  0.010000 
+ 0.425000  0.305000  0.165000  0.105000 
+ 0.155000  0.360000  0.235000  0.250000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CBCCGCCCMCGCMB MEME-1 regular expression
+--------------------------------------------------------------------------------
+[CG][CT]CCGCCC[AC]CGC[AC][CTG]
+--------------------------------------------------------------------------------
+
+
+
+
+Time  5.19 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+ENC_EGR1_1501                    9.46e-03  44_[+1(7.92e-05)]_13_[+1(4.13e-05)]_\
+    43
+ENC_EGR1_1502                    2.11e-02  71_[-1(9.27e-05)]_43
+ENC_EGR1_1503                    7.58e-03  42_[+1(3.31e-05)]_72
+ENC_EGR1_1504                    6.75e-03  39_[-1(6.73e-05)]_12_[-1(2.95e-05)]_\
+    49
+ENC_EGR1_1505                    1.22e-03  66_[+1(5.29e-06)]_48
+ENC_EGR1_1506                    6.75e-03  47_[-1(2.95e-05)]_67
+ENC_EGR1_1507                    1.79e-03  54_[+1(7.78e-06)]_60
+ENC_EGR1_1508                    3.44e-03  63_[+1(1.50e-05)]_51
+ENC_EGR1_1509                    3.44e-03  62_[-1(1.50e-05)]_52
+ENC_EGR1_1510                    1.06e-02  75_[+1(4.61e-05)]_39
+ENC_EGR1_1511                    3.94e-03  44_[-1(7.92e-05)]_14_[-1(1.72e-05)]_\
+    42
+ENC_EGR1_1512                    1.06e-02  58_[-1(4.61e-05)]_[-1(4.61e-05)]_42
+ENC_EGR1_1513                    6.75e-03  63_[+1(2.95e-05)]_51
+ENC_EGR1_1514                    5.18e-03  55_[+1(2.26e-05)]_59
+ENC_EGR1_1515                    9.46e-03  58_[+1(4.13e-05)]_56
+ENC_EGR1_1516                    1.04e-04  27_[+1(4.54e-07)]_87
+ENC_EGR1_1517                    1.66e-02  34_[-1(8.55e-05)]_29_[+1(7.29e-05)]_\
+    37
+ENC_EGR1_1518                    9.82e-04  51_[+1(4.27e-06)]_63
+ENC_EGR1_1519                    2.95e-02  128
+ENC_EGR1_1520                    5.95e-03  65_[+1(2.60e-05)]_49
+ENC_EGR1_1521                    1.48e-03  51_[-1(6.43e-06)]_9_[-1(5.60e-05)]_\
+    40
+ENC_EGR1_1522                    6.82e-04  50_[-1(2.96e-06)]_64
+ENC_EGR1_1523                    3.26e-04  53_[+1(3.31e-05)]_17_[-1(1.42e-06)]_\
+    30
+ENC_EGR1_1524                    9.82e-04  65_[-1(4.27e-06)]_49
+ENC_EGR1_1525                    1.48e-03  19_[+1(2.95e-05)]_14_[-1(8.55e-05)]_\
+    47_[+1(6.43e-06)]_6
+ENC_EGR1_1526                    3.44e-03  39_[+1(1.50e-05)]_75
+ENC_EGR1_1527                    1.16e-02  25_[-1(5.08e-05)]_89
+ENC_EGR1_1528                    6.82e-04  49_[+1(2.96e-06)]_65
+ENC_EGR1_1529                    1.48e-03  65_[+1(6.43e-06)]_49
+ENC_EGR1_1530                    3.57e-02  128
+ENC_EGR1_1531                    8.45e-03  44_[-1(3.69e-05)]_70
+ENC_EGR1_1532                    8.30e-04  63_[+1(3.61e-06)]_51
+ENC_EGR1_1533                    1.22e-03  53_[+1(5.29e-06)]_61
+ENC_EGR1_1534                    2.43e-02  128
+ENC_EGR1_1535                    5.18e-03  14_[-1(2.26e-05)]_100
+ENC_EGR1_1536                    2.10e-03  33_[-1(9.15e-06)]_81
+ENC_EGR1_1537                    9.82e-04  45_[-1(4.27e-06)]_23_[-1(7.29e-05)]_\
+    32
+ENC_EGR1_1538                    8.45e-03  52_[+1(3.69e-05)]_62
+ENC_EGR1_1539                    1.26e-01  128
+ENC_EGR1_1540                    3.15e-02  128
+ENC_EGR1_1541                    2.48e-03  67_[+1(1.08e-05)]_47
+ENC_EGR1_1542                    1.79e-03  58_[+1(7.78e-06)]_56
+ENC_EGR1_1543                    6.75e-03  59_[+1(2.95e-05)]_55
+ENC_EGR1_1544                    2.90e-03  45_[+1(1.26e-05)]_69
+ENC_EGR1_1545                    1.16e-02  65_[+1(5.08e-05)]_49
+ENC_EGR1_1546                    2.48e-03  38_[+1(1.08e-05)]_76
+ENC_EGR1_1547                    3.44e-03  57_[-1(7.92e-05)]_25_[+1(1.50e-05)]_\
+    18
+ENC_EGR1_1548                    1.06e-02  53_[-1(4.61e-05)]_61
+ENC_EGR1_1549                    1.22e-03  43_[-1(5.29e-06)]_71
+ENC_EGR1_1550                    2.43e-02  128
+ENC_EGR1_1551                    1.28e-02  40_[-1(9.93e-05)]_12_[-1(5.60e-05)]_\
+    48
+ENC_EGR1_1552                    1.79e-03  59_[+1(7.78e-06)]_55
+ENC_EGR1_1553                    1.44e-01  128
+ENC_EGR1_1554                    2.60e-02  128
+ENC_EGR1_1555                    4.11e-04  55_[-1(1.79e-06)]_59
+ENC_EGR1_1556                    1.04e-04  50_[-1(4.54e-07)]_64
+ENC_EGR1_1557                    5.18e-03  41_[-1(2.26e-05)]_73
+ENC_EGR1_1558                    6.82e-04  10_[+1(2.96e-06)]_104
+ENC_EGR1_1559                    2.11e-02  59_[+1(9.27e-05)]_55
+ENC_EGR1_1560                    3.44e-03  71_[+1(1.50e-05)]_43
+ENC_EGR1_1561                    1.22e-03  16_[+1(5.29e-06)]_47_[-1(2.95e-05)]_\
+    37
+ENC_EGR1_1562                    6.75e-03  56_[+1(2.95e-05)]_58
+ENC_EGR1_1563                    1.48e-03  55_[-1(6.43e-06)]_59
+ENC_EGR1_1564                    6.75e-03  63_[+1(2.95e-05)]_51
+ENC_EGR1_1565                    1.79e-03  63_[+1(7.78e-06)]_51
+ENC_EGR1_1566                    5.36e-02  128
+ENC_EGR1_1567                    5.31e-04  69_[-1(2.31e-06)]_45
+ENC_EGR1_1568                    5.95e-03  60_[-1(2.60e-05)]_54
+ENC_EGR1_1569                    5.95e-03  62_[+1(2.60e-05)]_52
+ENC_EGR1_1570                    6.82e-04  61_[+1(2.96e-06)]_53
+ENC_EGR1_1571                    2.03e-04  45_[-1(3.69e-05)]_22_[-1(8.83e-07)]_\
+    33
+ENC_EGR1_1572                    2.10e-03  47_[-1(9.15e-06)]_67
+ENC_EGR1_1573                    1.79e-03  36_[+1(7.78e-06)]_13_[+1(7.92e-05)]_\
+    51
+ENC_EGR1_1574                    6.75e-03  43_[+1(2.95e-05)]_71
+ENC_EGR1_1575                    1.22e-03  61_[+1(5.29e-06)]_53
+ENC_EGR1_1576                    6.75e-03  40_[-1(2.95e-05)]_74
+ENC_EGR1_1577                    3.26e-04  62_[+1(1.42e-06)]_52
+ENC_EGR1_1578                    4.79e-02  128
+ENC_EGR1_1579                    8.45e-03  46_[-1(3.69e-05)]_17_[-1(5.60e-05)]_\
+    37
+ENC_EGR1_1580                    3.44e-03  66_[-1(1.50e-05)]_48
+ENC_EGR1_1581                    6.38e-02  128
+ENC_EGR1_1582                    3.35e-02  128
+ENC_EGR1_1583                    8.45e-03  54_[-1(3.69e-05)]_60
+ENC_EGR1_1584                    2.90e-03  49_[+1(1.26e-05)]_7_[-1(6.73e-05)]_\
+    44
+ENC_EGR1_1585                    2.95e-02  128
+ENC_EGR1_1586                    1.28e-02  72_[+1(5.60e-05)]_42
+ENC_EGR1_1587                    3.26e-04  67_[-1(1.42e-06)]_47
+ENC_EGR1_1588                    2.95e-02  128
+ENC_EGR1_1589                    5.08e-02  128
+ENC_EGR1_1590                    5.95e-03  58_[+1(2.60e-05)]_56
+ENC_EGR1_1591                    9.34e-02  128
+ENC_EGR1_1592                    4.79e-02  128
+ENC_EGR1_1593                    5.31e-04  23_[-1(4.13e-05)]_21_[+1(2.31e-06)]_\
+    56
+ENC_EGR1_1594                    1.09e-01  128
+ENC_EGR1_1595                    4.02e-02  128
+ENC_EGR1_1596                    2.60e-02  128
+ENC_EGR1_1597                    5.68e-02  128
+ENC_EGR1_1598                    6.82e-04  13_[-1(2.96e-06)]_101
+ENC_EGR1_1599                    3.94e-03  62_[-1(1.72e-05)]_52
+ENC_EGR1_1600                    5.18e-03  62_[+1(2.26e-05)]_52
+ENC_EGR1_1601                    5.95e-03  50_[-1(2.60e-05)]_64
+ENC_EGR1_1602                    1.22e-03  57_[+1(5.29e-06)]_57
+ENC_EGR1_1603                    6.82e-04  53_[+1(2.96e-06)]_61
+ENC_EGR1_1604                    1.70e-01  128
+ENC_EGR1_1605                    1.22e-03  66_[-1(5.29e-06)]_7_[-1(9.15e-06)]_\
+    27
+ENC_EGR1_1606                    1.54e-02  65_[+1(6.73e-05)]_49
+ENC_EGR1_1607                    4.53e-03  40_[-1(1.97e-05)]_74
+ENC_EGR1_1608                    7.58e-03  51_[-1(3.31e-05)]_63
+ENC_EGR1_1609                    1.79e-03  72_[-1(7.78e-06)]_42
+ENC_EGR1_1610                    3.94e-03  69_[+1(1.72e-05)]_23_[-1(5.08e-05)]_\
+    8
+ENC_EGR1_1611                    9.24e-05  66_[-1(4.02e-07)]_48
+ENC_EGR1_1612                    2.78e-02  128
+ENC_EGR1_1613                    1.54e-02  48_[+1(6.73e-05)]_66
+ENC_EGR1_1614                    2.10e-03  36_[+1(1.50e-05)]_6_[+1(9.15e-06)]_\
+    58
+ENC_EGR1_1615                    3.94e-03  61_[-1(1.72e-05)]_53
+ENC_EGR1_1616                    2.26e-02  47_[-1(9.93e-05)]_67
+ENC_EGR1_1617                    9.24e-05  67_[+1(4.02e-07)]_47
+ENC_EGR1_1618                    1.81e-02  58_[+1(7.92e-05)]_56
+ENC_EGR1_1619                    3.15e-02  128
+ENC_EGR1_1620                    5.95e-03  41_[+1(6.13e-05)]_7_[-1(2.60e-05)]_\
+    52
+ENC_EGR1_1621                    1.16e-02  55_[+1(5.08e-05)]_59
+ENC_EGR1_1622                    1.28e-02  63_[-1(5.60e-05)]_51
+ENC_EGR1_1623                    2.78e-02  128
+ENC_EGR1_1624                    2.48e-03  57_[-1(1.08e-05)]_57
+ENC_EGR1_1625                    2.11e-02  49_[+1(9.27e-05)]_65
+ENC_EGR1_1626                    6.82e-04  31_[-1(2.96e-06)]_83
+ENC_EGR1_1627                    2.60e-02  128
+ENC_EGR1_1628                    1.40e-02  60_[+1(6.13e-05)]_54
+ENC_EGR1_1629                    1.28e-02  59_[+1(5.60e-05)]_55
+ENC_EGR1_1630                    5.95e-03  70_[-1(2.60e-05)]_44
+ENC_EGR1_1631                    3.35e-02  128
+ENC_EGR1_1632                    3.94e-03  49_[-1(1.72e-05)]_65
+ENC_EGR1_1633                    1.44e-01  128
+ENC_EGR1_1634                    3.44e-03  55_[+1(1.50e-05)]_59
+ENC_EGR1_1635                    2.60e-02  128
+ENC_EGR1_1636                    1.79e-03  61_[-1(7.78e-06)]_53
+ENC_EGR1_1637                    2.78e-02  128
+ENC_EGR1_1638                    1.06e-02  61_[+1(4.61e-05)]_53
+ENC_EGR1_1639                    8.30e-04  46_[-1(3.61e-06)]_68
+ENC_EGR1_1640                    1.16e-02  45_[-1(6.73e-05)]_10_[-1(5.08e-05)]_\
+    45
+ENC_EGR1_1641                    9.24e-05  75_[-1(4.02e-07)]_39
+ENC_EGR1_1642                    1.81e-02  64_[-1(7.92e-05)]_50
+ENC_EGR1_1643                    5.95e-03  60_[+1(2.60e-05)]_54
+ENC_EGR1_1644                    2.48e-03  58_[+1(1.08e-05)]_56
+ENC_EGR1_1645                    5.68e-02  128
+ENC_EGR1_1646                    6.73e-02  128
+ENC_EGR1_1647                    1.54e-02  65_[-1(6.73e-05)]_49
+ENC_EGR1_1648                    6.82e-04  54_[+1(2.96e-06)]_60
+ENC_EGR1_1649                    6.82e-04  47_[-1(2.96e-06)]_67
+ENC_EGR1_1650                    6.75e-03  63_[+1(2.95e-05)]_51
+ENC_EGR1_1651                    6.51e-05  41_[+1(2.83e-07)]_73
+ENC_EGR1_1652                    2.10e-03  55_[+1(9.15e-06)]_59
+ENC_EGR1_1653                    1.06e-02  42_[+1(4.61e-05)]_72
+ENC_EGR1_1654                    1.06e-02  9_[+1(4.61e-05)]_105
+ENC_EGR1_1655                    2.48e-03  57_[+1(1.08e-05)]_57
+ENC_EGR1_1656                    4.53e-03  60_[+1(1.97e-05)]_54
+ENC_EGR1_1657                    9.46e-03  49_[-1(4.13e-05)]_65
+ENC_EGR1_1658                    1.79e-03  47_[+1(7.78e-06)]_67
+ENC_EGR1_1659                    6.82e-04  60_[-1(2.96e-06)]_54
+ENC_EGR1_1660                    5.36e-02  128
+ENC_EGR1_1661                    2.90e-03  25_[+1(1.26e-05)]_89
+ENC_EGR1_1662                    3.44e-03  53_[-1(1.50e-05)]_61
+ENC_EGR1_1663                    3.79e-02  128
+ENC_EGR1_1664                    1.79e-03  56_[+1(7.78e-06)]_58
+ENC_EGR1_1665                    2.43e-02  128
+ENC_EGR1_1666                    2.95e-02  128
+ENC_EGR1_1667                    1.22e-03  9_[+1(5.29e-06)]_50_[-1(9.15e-06)]_\
+    41
+ENC_EGR1_1668                    1.22e-03  68_[+1(5.29e-06)]_46
+ENC_EGR1_1669                    1.06e-02  56_[-1(4.61e-05)]_58
+ENC_EGR1_1670                    2.48e-03  66_[-1(1.08e-05)]_48
+ENC_EGR1_1671                    3.35e-02  128
+ENC_EGR1_1672                    2.90e-03  62_[+1(1.26e-05)]_52
+ENC_EGR1_1673                    9.46e-03  51_[-1(4.13e-05)]_63
+ENC_EGR1_1674                    4.53e-03  43_[-1(1.97e-05)]_71
+ENC_EGR1_1675                    4.53e-03  61_[-1(1.97e-05)]_53
+ENC_EGR1_1676                    5.95e-03  46_[+1(2.60e-05)]_68
+ENC_EGR1_1677                    8.30e-04  46_[-1(3.61e-06)]_68
+ENC_EGR1_1678                    1.40e-02  66_[-1(6.13e-05)]_48
+ENC_EGR1_1679                    1.16e-02  59_[-1(5.08e-05)]_55
+ENC_EGR1_1680                    1.54e-02  99_[-1(6.73e-05)]_15
+ENC_EGR1_1681                    9.24e-05  56_[+1(4.02e-07)]_58
+ENC_EGR1_1682                    1.95e-02  82_[-1(8.55e-05)]_32
+ENC_EGR1_1683                    2.66e-04  31_[+1(1.26e-05)]_16_[+1(1.16e-06)]_\
+    53
+ENC_EGR1_1684                    3.15e-02  128
+ENC_EGR1_1685                    5.95e-03  107_[+1(2.60e-05)]_7
+ENC_EGR1_1686                    5.68e-02  128
+ENC_EGR1_1687                    7.58e-03  53_[-1(3.31e-05)]_61
+ENC_EGR1_1688                    1.06e-02  40_[+1(4.61e-05)]_74
+ENC_EGR1_1689                    2.90e-03  55_[+1(1.26e-05)]_59
+ENC_EGR1_1690                    5.31e-04  24_[+1(2.31e-06)]_57_[-1(1.08e-05)]_\
+    19
+ENC_EGR1_1691                    4.52e-02  128
+ENC_EGR1_1692                    1.28e-02  42_[+1(5.60e-05)]_72
+ENC_EGR1_1693                    2.11e-02  57_[+1(9.27e-05)]_57
+ENC_EGR1_1694                    5.95e-03  62_[-1(2.60e-05)]_52
+ENC_EGR1_1695                    1.95e-02  88_[-1(8.55e-05)]_26
+ENC_EGR1_1696                    4.11e-04  63_[+1(1.79e-06)]_1_[-1(6.73e-05)]_\
+    36
+ENC_EGR1_1697                    6.75e-03  55_[-1(2.95e-05)]_59
+ENC_EGR1_1698                    6.73e-02  128
+ENC_EGR1_1699                    1.22e-03  58_[+1(5.29e-06)]_56
+ENC_EGR1_1700                    2.95e-02  128
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because requested number of motifs (1) found.
+********************************************************************************
+
+CPU: bars-MacBook-Air.local
+
+********************************************************************************

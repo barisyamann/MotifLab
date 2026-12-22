@@ -1,0 +1,1125 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.8 (Release date: Thu May 15 15:01:46 2025 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/ATF2/discovery.fa
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+ENC_ATF2_1701            1.0000    128  ENC_ATF2_1702            1.0000    128  
+ENC_ATF2_1703            1.0000    128  ENC_ATF2_1704            1.0000    128  
+ENC_ATF2_1705            1.0000    128  ENC_ATF2_1706            1.0000    128  
+ENC_ATF2_1707            1.0000    128  ENC_ATF2_1708            1.0000    128  
+ENC_ATF2_1709            1.0000    128  ENC_ATF2_1710            1.0000    128  
+ENC_ATF2_1711            1.0000    128  ENC_ATF2_1712            1.0000    128  
+ENC_ATF2_1713            1.0000    128  ENC_ATF2_1714            1.0000    128  
+ENC_ATF2_1715            1.0000    128  ENC_ATF2_1716            1.0000    128  
+ENC_ATF2_1717            1.0000    128  ENC_ATF2_1718            1.0000    128  
+ENC_ATF2_1719            1.0000    128  ENC_ATF2_1720            1.0000    128  
+ENC_ATF2_1721            1.0000    128  ENC_ATF2_1722            1.0000    128  
+ENC_ATF2_1723            1.0000    128  ENC_ATF2_1724            1.0000    128  
+ENC_ATF2_1725            1.0000    128  ENC_ATF2_1726            1.0000    128  
+ENC_ATF2_1727            1.0000    128  ENC_ATF2_1728            1.0000    128  
+ENC_ATF2_1729            1.0000    128  ENC_ATF2_1730            1.0000    128  
+ENC_ATF2_1731            1.0000    128  ENC_ATF2_1732            1.0000    128  
+ENC_ATF2_1733            1.0000    128  ENC_ATF2_1734            1.0000    128  
+ENC_ATF2_1735            1.0000    128  ENC_ATF2_1736            1.0000    128  
+ENC_ATF2_1737            1.0000    128  ENC_ATF2_1738            1.0000    128  
+ENC_ATF2_1739            1.0000    128  ENC_ATF2_1740            1.0000    128  
+ENC_ATF2_1741            1.0000    128  ENC_ATF2_1742            1.0000    128  
+ENC_ATF2_1743            1.0000    128  ENC_ATF2_1744            1.0000    128  
+ENC_ATF2_1745            1.0000    128  ENC_ATF2_1746            1.0000    128  
+ENC_ATF2_1747            1.0000    128  ENC_ATF2_1748            1.0000    128  
+ENC_ATF2_1749            1.0000    128  ENC_ATF2_1750            1.0000    128  
+ENC_ATF2_1751            1.0000    128  ENC_ATF2_1752            1.0000    128  
+ENC_ATF2_1753            1.0000    128  ENC_ATF2_1754            1.0000    128  
+ENC_ATF2_1755            1.0000    128  ENC_ATF2_1756            1.0000    128  
+ENC_ATF2_1757            1.0000    128  ENC_ATF2_1758            1.0000    128  
+ENC_ATF2_1759            1.0000    128  ENC_ATF2_1760            1.0000    128  
+ENC_ATF2_1761            1.0000    128  ENC_ATF2_1762            1.0000    128  
+ENC_ATF2_1763            1.0000    128  ENC_ATF2_1764            1.0000    128  
+ENC_ATF2_1765            1.0000    128  ENC_ATF2_1766            1.0000    128  
+ENC_ATF2_1767            1.0000    128  ENC_ATF2_1768            1.0000    128  
+ENC_ATF2_1769            1.0000    128  ENC_ATF2_1770            1.0000    128  
+ENC_ATF2_1771            1.0000    128  ENC_ATF2_1772            1.0000    128  
+ENC_ATF2_1773            1.0000    128  ENC_ATF2_1774            1.0000    128  
+ENC_ATF2_1775            1.0000    128  ENC_ATF2_1776            1.0000    128  
+ENC_ATF2_1777            1.0000    128  ENC_ATF2_1778            1.0000    128  
+ENC_ATF2_1779            1.0000    128  ENC_ATF2_1780            1.0000    128  
+ENC_ATF2_1781            1.0000    128  ENC_ATF2_1782            1.0000    128  
+ENC_ATF2_1783            1.0000    128  ENC_ATF2_1784            1.0000    128  
+ENC_ATF2_1785            1.0000    128  ENC_ATF2_1786            1.0000    128  
+ENC_ATF2_1787            1.0000    128  ENC_ATF2_1788            1.0000    128  
+ENC_ATF2_1789            1.0000    128  ENC_ATF2_1790            1.0000    128  
+ENC_ATF2_1791            1.0000    128  ENC_ATF2_1792            1.0000    128  
+ENC_ATF2_1793            1.0000    128  ENC_ATF2_1794            1.0000    128  
+ENC_ATF2_1795            1.0000    128  ENC_ATF2_1796            1.0000    128  
+ENC_ATF2_1797            1.0000    128  ENC_ATF2_1798            1.0000    128  
+ENC_ATF2_1799            1.0000    128  ENC_ATF2_1800            1.0000    128  
+ENC_ATF2_1801            1.0000    128  ENC_ATF2_1802            1.0000    128  
+ENC_ATF2_1803            1.0000    128  ENC_ATF2_1804            1.0000    128  
+ENC_ATF2_1805            1.0000    128  ENC_ATF2_1806            1.0000    128  
+ENC_ATF2_1807            1.0000    128  ENC_ATF2_1808            1.0000    128  
+ENC_ATF2_1809            1.0000    128  ENC_ATF2_1810            1.0000    128  
+ENC_ATF2_1811            1.0000    128  ENC_ATF2_1812            1.0000    128  
+ENC_ATF2_1813            1.0000    128  ENC_ATF2_1814            1.0000    128  
+ENC_ATF2_1815            1.0000    128  ENC_ATF2_1816            1.0000    128  
+ENC_ATF2_1817            1.0000    128  ENC_ATF2_1818            1.0000    128  
+ENC_ATF2_1819            1.0000    128  ENC_ATF2_1820            1.0000    128  
+ENC_ATF2_1821            1.0000    128  ENC_ATF2_1822            1.0000    128  
+ENC_ATF2_1823            1.0000    128  ENC_ATF2_1824            1.0000    128  
+ENC_ATF2_1825            1.0000    128  ENC_ATF2_1826            1.0000    128  
+ENC_ATF2_1827            1.0000    128  ENC_ATF2_1828            1.0000    128  
+ENC_ATF2_1829            1.0000    128  ENC_ATF2_1830            1.0000    128  
+ENC_ATF2_1831            1.0000    128  ENC_ATF2_1832            1.0000    128  
+ENC_ATF2_1833            1.0000    128  ENC_ATF2_1834            1.0000    128  
+ENC_ATF2_1835            1.0000    128  ENC_ATF2_1836            1.0000    128  
+ENC_ATF2_1837            1.0000    128  ENC_ATF2_1838            1.0000    128  
+ENC_ATF2_1839            1.0000    128  ENC_ATF2_1840            1.0000    128  
+ENC_ATF2_1841            1.0000    128  ENC_ATF2_1842            1.0000    128  
+ENC_ATF2_1843            1.0000    128  ENC_ATF2_1844            1.0000    128  
+ENC_ATF2_1845            1.0000    128  ENC_ATF2_1846            1.0000    128  
+ENC_ATF2_1847            1.0000    128  ENC_ATF2_1848            1.0000    128  
+ENC_ATF2_1849            1.0000    128  ENC_ATF2_1850            1.0000    128  
+ENC_ATF2_1851            1.0000    128  ENC_ATF2_1852            1.0000    128  
+ENC_ATF2_1853            1.0000    128  ENC_ATF2_1854            1.0000    128  
+ENC_ATF2_1855            1.0000    128  ENC_ATF2_1856            1.0000    128  
+ENC_ATF2_1857            1.0000    128  ENC_ATF2_1858            1.0000    128  
+ENC_ATF2_1859            1.0000    128  ENC_ATF2_1860            1.0000    128  
+ENC_ATF2_1861            1.0000    128  ENC_ATF2_1862            1.0000    128  
+ENC_ATF2_1863            1.0000    128  ENC_ATF2_1864            1.0000    128  
+ENC_ATF2_1865            1.0000    128  ENC_ATF2_1866            1.0000    128  
+ENC_ATF2_1867            1.0000    128  ENC_ATF2_1868            1.0000    128  
+ENC_ATF2_1869            1.0000    128  ENC_ATF2_1870            1.0000    128  
+ENC_ATF2_1871            1.0000    128  ENC_ATF2_1872            1.0000    128  
+ENC_ATF2_1873            1.0000    128  ENC_ATF2_1874            1.0000    128  
+ENC_ATF2_1875            1.0000    128  ENC_ATF2_1876            1.0000    128  
+ENC_ATF2_1877            1.0000    128  ENC_ATF2_1878            1.0000    128  
+ENC_ATF2_1879            1.0000    128  ENC_ATF2_1880            1.0000    128  
+ENC_ATF2_1881            1.0000    128  ENC_ATF2_1882            1.0000    128  
+ENC_ATF2_1883            1.0000    128  ENC_ATF2_1884            1.0000    128  
+ENC_ATF2_1885            1.0000    128  ENC_ATF2_1886            1.0000    128  
+ENC_ATF2_1887            1.0000    128  ENC_ATF2_1888            1.0000    128  
+ENC_ATF2_1889            1.0000    128  ENC_ATF2_1890            1.0000    128  
+ENC_ATF2_1891            1.0000    128  ENC_ATF2_1892            1.0000    128  
+ENC_ATF2_1893            1.0000    128  ENC_ATF2_1894            1.0000    128  
+ENC_ATF2_1895            1.0000    128  ENC_ATF2_1896            1.0000    128  
+ENC_ATF2_1897            1.0000    128  ENC_ATF2_1898            1.0000    128  
+ENC_ATF2_1899            1.0000    128  ENC_ATF2_1900            1.0000    128  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/ATF2/discovery.fa -dna -mod oops -nmotifs 1 -w 10 -revcomp -oc /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/ATF2/meme -seed 42 
+
+model:  mod=          oops    nmotifs=         1    evt=           inf
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: + -
+width:  minw=           10    maxw=           10
+nsites: minsites=      200    maxsites=      200    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=           25600    N=             200
+sample: seed=           42    hsfrac=          0
+        searchsize=  25600    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.186 C 0.314 G 0.314 T 0.186 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.186 C 0.314 G 0.314 T 0.186 
+Background model order: 0
+********************************************************************************
+
+
+********************************************************************************
+MOTIF RTGACGTCAT MEME-1	width =  10  sites = 200  llr = 1859  E-value = 1.3e-296
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif RTGACGTCAT MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  31:9:::19:
+pos.-specific     C  1::17:18:2
+probability       G  6:a:1a:::1
+matrix            T  :9::2:9::7
+
+         bits    2.4           
+                 2.2           
+                 1.9  * *    * 
+                 1.7  * *  * * 
+Relative         1.5  *** ** * 
+Entropy          1.2  *** **** 
+(13.4 bits)      1.0  *** *****
+                 0.7  *********
+                 0.5 **********
+                 0.2 **********
+                 0.0 ----------
+
+Multilevel           GTGACGTCAT
+consensus            A   T     
+sequence                       
+                               
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif RTGACGTCAT MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value               Site 
+-------------            ------  ----- ---------            ----------
+ENC_ATF2_1898                +     65  1.08e-06 GTCAGCGCTG GTGACGTCAT GCAAACGTGA
+ENC_ATF2_1894                +     75  1.08e-06 GTGAGCCGAG ATGACGTCAT TGCACTCCAG
+ENC_ATF2_1890                +     17  1.08e-06 GGTCCCTCTG ATGACGTCAT AGGGCAAGGC
+ENC_ATF2_1889                +     49  1.08e-06 GGAACGCCCT GTGACGTCAT CGAGCCGCGC
+ENC_ATF2_1886                +     76  1.08e-06 GCGCTGACCT ATGACGTCAT CGGGACGTTA
+ENC_ATF2_1883                +     67  1.08e-06 TTAGCCACTC GTGACGTCAT TGCCCGGACT
+ENC_ATF2_1882                -     53  1.08e-06 CAGGAAGGTA GTGACGTCAT AGGTAAACAG
+ENC_ATF2_1881                +     76  1.08e-06 CACGTGCCCA GTGACGTCAT CGGCTTCCTA
+ENC_ATF2_1876                +     38  1.08e-06 TACGCGCACT GTGACGTCAT GATGCGGAGC
+ENC_ATF2_1875                +     59  1.08e-06 GCGTAGGCGT GTGACGTCAT CAGGCGGCGC
+ENC_ATF2_1871                +     61  1.08e-06 CAGGAATGTG GTGACGTCAT CGGAGGCGTG
+ENC_ATF2_1870                -     62  1.08e-06 TGTTACTATG GTGACGTCAT ACACTGACCC
+ENC_ATF2_1869                +     41  1.08e-06 GCAGATGTGG ATGACGTCAT CTTTGTATTT
+ENC_ATF2_1868                -    112  1.08e-06    CGGCCGC GTGACGTCAT CTACCCCAAA
+ENC_ATF2_1866                -     71  1.08e-06 CCTCCTGGAG GTGACGTCAT CTAACTCCTC
+ENC_ATF2_1863                +     33  1.08e-06 TCGCAGCTCA ATGACGTCAT ATCTCCCTAC
+ENC_ATF2_1862                +     66  1.08e-06 GAGGTTGGCA GTGACGTCAT AGGATTAACC
+ENC_ATF2_1857                -     53  1.08e-06 TGCCTGGTGG GTGACGTCAT CCAGATAAAC
+ENC_ATF2_1854                +     38  1.08e-06 AACAGCAGTG ATGACGTCAT TCACCACATT
+ENC_ATF2_1844                -     65  1.08e-06 GAGGTCCAGG GTGACGTCAT GATCTAGGGC
+ENC_ATF2_1843                +     74  1.08e-06 GGGGAGGCCG GTGACGTCAT CATCCGGGTT
+ENC_ATF2_1841                +     40  1.08e-06 GTCCGGGCCT ATGACGTCAT TAGCGCAGCG
+ENC_ATF2_1839                +     50  1.08e-06 CCTCTTTAAA ATGACGTCAT TATAGGAGAC
+ENC_ATF2_1834                +     60  1.08e-06 GCCCGAATGT ATGACGTCAT GCGCCAGCGC
+ENC_ATF2_1832                +     61  1.08e-06 GCCGGCCCTG GTGACGTCAT TACGCCCGCG
+ENC_ATF2_1828                -     46  1.08e-06 CTCACAGACA GTGACGTCAT CCCCCGCCGC
+ENC_ATF2_1821                -     36  1.08e-06 TGACGCCATA GTGACGTCAT ATGACGGTTT
+ENC_ATF2_1816                +     53  1.08e-06 GGATGGGGTG GTGACGTCAT GGGTTGGTGA
+ENC_ATF2_1811                +     27  1.08e-06 CCGCAGAGCT ATGACGTCAT GGCAGGCACG
+ENC_ATF2_1810                +     72  1.08e-06 TTTCCTTAGG GTGACGTCAT CTCTGCTCAG
+ENC_ATF2_1798                +     50  1.08e-06 CGGACGCTCT ATGACGTCAT CTTGTACGGG
+ENC_ATF2_1797                +     33  1.08e-06 TGCCCTGCAA GTGACGTCAT GCCCTTCCGA
+ENC_ATF2_1794                -     55  1.08e-06 CAGGACCGGG GTGACGTCAT GGCTGGAAAT
+ENC_ATF2_1793                -     91  1.08e-06 GGAGTCGTTG GTGACGTCAT CCAGGGCTGG
+ENC_ATF2_1792                -     81  1.08e-06 AACTCGTTGG GTGACGTCAT CTCGAAGGAT
+ENC_ATF2_1790                -     72  1.08e-06 GCTCTTGGGG GTGACGTCAT CTCCGGGAAG
+ENC_ATF2_1786                +    107  1.08e-06 GCCCTGCCCG GTGACGTCAT GACGGGCGGG
+ENC_ATF2_1783                +     35  1.08e-06 GCCCTGGGTC GTGACGTCAT CACCGCGCGG
+ENC_ATF2_1778                +     73  1.08e-06 CGTCACCTCT GTGACGTCAT CGGAGGGGCG
+ENC_ATF2_1777                +     42  1.08e-06 GGAGTCGTTG GTGACGTCAT CCCAGTCTGA
+ENC_ATF2_1775                +     61  1.08e-06 GGAAGTGGTT GTGACGTCAT TCTGGTCCCT
+ENC_ATF2_1771                -     27  1.08e-06 CCCACCTCGA GTGACGTCAT CCAGGCGTCC
+ENC_ATF2_1770                +     32  1.08e-06 TCCTCTGAGG GTGACGTCAT CGGGACGTAC
+ENC_ATF2_1766                -     29  1.08e-06 CTGTGGTATG GTGACGTCAT CAACTGGGCC
+ENC_ATF2_1765                +     78  1.08e-06 CGCTTGCTGC GTGACGTCAT CGCGTCGCGT
+ENC_ATF2_1756                -     55  1.08e-06 AATGGAGGAG GTGACGTCAT TCCTTCCGTG
+ENC_ATF2_1754                +     51  1.08e-06 CTTTAAATGT ATGACGTCAT CTTATGTAAA
+ENC_ATF2_1753                -     40  1.08e-06 GCCGCCGCCG GTGACGTCAT GGGGAATCGG
+ENC_ATF2_1747                +     68  1.08e-06 AATGAAGTTT ATGACGTCAT CGTTGCGGCT
+ENC_ATF2_1742                +     50  1.08e-06 CCCCAACTAG GTGACGTCAT CTCCCCGCCC
+ENC_ATF2_1740                +     38  1.08e-06 GGAAACAGTG GTGACGTCAT CGTTCAGACC
+ENC_ATF2_1737                +     58  1.08e-06 CCAGAGTGGG GTGACGTCAT CGAAGGCACG
+ENC_ATF2_1736                +     66  1.08e-06 CGCTGAATGG GTGACGTCAT TCATTCACGC
+ENC_ATF2_1730                -     32  1.08e-06 TCACACAGGG GTGACGTCAT TCACTCACTG
+ENC_ATF2_1719                +     12  1.08e-06 GCATCTCGGT GTGACGTCAT GCCAAGTTCC
+ENC_ATF2_1717                +     62  1.08e-06 AGCTCCGACG GTGACGTCAT CTTTCCTGCA
+ENC_ATF2_1716                +     22  1.08e-06 AACAAGCCAG ATGACGTCAT CCCGCTCGCC
+ENC_ATF2_1712                +     38  1.08e-06 CTGGCCGAGA GTGACGTCAT CAGAGGCGGT
+ENC_ATF2_1711                -     32  1.08e-06 TCTTACGGCG GTGACGTCAT ATACAGGAGC
+ENC_ATF2_1709                -     73  1.08e-06 CGCGCGCCCA GTGACGTCAT CGAATCCCGA
+ENC_ATF2_1704                +    114  1.08e-06 CATGGTGTTG ATGACGTCAT GATGT     
+ENC_ATF2_1703                +    110  1.08e-06 GCCTGCTGGG ATGACGTCAT GTGGCCCGT 
+ENC_ATF2_1900                +     83  1.72e-06 TGACCGGTCT ATGATGTCAT CGTACTCTGC
+ENC_ATF2_1878                +     72  1.72e-06 GCCTGTCTGA GTGATGTCAT TCCTGGCCAA
+ENC_ATF2_1846                -     58  1.72e-06 ATTGTGAAGG GTGATGTCAT CTCTGTACCT
+ENC_ATF2_1835                +     44  1.72e-06 AGTGTCTGGG ATGATGTCAT GGCTCCGTCT
+ENC_ATF2_1830                +     59  1.72e-06 AACCCAGTCG ATGATGTCAT CATTGGATGC
+ENC_ATF2_1785                -     59  1.72e-06 GAGGAGGCGG ATGATGTCAT GGATGCTTCG
+ENC_ATF2_1781                -     44  1.72e-06 GTACAAACAG ATGATGTCAT CGTATCCACA
+ENC_ATF2_1763                +    112  1.72e-06 TGCAGCAGGG ATGATGTCAT TGGAACA   
+ENC_ATF2_1762                -     78  1.72e-06 GTAAATAGTG GTGATGTCAT GCAGGCAAGA
+ENC_ATF2_1755                -     96  1.72e-06 GGACAGAGGG ATGATGTCAT TGCAAAAGCC
+ENC_ATF2_1744                +     52  1.72e-06 TGAACCGCCT ATGATGTCAT AATCACAATC
+ENC_ATF2_1739                -     69  1.72e-06 GTGCATGTGG GTGATGTCAT CACACTCTGC
+ENC_ATF2_1728                -     78  1.72e-06 TCCGTCCTGG ATGATGTCAT CACTCCTCTA
+ENC_ATF2_1726                +     62  1.72e-06 CACAGTGTTG ATGATGTCAT GGTGCTGATG
+ENC_ATF2_1718                +     74  1.72e-06 CATGTGATGG GTGATGTCAT GTGATGGGTG
+ENC_ATF2_1715                +     54  1.72e-06 CATGTGACAG GTGATGTCAT GTGATGGGTG
+ENC_ATF2_1713                +     53  1.72e-06 TGGTATAGTA GTGATGTCAT GGTGACATCG
+ENC_ATF2_1706                +     69  1.72e-06 CAAAGGGGAG ATGATGTCAT GGGAGAGGTG
+ENC_ATF2_1702                -     70  1.72e-06 ACATGCAATG ATGATGTCAT CCACCCATGA
+ENC_ATF2_1701                -      5  1.72e-06 TGTCCCCCCT GTGATGTCAT TCAT      
+ENC_ATF2_1896                -     23  2.36e-06 TCTTGTGGAT ATGACGTAAT TCACTCGTCT
+ENC_ATF2_1874                +     81  2.36e-06 AGCTGGGAAG ATGACGTAAT GTGCTCCCAG
+ENC_ATF2_1864                -     88  2.36e-06 TCTAGAAGGG ATGACGTAAT GCTAAACCCG
+ENC_ATF2_1848                +     94  2.36e-06 CTGGCGTGGG GTGACGTAAT GGCACATGGC
+ENC_ATF2_1812                +     68  2.36e-06 TGCTTATCAT GTGACGTAAT CCTAACTTCT
+ENC_ATF2_1899                -     71  3.04e-06 CCAAGCAACC CTGACGTCAT CGCGTTTCTG
+ENC_ATF2_1879                +     72  3.04e-06 TCCCAGGTAT CTGACGTCAT GGGACTCATA
+ENC_ATF2_1865                +     85  3.04e-06 GCCGGGCGCG CTGACGTCAT CGTGCGTCAG
+ENC_ATF2_1817                +     31  3.04e-06 TGCTGTGCGT CTGACGTCAT TCTGCGGCGC
+ENC_ATF2_1809                -     64  3.04e-06 TTTGTGGACG CTGACGTCAT GGCCCCGCGC
+ENC_ATF2_1808                -     86  3.04e-06 TCCGCCGGCG CTGACGTCAT TACGCACGAC
+ENC_ATF2_1784                +     71  3.04e-06 GTCAAAAAGG CTGACGTCAT CGCACATGTT
+ENC_ATF2_1773                +     68  3.04e-06 CGCGGGGCTG CTGACGTCAT CTGCAGGCCC
+ENC_ATF2_1764                +     74  3.04e-06 TGACGTAAGT CTGACGTCAT CGGCACCGGC
+ENC_ATF2_1749                +     67  3.04e-06 GGGGTGGATA CTGACGTCAT CGCGCGGGGC
+ENC_ATF2_1748                +     59  3.04e-06 CGCCCGGGCG CTGACGTCAT CGGCCGAGCC
+ENC_ATF2_1888                -     53  5.95e-06 AGAGCAAAGG ATGAGGTCAT GCCTGGCTCT
+ENC_ATF2_1884                +     22  5.95e-06 GAGGATACGG GTGAGGTCAT GGCCGAATCG
+ENC_ATF2_1860                +     50  5.95e-06 GAGCCTCCTG ATGAGGTCAT GCAGTTCCTG
+ENC_ATF2_1856                +     84  5.95e-06 CCGGAATGCG GTGACGTCAC CGCGGGGGCG
+ENC_ATF2_1853                -     57  5.95e-06 ATTACTTAAG ATGAGGTCAT ACTCCTAAGT
+ENC_ATF2_1852                +     94  5.95e-06 CACACCAGGG ATGAGGTCAT CGCAGGCATC
+ENC_ATF2_1845                +     76  5.95e-06 ACCCCCGGCC GTGACGTCAC CGCACCTGGC
+ENC_ATF2_1842                +     47  5.95e-06 TGACGGGGCG GTGACGTCAC CCGCCCTGCC
+ENC_ATF2_1840                +    104  5.95e-06 GCGCGCCATT GTGACGTCAC GGAAGGCGCG
+ENC_ATF2_1838                +     63  5.95e-06 GGAGGGGAGA GTGACGTCAC CTCCGCGGGT
+ENC_ATF2_1823                +     79  5.95e-06 GCTGGGAGAG GTGACGTCAC CTTCCGCACC
+ENC_ATF2_1815                +     61  5.95e-06 CCCGGAGAGG GTGACGTCAC CTCCCTCTGC
+ENC_ATF2_1804                +     43  5.95e-06 CAAGAGAACC ATGAGGTCAT CCTTGCACTC
+ENC_ATF2_1801                +     35  5.95e-06 TTATGAATGG GTGACGTCAC AGGCCTGGCG
+ENC_ATF2_1800                +     50  5.95e-06 GAAGTGAAGG GTGAGGTCAT TGAGAGAGAG
+ENC_ATF2_1789                +     61  5.95e-06 GAAGGGGGAG GTGACGTCAC TCAGCAGGAC
+ENC_ATF2_1769                -     52  5.95e-06 GAACATGAGT GTGAGGTCAT TGCTCTGGTC
+ENC_ATF2_1752                +     75  5.95e-06 CTATCTCAGG GTGACGTCAC CTCATACACA
+ENC_ATF2_1750                +     43  5.95e-06 CCGCGCGGCG GTGACGTCAC GTGAGGCGCA
+ENC_ATF2_1731                +     37  5.95e-06 ATGTGCGTTG GTGACGTCAC CGCGTTCACC
+ENC_ATF2_1727                +     77  5.95e-06 CTGCTGCAGG ATGAGGTCAT CGCCAGCCAA
+ENC_ATF2_1723                +     96  5.95e-06 AGTAGAACCG GTGAGGTCAT TGCACCGCCC
+ENC_ATF2_1722                +     76  5.95e-06 GTCGGGAGAG GTGACGTCAC TCGCGGGCCT
+ENC_ATF2_1714                -     99  5.95e-06 CAGCCTGGGG ATGAGGTCAT TTTCCAAAAC
+ENC_ATF2_1887                -     35  6.33e-06 GGCAGTGATG ATGATGTAAT GGTCATGATA
+ENC_ATF2_1885                +     56  6.33e-06 CACAAAGGAG ATGATGTAAT CCCTTTAGCT
+ENC_ATF2_1891                +     86  8.16e-06 CGATCCGGAA GTGACGTCAG CCGACTGTCT
+ENC_ATF2_1880                +     38  8.16e-06 CGTTGCCATG GTGACGTCAG AACAGCGTGG
+ENC_ATF2_1867                -     73  8.16e-06 GGAGGTGTGG GTGACGTCAG GCCGCGGCGC
+ENC_ATF2_1851                -     62  8.16e-06 GCCCGCGCCT GTGACGTCAG CGAAGGCGCT
+ENC_ATF2_1805                +     68  8.16e-06 GGGAGGGGAG GTGACGTCAG CGCCCCGCCT
+ENC_ATF2_1802                +     47  8.16e-06 TCTGGACCAG GTGACGTCAG CTATCTGGAT
+ENC_ATF2_1782                -     68  8.16e-06 GTGAGCACAG GTGACGTCAG TTCCCACCCA
+ENC_ATF2_1759                -     63  8.16e-06 ACATCCTCCG GTGACGTCAG CCGGGGCCGC
+ENC_ATF2_1757                +     70  8.16e-06 GGACCGGCGA GTGACGTCAG CGCGCCTTCA
+ENC_ATF2_1734                -     91  8.16e-06 GGTAAACAAG GTGACGTCAG CGGACTGGGC
+ENC_ATF2_1710                +    101  8.16e-06 AGACCGCACG GTGACGTCAG CGTCTCTGGG
+ENC_ATF2_1708                -     34  8.16e-06 GCCCGGCGTG GTGACGTCAG GGCGGAAGCG
+ENC_ATF2_1774                -     25  9.64e-06 ACCTCCATGC ATGATGTCAC CACTCCTGCC
+ENC_ATF2_1772                -    100  9.64e-06 CGGCAGGGGG ATGATGTCAC CTGGAGCGAG
+ENC_ATF2_1707                +     47  9.64e-06 AGCGGAGGGG GTGATGTCAC CCGGCCCGCG
+ENC_ATF2_1803                -     73  1.11e-05 CAAACCCCTG ATGATGTCAG CGTGTTATTG
+ENC_ATF2_1761                -     49  1.11e-05 CCATCCCCCC ATGATGTCAG TCCCCCATGA
+ENC_ATF2_1760                +     35  1.11e-05 CTGCGCGCCG ATGATGTCAG CTCCGGCCAA
+ENC_ATF2_1895                +     68  1.76e-05 AGATAGGGCA ATGACGTAAC GATCTACCAA
+ENC_ATF2_1779                -     74  1.76e-05 GCCGGTGCTG GTGAGGTAAT GTCCCGGTCT
+ENC_ATF2_1746                +    119  1.76e-05 GGCTCACGGG ATGAGGTAAT           
+ENC_ATF2_1721                -     91  1.76e-05 CCGCTCCCCA ATGACGTAAC TGCCCTGCAG
+ENC_ATF2_1861                +     61  2.05e-05 TACGGAGGCA GTGACGTAAG CTGTCTTGAC
+ENC_ATF2_1743                +     79  2.05e-05 TCCCCGAAGG GTGACGTAAG CGCGCCACGG
+ENC_ATF2_1893                +      5  2.53e-05       CTGG GTGACGTTAT CGCCGGGTCC
+ENC_ATF2_1796                +     16  2.53e-05 GCCCCCCCCG CTGACGTCAG CATAGCTGTT
+ENC_ATF2_1776                +     68  2.53e-05 GCGCCGCCTG CTGACGTCAG CGCCTGCCTA
+ENC_ATF2_1733                +     36  2.53e-05 AGTCAAGCCG GTGACGTCTT GCGTCGCAGT
+ENC_ATF2_1732                +     56  3.36e-05 CCTCCGGCCG GTGACTTCAT CCGGCCCGGG
+ENC_ATF2_1720                +     60  3.82e-05 AAATACAGGG ATGAGGTCAG CAAAAATGAG
+ENC_ATF2_1806                +     61  4.47e-05 GACACCTAAG ATGACGCAAT CTCCGCGCGG
+ENC_ATF2_1877                -     63  5.69e-05 GAAATGGCAG ATGATCTCAT CAGGCTGGAT
+ENC_ATF2_1849                +     61  5.69e-05 CCGTCCGCCG CTGACGTAAC CTGCGAAGTT
+ENC_ATF2_1831                -     15  5.69e-05 CCGGCATCTC ATGATCTCAT GGCCCCGCGG
+ENC_ATF2_1858                -     79  7.34e-05 GGCGCGGGGG ATGACGCCAC GGACATGGTG
+ENC_ATF2_1859                -     43  8.32e-05 GTCAAACCCC AAGACGTCAG CCCACAATGC
+ENC_ATF2_1758                -     57  1.57e-04 CCAACTCGCA GTGAGCTCAT CCCGCCCGGG
+ENC_ATF2_1780                +     63  1.70e-04 TAAGATTTAG GTGAGATCAT AGCCAAACCA
+ENC_ATF2_1826                +     91  2.14e-04 GAAGAGAACG CTGACGTCAA CACTCAGCTT
+ENC_ATF2_1799                +    109  2.14e-04 CGCTTAGTCC ATGACGCAAG CGAGTAAGGC
+ENC_ATF2_1788                +     29  2.14e-04 TGCCTAACAA CTGCTGTAAT GTAACGGAAA
+ENC_ATF2_1729                +     28  2.40e-04 TTGGGTGCGG GTGACGTCGC TCATTTGCAT
+ENC_ATF2_1822                +     98  3.13e-04 TGAAGTGACG ATGACGTACC AAAGAGGAAA
+ENC_ATF2_1735                +     63  3.13e-04 TATAAAAGGG GTGATGCAAC GCTCTCCAAG
+ENC_ATF2_1897                -    112  4.43e-04    ATCGCTG CTGCCGCCAT TTTGAGGGGC
+ENC_ATF2_1791                +    113  5.04e-04 CTCAGCTTGG AGGAGGTCAG AGGGGT    
+ENC_ATF2_1827                -     69  5.47e-04 CAGTGCACTG AAGAGGCCAT TATCACGGGC
+ENC_ATF2_1833                +     37  6.16e-04 TCAAGACAGC GTGACTCAAT TCAGCACCGT
+ENC_ATF2_1724                -     25  7.96e-04 TGGCGCACGG GACACGTCAC CACCTTCGCG
+ENC_ATF2_1807                -     13  9.35e-04 CCTGTCCGCG GTGCTGAAAT CCAAGCGCAG
+ENC_ATF2_1814                +     73  1.00e-03 GTAGCCGGCG GAGCCGCCAT CAGCACCAAG
+ENC_ATF2_1795                +      6  1.00e-03      TCACA CACATGTCAT TTAAGTGTCA
+ENC_ATF2_1767                -     56  1.35e-03 CCCTGCCTGG ATGCTGTCCG CGGTGCTGAT
+ENC_ATF2_1705                -     47  1.35e-03 ACGGCCGGCG CAGCCGTCAG CACCATGGGC
+ENC_ATF2_1847                -     22  1.62e-03 GAGAGCAGTT GTGCTGCAAC TGCTGGGAGG
+ENC_ATF2_1855                -     65  1.72e-03 CAGGGTTCTG GAGACGAAAC GGAGCCCGCT
+ENC_ATF2_1850                -     84  1.82e-03 GGAAAAGGGC AGGATGTCCC AGAGGTCGTC
+ENC_ATF2_1768                +     10  1.92e-03  CTTAGAGAA GGGACGCAAG TTCCTTCGCG
+ENC_ATF2_1892                +     79  2.05e-03 CCTGATGCAG GAGCTGTCCT CGCCGTGCGT
+ENC_ATF2_1872                +    112  2.05e-03 GCACGCGCCT CTGCCGTCCG CGCAGCG   
+ENC_ATF2_1820                +     54  2.20e-03 ACGGGCCGCG CAGCCGCCAT TGCTCTCCTG
+ENC_ATF2_1819                -     33  2.72e-03 GCTGTCCACG GTGCTGAAAG TGTGCCATGT
+ENC_ATF2_1824                +      8  3.17e-03    AAGTAAG GGGACTTCCT TTTCGAAGAG
+ENC_ATF2_1818                +    113  3.33e-03 CCTCCAGGTG CTGACGCATC CAGAGC    
+ENC_ATF2_1741                +     70  3.74e-03 ACGCGGCAGA ATCCCGCCAC CGCCTGCCGC
+ENC_ATF2_1825                +     81  3.91e-03 CTCGGCGCAC GTGACGGTTT TGGTGGTGGC
+ENC_ATF2_1745                +     58  3.91e-03 CAGGATGCTT GTGCTGGCTT TGCTAAGGCA
+ENC_ATF2_1873                -     57  4.30e-03 TGGGCAGAGT CGGCCGTCCT CGCAGCCCGC
+ENC_ATF2_1813                -     65  4.48e-03 CGACGTGCTG ATCATGGAAC TGTCCGCAGT
+ENC_ATF2_1725                +     78  4.48e-03 ACCTCGCCCC CGGAGGCCAC GGGCTCGGGC
+ENC_ATF2_1751                +     82  5.54e-03 GTCCCGCTGC CTGCTGTTCT TGGTGCTGAA
+ENC_ATF2_1829                +     93  7.26e-03 CCGTCACAGG GGGAGGGAAC CCATGGGGAG
+ENC_ATF2_1836                +     47  7.64e-03 CTGTTTCCCT GGGCCGCCTT TTCAAAAAGG
+ENC_ATF2_1837                -     74  8.72e-03 GGGGACCAGG GTGAGACCGT CCAGCACCAT
+ENC_ATF2_1738                -      8  9.48e-03 TTATTTGTCA CACCTGTCAG GCTTTGA   
+ENC_ATF2_1787                +     44  1.12e-02 CCCTGGCGGG GTGACCACGC GGGTGTCTCT
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif RTGACGTCAT MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+ENC_ATF2_1898                     1.1e-06  64_[+1]_54
+ENC_ATF2_1894                     1.1e-06  74_[+1]_44
+ENC_ATF2_1890                     1.1e-06  16_[+1]_102
+ENC_ATF2_1889                     1.1e-06  48_[+1]_70
+ENC_ATF2_1886                     1.1e-06  75_[+1]_43
+ENC_ATF2_1883                     1.1e-06  66_[+1]_52
+ENC_ATF2_1882                     1.1e-06  52_[-1]_66
+ENC_ATF2_1881                     1.1e-06  75_[+1]_43
+ENC_ATF2_1876                     1.1e-06  37_[+1]_81
+ENC_ATF2_1875                     1.1e-06  58_[+1]_60
+ENC_ATF2_1871                     1.1e-06  60_[+1]_58
+ENC_ATF2_1870                     1.1e-06  61_[-1]_57
+ENC_ATF2_1869                     1.1e-06  40_[+1]_78
+ENC_ATF2_1868                     1.1e-06  111_[-1]_7
+ENC_ATF2_1866                     1.1e-06  70_[-1]_48
+ENC_ATF2_1863                     1.1e-06  32_[+1]_86
+ENC_ATF2_1862                     1.1e-06  65_[+1]_53
+ENC_ATF2_1857                     1.1e-06  52_[-1]_66
+ENC_ATF2_1854                     1.1e-06  37_[+1]_81
+ENC_ATF2_1844                     1.1e-06  64_[-1]_54
+ENC_ATF2_1843                     1.1e-06  73_[+1]_45
+ENC_ATF2_1841                     1.1e-06  39_[+1]_79
+ENC_ATF2_1839                     1.1e-06  49_[+1]_69
+ENC_ATF2_1834                     1.1e-06  59_[+1]_59
+ENC_ATF2_1832                     1.1e-06  60_[+1]_58
+ENC_ATF2_1828                     1.1e-06  45_[-1]_73
+ENC_ATF2_1821                     1.1e-06  35_[-1]_83
+ENC_ATF2_1816                     1.1e-06  52_[+1]_66
+ENC_ATF2_1811                     1.1e-06  26_[+1]_92
+ENC_ATF2_1810                     1.1e-06  71_[+1]_47
+ENC_ATF2_1798                     1.1e-06  49_[+1]_69
+ENC_ATF2_1797                     1.1e-06  32_[+1]_86
+ENC_ATF2_1794                     1.1e-06  54_[-1]_64
+ENC_ATF2_1793                     1.1e-06  90_[-1]_28
+ENC_ATF2_1792                     1.1e-06  80_[-1]_38
+ENC_ATF2_1790                     1.1e-06  71_[-1]_47
+ENC_ATF2_1786                     1.1e-06  106_[+1]_12
+ENC_ATF2_1783                     1.1e-06  34_[+1]_84
+ENC_ATF2_1778                     1.1e-06  72_[+1]_46
+ENC_ATF2_1777                     1.1e-06  41_[+1]_77
+ENC_ATF2_1775                     1.1e-06  60_[+1]_58
+ENC_ATF2_1771                     1.1e-06  26_[-1]_92
+ENC_ATF2_1770                     1.1e-06  31_[+1]_87
+ENC_ATF2_1766                     1.1e-06  28_[-1]_90
+ENC_ATF2_1765                     1.1e-06  77_[+1]_41
+ENC_ATF2_1756                     1.1e-06  54_[-1]_64
+ENC_ATF2_1754                     1.1e-06  50_[+1]_68
+ENC_ATF2_1753                     1.1e-06  39_[-1]_79
+ENC_ATF2_1747                     1.1e-06  67_[+1]_51
+ENC_ATF2_1742                     1.1e-06  49_[+1]_69
+ENC_ATF2_1740                     1.1e-06  37_[+1]_81
+ENC_ATF2_1737                     1.1e-06  57_[+1]_61
+ENC_ATF2_1736                     1.1e-06  65_[+1]_53
+ENC_ATF2_1730                     1.1e-06  31_[-1]_87
+ENC_ATF2_1719                     1.1e-06  11_[+1]_107
+ENC_ATF2_1717                     1.1e-06  61_[+1]_57
+ENC_ATF2_1716                     1.1e-06  21_[+1]_97
+ENC_ATF2_1712                     1.1e-06  37_[+1]_81
+ENC_ATF2_1711                     1.1e-06  31_[-1]_87
+ENC_ATF2_1709                     1.1e-06  72_[-1]_46
+ENC_ATF2_1704                     1.1e-06  113_[+1]_5
+ENC_ATF2_1703                     1.1e-06  109_[+1]_9
+ENC_ATF2_1900                     1.7e-06  82_[+1]_36
+ENC_ATF2_1878                     1.7e-06  71_[+1]_47
+ENC_ATF2_1846                     1.7e-06  57_[-1]_61
+ENC_ATF2_1835                     1.7e-06  43_[+1]_75
+ENC_ATF2_1830                     1.7e-06  58_[+1]_60
+ENC_ATF2_1785                     1.7e-06  58_[-1]_60
+ENC_ATF2_1781                     1.7e-06  43_[-1]_75
+ENC_ATF2_1763                     1.7e-06  111_[+1]_7
+ENC_ATF2_1762                     1.7e-06  77_[-1]_41
+ENC_ATF2_1755                     1.7e-06  95_[-1]_23
+ENC_ATF2_1744                     1.7e-06  51_[+1]_67
+ENC_ATF2_1739                     1.7e-06  68_[-1]_50
+ENC_ATF2_1728                     1.7e-06  77_[-1]_41
+ENC_ATF2_1726                     1.7e-06  61_[+1]_57
+ENC_ATF2_1718                     1.7e-06  73_[+1]_45
+ENC_ATF2_1715                     1.7e-06  53_[+1]_65
+ENC_ATF2_1713                     1.7e-06  52_[+1]_66
+ENC_ATF2_1706                     1.7e-06  68_[+1]_50
+ENC_ATF2_1702                     1.7e-06  69_[-1]_49
+ENC_ATF2_1701                     1.7e-06  4_[-1]_114
+ENC_ATF2_1896                     2.4e-06  22_[-1]_96
+ENC_ATF2_1874                     2.4e-06  80_[+1]_38
+ENC_ATF2_1864                     2.4e-06  87_[-1]_31
+ENC_ATF2_1848                     2.4e-06  93_[+1]_25
+ENC_ATF2_1812                     2.4e-06  67_[+1]_51
+ENC_ATF2_1899                       3e-06  70_[-1]_48
+ENC_ATF2_1879                       3e-06  71_[+1]_47
+ENC_ATF2_1865                       3e-06  84_[+1]_34
+ENC_ATF2_1817                       3e-06  30_[+1]_88
+ENC_ATF2_1809                       3e-06  63_[-1]_55
+ENC_ATF2_1808                       3e-06  85_[-1]_33
+ENC_ATF2_1784                       3e-06  70_[+1]_48
+ENC_ATF2_1773                       3e-06  67_[+1]_51
+ENC_ATF2_1764                       3e-06  73_[+1]_45
+ENC_ATF2_1749                       3e-06  66_[+1]_52
+ENC_ATF2_1748                       3e-06  58_[+1]_60
+ENC_ATF2_1888                       6e-06  52_[-1]_66
+ENC_ATF2_1884                       6e-06  21_[+1]_97
+ENC_ATF2_1860                       6e-06  49_[+1]_69
+ENC_ATF2_1856                       6e-06  83_[+1]_35
+ENC_ATF2_1853                       6e-06  56_[-1]_62
+ENC_ATF2_1852                       6e-06  93_[+1]_25
+ENC_ATF2_1845                       6e-06  75_[+1]_43
+ENC_ATF2_1842                       6e-06  46_[+1]_72
+ENC_ATF2_1840                       6e-06  103_[+1]_15
+ENC_ATF2_1838                       6e-06  62_[+1]_56
+ENC_ATF2_1823                       6e-06  78_[+1]_40
+ENC_ATF2_1815                       6e-06  60_[+1]_58
+ENC_ATF2_1804                       6e-06  42_[+1]_76
+ENC_ATF2_1801                       6e-06  34_[+1]_84
+ENC_ATF2_1800                       6e-06  49_[+1]_69
+ENC_ATF2_1789                       6e-06  60_[+1]_58
+ENC_ATF2_1769                       6e-06  51_[-1]_67
+ENC_ATF2_1752                       6e-06  74_[+1]_44
+ENC_ATF2_1750                       6e-06  42_[+1]_76
+ENC_ATF2_1731                       6e-06  36_[+1]_82
+ENC_ATF2_1727                       6e-06  76_[+1]_42
+ENC_ATF2_1723                       6e-06  95_[+1]_23
+ENC_ATF2_1722                       6e-06  75_[+1]_43
+ENC_ATF2_1714                       6e-06  98_[-1]_20
+ENC_ATF2_1887                     6.3e-06  34_[-1]_84
+ENC_ATF2_1885                     6.3e-06  55_[+1]_63
+ENC_ATF2_1891                     8.2e-06  85_[+1]_33
+ENC_ATF2_1880                     8.2e-06  37_[+1]_81
+ENC_ATF2_1867                     8.2e-06  72_[-1]_46
+ENC_ATF2_1851                     8.2e-06  61_[-1]_57
+ENC_ATF2_1805                     8.2e-06  67_[+1]_51
+ENC_ATF2_1802                     8.2e-06  46_[+1]_72
+ENC_ATF2_1782                     8.2e-06  67_[-1]_51
+ENC_ATF2_1759                     8.2e-06  62_[-1]_56
+ENC_ATF2_1757                     8.2e-06  69_[+1]_49
+ENC_ATF2_1734                     8.2e-06  90_[-1]_28
+ENC_ATF2_1710                     8.2e-06  100_[+1]_18
+ENC_ATF2_1708                     8.2e-06  33_[-1]_85
+ENC_ATF2_1774                     9.6e-06  24_[-1]_94
+ENC_ATF2_1772                     9.6e-06  99_[-1]_19
+ENC_ATF2_1707                     9.6e-06  46_[+1]_72
+ENC_ATF2_1803                     1.1e-05  72_[-1]_46
+ENC_ATF2_1761                     1.1e-05  48_[-1]_70
+ENC_ATF2_1760                     1.1e-05  34_[+1]_84
+ENC_ATF2_1895                     1.8e-05  67_[+1]_51
+ENC_ATF2_1779                     1.8e-05  73_[-1]_45
+ENC_ATF2_1746                     1.8e-05  118_[+1]
+ENC_ATF2_1721                     1.8e-05  90_[-1]_28
+ENC_ATF2_1861                       2e-05  60_[+1]_58
+ENC_ATF2_1743                       2e-05  78_[+1]_40
+ENC_ATF2_1893                     2.5e-05  4_[+1]_114
+ENC_ATF2_1796                     2.5e-05  15_[+1]_103
+ENC_ATF2_1776                     2.5e-05  67_[+1]_51
+ENC_ATF2_1733                     2.5e-05  35_[+1]_83
+ENC_ATF2_1732                     3.4e-05  55_[+1]_63
+ENC_ATF2_1720                     3.8e-05  59_[+1]_59
+ENC_ATF2_1806                     4.5e-05  60_[+1]_58
+ENC_ATF2_1877                     5.7e-05  62_[-1]_56
+ENC_ATF2_1849                     5.7e-05  60_[+1]_58
+ENC_ATF2_1831                     5.7e-05  14_[-1]_104
+ENC_ATF2_1858                     7.3e-05  78_[-1]_40
+ENC_ATF2_1859                     8.3e-05  42_[-1]_76
+ENC_ATF2_1758                     0.00016  56_[-1]_62
+ENC_ATF2_1780                     0.00017  62_[+1]_56
+ENC_ATF2_1826                     0.00021  90_[+1]_28
+ENC_ATF2_1799                     0.00021  108_[+1]_10
+ENC_ATF2_1788                     0.00021  28_[+1]_90
+ENC_ATF2_1729                     0.00024  27_[+1]_91
+ENC_ATF2_1822                     0.00031  97_[+1]_21
+ENC_ATF2_1735                     0.00031  62_[+1]_56
+ENC_ATF2_1897                     0.00044  111_[-1]_7
+ENC_ATF2_1791                      0.0005  112_[+1]_6
+ENC_ATF2_1827                     0.00055  68_[-1]_50
+ENC_ATF2_1833                     0.00062  36_[+1]_82
+ENC_ATF2_1724                      0.0008  24_[-1]_94
+ENC_ATF2_1807                     0.00093  12_[-1]_106
+ENC_ATF2_1814                       0.001  72_[+1]_46
+ENC_ATF2_1795                       0.001  5_[+1]_113
+ENC_ATF2_1767                      0.0014  55_[-1]_63
+ENC_ATF2_1705                      0.0014  46_[-1]_72
+ENC_ATF2_1847                      0.0016  21_[-1]_97
+ENC_ATF2_1855                      0.0017  64_[-1]_54
+ENC_ATF2_1850                      0.0018  83_[-1]_35
+ENC_ATF2_1768                      0.0019  9_[+1]_109
+ENC_ATF2_1892                      0.0021  78_[+1]_40
+ENC_ATF2_1872                      0.0021  111_[+1]_7
+ENC_ATF2_1820                      0.0022  53_[+1]_65
+ENC_ATF2_1819                      0.0027  32_[-1]_86
+ENC_ATF2_1824                      0.0032  7_[+1]_111
+ENC_ATF2_1818                      0.0033  112_[+1]_6
+ENC_ATF2_1741                      0.0037  69_[+1]_49
+ENC_ATF2_1825                      0.0039  80_[+1]_38
+ENC_ATF2_1745                      0.0039  57_[+1]_61
+ENC_ATF2_1873                      0.0043  56_[-1]_62
+ENC_ATF2_1813                      0.0045  64_[-1]_54
+ENC_ATF2_1725                      0.0045  77_[+1]_41
+ENC_ATF2_1751                      0.0055  81_[+1]_37
+ENC_ATF2_1829                      0.0073  92_[+1]_26
+ENC_ATF2_1836                      0.0076  46_[+1]_72
+ENC_ATF2_1837                      0.0087  73_[-1]_45
+ENC_ATF2_1738                      0.0095  7_[-1]_111
+ENC_ATF2_1787                       0.011  43_[+1]_75
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif RTGACGTCAT MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF RTGACGTCAT width=10 seqs=200
+ENC_ATF2_1898            (   65) GTGACGTCAT  1 
+ENC_ATF2_1894            (   75) ATGACGTCAT  1 
+ENC_ATF2_1890            (   17) ATGACGTCAT  1 
+ENC_ATF2_1889            (   49) GTGACGTCAT  1 
+ENC_ATF2_1886            (   76) ATGACGTCAT  1 
+ENC_ATF2_1883            (   67) GTGACGTCAT  1 
+ENC_ATF2_1882            (   53) GTGACGTCAT  1 
+ENC_ATF2_1881            (   76) GTGACGTCAT  1 
+ENC_ATF2_1876            (   38) GTGACGTCAT  1 
+ENC_ATF2_1875            (   59) GTGACGTCAT  1 
+ENC_ATF2_1871            (   61) GTGACGTCAT  1 
+ENC_ATF2_1870            (   62) GTGACGTCAT  1 
+ENC_ATF2_1869            (   41) ATGACGTCAT  1 
+ENC_ATF2_1868            (  112) GTGACGTCAT  1 
+ENC_ATF2_1866            (   71) GTGACGTCAT  1 
+ENC_ATF2_1863            (   33) ATGACGTCAT  1 
+ENC_ATF2_1862            (   66) GTGACGTCAT  1 
+ENC_ATF2_1857            (   53) GTGACGTCAT  1 
+ENC_ATF2_1854            (   38) ATGACGTCAT  1 
+ENC_ATF2_1844            (   65) GTGACGTCAT  1 
+ENC_ATF2_1843            (   74) GTGACGTCAT  1 
+ENC_ATF2_1841            (   40) ATGACGTCAT  1 
+ENC_ATF2_1839            (   50) ATGACGTCAT  1 
+ENC_ATF2_1834            (   60) ATGACGTCAT  1 
+ENC_ATF2_1832            (   61) GTGACGTCAT  1 
+ENC_ATF2_1828            (   46) GTGACGTCAT  1 
+ENC_ATF2_1821            (   36) GTGACGTCAT  1 
+ENC_ATF2_1816            (   53) GTGACGTCAT  1 
+ENC_ATF2_1811            (   27) ATGACGTCAT  1 
+ENC_ATF2_1810            (   72) GTGACGTCAT  1 
+ENC_ATF2_1798            (   50) ATGACGTCAT  1 
+ENC_ATF2_1797            (   33) GTGACGTCAT  1 
+ENC_ATF2_1794            (   55) GTGACGTCAT  1 
+ENC_ATF2_1793            (   91) GTGACGTCAT  1 
+ENC_ATF2_1792            (   81) GTGACGTCAT  1 
+ENC_ATF2_1790            (   72) GTGACGTCAT  1 
+ENC_ATF2_1786            (  107) GTGACGTCAT  1 
+ENC_ATF2_1783            (   35) GTGACGTCAT  1 
+ENC_ATF2_1778            (   73) GTGACGTCAT  1 
+ENC_ATF2_1777            (   42) GTGACGTCAT  1 
+ENC_ATF2_1775            (   61) GTGACGTCAT  1 
+ENC_ATF2_1771            (   27) GTGACGTCAT  1 
+ENC_ATF2_1770            (   32) GTGACGTCAT  1 
+ENC_ATF2_1766            (   29) GTGACGTCAT  1 
+ENC_ATF2_1765            (   78) GTGACGTCAT  1 
+ENC_ATF2_1756            (   55) GTGACGTCAT  1 
+ENC_ATF2_1754            (   51) ATGACGTCAT  1 
+ENC_ATF2_1753            (   40) GTGACGTCAT  1 
+ENC_ATF2_1747            (   68) ATGACGTCAT  1 
+ENC_ATF2_1742            (   50) GTGACGTCAT  1 
+ENC_ATF2_1740            (   38) GTGACGTCAT  1 
+ENC_ATF2_1737            (   58) GTGACGTCAT  1 
+ENC_ATF2_1736            (   66) GTGACGTCAT  1 
+ENC_ATF2_1730            (   32) GTGACGTCAT  1 
+ENC_ATF2_1719            (   12) GTGACGTCAT  1 
+ENC_ATF2_1717            (   62) GTGACGTCAT  1 
+ENC_ATF2_1716            (   22) ATGACGTCAT  1 
+ENC_ATF2_1712            (   38) GTGACGTCAT  1 
+ENC_ATF2_1711            (   32) GTGACGTCAT  1 
+ENC_ATF2_1709            (   73) GTGACGTCAT  1 
+ENC_ATF2_1704            (  114) ATGACGTCAT  1 
+ENC_ATF2_1703            (  110) ATGACGTCAT  1 
+ENC_ATF2_1900            (   83) ATGATGTCAT  1 
+ENC_ATF2_1878            (   72) GTGATGTCAT  1 
+ENC_ATF2_1846            (   58) GTGATGTCAT  1 
+ENC_ATF2_1835            (   44) ATGATGTCAT  1 
+ENC_ATF2_1830            (   59) ATGATGTCAT  1 
+ENC_ATF2_1785            (   59) ATGATGTCAT  1 
+ENC_ATF2_1781            (   44) ATGATGTCAT  1 
+ENC_ATF2_1763            (  112) ATGATGTCAT  1 
+ENC_ATF2_1762            (   78) GTGATGTCAT  1 
+ENC_ATF2_1755            (   96) ATGATGTCAT  1 
+ENC_ATF2_1744            (   52) ATGATGTCAT  1 
+ENC_ATF2_1739            (   69) GTGATGTCAT  1 
+ENC_ATF2_1728            (   78) ATGATGTCAT  1 
+ENC_ATF2_1726            (   62) ATGATGTCAT  1 
+ENC_ATF2_1718            (   74) GTGATGTCAT  1 
+ENC_ATF2_1715            (   54) GTGATGTCAT  1 
+ENC_ATF2_1713            (   53) GTGATGTCAT  1 
+ENC_ATF2_1706            (   69) ATGATGTCAT  1 
+ENC_ATF2_1702            (   70) ATGATGTCAT  1 
+ENC_ATF2_1701            (    5) GTGATGTCAT  1 
+ENC_ATF2_1896            (   23) ATGACGTAAT  1 
+ENC_ATF2_1874            (   81) ATGACGTAAT  1 
+ENC_ATF2_1864            (   88) ATGACGTAAT  1 
+ENC_ATF2_1848            (   94) GTGACGTAAT  1 
+ENC_ATF2_1812            (   68) GTGACGTAAT  1 
+ENC_ATF2_1899            (   71) CTGACGTCAT  1 
+ENC_ATF2_1879            (   72) CTGACGTCAT  1 
+ENC_ATF2_1865            (   85) CTGACGTCAT  1 
+ENC_ATF2_1817            (   31) CTGACGTCAT  1 
+ENC_ATF2_1809            (   64) CTGACGTCAT  1 
+ENC_ATF2_1808            (   86) CTGACGTCAT  1 
+ENC_ATF2_1784            (   71) CTGACGTCAT  1 
+ENC_ATF2_1773            (   68) CTGACGTCAT  1 
+ENC_ATF2_1764            (   74) CTGACGTCAT  1 
+ENC_ATF2_1749            (   67) CTGACGTCAT  1 
+ENC_ATF2_1748            (   59) CTGACGTCAT  1 
+ENC_ATF2_1888            (   53) ATGAGGTCAT  1 
+ENC_ATF2_1884            (   22) GTGAGGTCAT  1 
+ENC_ATF2_1860            (   50) ATGAGGTCAT  1 
+ENC_ATF2_1856            (   84) GTGACGTCAC  1 
+ENC_ATF2_1853            (   57) ATGAGGTCAT  1 
+ENC_ATF2_1852            (   94) ATGAGGTCAT  1 
+ENC_ATF2_1845            (   76) GTGACGTCAC  1 
+ENC_ATF2_1842            (   47) GTGACGTCAC  1 
+ENC_ATF2_1840            (  104) GTGACGTCAC  1 
+ENC_ATF2_1838            (   63) GTGACGTCAC  1 
+ENC_ATF2_1823            (   79) GTGACGTCAC  1 
+ENC_ATF2_1815            (   61) GTGACGTCAC  1 
+ENC_ATF2_1804            (   43) ATGAGGTCAT  1 
+ENC_ATF2_1801            (   35) GTGACGTCAC  1 
+ENC_ATF2_1800            (   50) GTGAGGTCAT  1 
+ENC_ATF2_1789            (   61) GTGACGTCAC  1 
+ENC_ATF2_1769            (   52) GTGAGGTCAT  1 
+ENC_ATF2_1752            (   75) GTGACGTCAC  1 
+ENC_ATF2_1750            (   43) GTGACGTCAC  1 
+ENC_ATF2_1731            (   37) GTGACGTCAC  1 
+ENC_ATF2_1727            (   77) ATGAGGTCAT  1 
+ENC_ATF2_1723            (   96) GTGAGGTCAT  1 
+ENC_ATF2_1722            (   76) GTGACGTCAC  1 
+ENC_ATF2_1714            (   99) ATGAGGTCAT  1 
+ENC_ATF2_1887            (   35) ATGATGTAAT  1 
+ENC_ATF2_1885            (   56) ATGATGTAAT  1 
+ENC_ATF2_1891            (   86) GTGACGTCAG  1 
+ENC_ATF2_1880            (   38) GTGACGTCAG  1 
+ENC_ATF2_1867            (   73) GTGACGTCAG  1 
+ENC_ATF2_1851            (   62) GTGACGTCAG  1 
+ENC_ATF2_1805            (   68) GTGACGTCAG  1 
+ENC_ATF2_1802            (   47) GTGACGTCAG  1 
+ENC_ATF2_1782            (   68) GTGACGTCAG  1 
+ENC_ATF2_1759            (   63) GTGACGTCAG  1 
+ENC_ATF2_1757            (   70) GTGACGTCAG  1 
+ENC_ATF2_1734            (   91) GTGACGTCAG  1 
+ENC_ATF2_1710            (  101) GTGACGTCAG  1 
+ENC_ATF2_1708            (   34) GTGACGTCAG  1 
+ENC_ATF2_1774            (   25) ATGATGTCAC  1 
+ENC_ATF2_1772            (  100) ATGATGTCAC  1 
+ENC_ATF2_1707            (   47) GTGATGTCAC  1 
+ENC_ATF2_1803            (   73) ATGATGTCAG  1 
+ENC_ATF2_1761            (   49) ATGATGTCAG  1 
+ENC_ATF2_1760            (   35) ATGATGTCAG  1 
+ENC_ATF2_1895            (   68) ATGACGTAAC  1 
+ENC_ATF2_1779            (   74) GTGAGGTAAT  1 
+ENC_ATF2_1746            (  119) ATGAGGTAAT  1 
+ENC_ATF2_1721            (   91) ATGACGTAAC  1 
+ENC_ATF2_1861            (   61) GTGACGTAAG  1 
+ENC_ATF2_1743            (   79) GTGACGTAAG  1 
+ENC_ATF2_1893            (    5) GTGACGTTAT  1 
+ENC_ATF2_1796            (   16) CTGACGTCAG  1 
+ENC_ATF2_1776            (   68) CTGACGTCAG  1 
+ENC_ATF2_1733            (   36) GTGACGTCTT  1 
+ENC_ATF2_1732            (   56) GTGACTTCAT  1 
+ENC_ATF2_1720            (   60) ATGAGGTCAG  1 
+ENC_ATF2_1806            (   61) ATGACGCAAT  1 
+ENC_ATF2_1877            (   63) ATGATCTCAT  1 
+ENC_ATF2_1849            (   61) CTGACGTAAC  1 
+ENC_ATF2_1831            (   15) ATGATCTCAT  1 
+ENC_ATF2_1858            (   79) ATGACGCCAC  1 
+ENC_ATF2_1859            (   43) AAGACGTCAG  1 
+ENC_ATF2_1758            (   57) GTGAGCTCAT  1 
+ENC_ATF2_1780            (   63) GTGAGATCAT  1 
+ENC_ATF2_1826            (   91) CTGACGTCAA  1 
+ENC_ATF2_1799            (  109) ATGACGCAAG  1 
+ENC_ATF2_1788            (   29) CTGCTGTAAT  1 
+ENC_ATF2_1729            (   28) GTGACGTCGC  1 
+ENC_ATF2_1822            (   98) ATGACGTACC  1 
+ENC_ATF2_1735            (   63) GTGATGCAAC  1 
+ENC_ATF2_1897            (  112) CTGCCGCCAT  1 
+ENC_ATF2_1791            (  113) AGGAGGTCAG  1 
+ENC_ATF2_1827            (   69) AAGAGGCCAT  1 
+ENC_ATF2_1833            (   37) GTGACTCAAT  1 
+ENC_ATF2_1724            (   25) GACACGTCAC  1 
+ENC_ATF2_1807            (   13) GTGCTGAAAT  1 
+ENC_ATF2_1814            (   73) GAGCCGCCAT  1 
+ENC_ATF2_1795            (    6) CACATGTCAT  1 
+ENC_ATF2_1767            (   56) ATGCTGTCCG  1 
+ENC_ATF2_1705            (   47) CAGCCGTCAG  1 
+ENC_ATF2_1847            (   22) GTGCTGCAAC  1 
+ENC_ATF2_1855            (   65) GAGACGAAAC  1 
+ENC_ATF2_1850            (   84) AGGATGTCCC  1 
+ENC_ATF2_1768            (   10) GGGACGCAAG  1 
+ENC_ATF2_1892            (   79) GAGCTGTCCT  1 
+ENC_ATF2_1872            (  112) CTGCCGTCCG  1 
+ENC_ATF2_1820            (   54) CAGCCGCCAT  1 
+ENC_ATF2_1819            (   33) GTGCTGAAAG  1 
+ENC_ATF2_1824            (    8) GGGACTTCCT  1 
+ENC_ATF2_1818            (  113) CTGACGCATC  1 
+ENC_ATF2_1741            (   70) ATCCCGCCAC  1 
+ENC_ATF2_1825            (   81) GTGACGGTTT  1 
+ENC_ATF2_1745            (   58) GTGCTGGCTT  1 
+ENC_ATF2_1873            (   57) CGGCCGTCCT  1 
+ENC_ATF2_1813            (   65) ATCATGGAAC  1 
+ENC_ATF2_1725            (   78) CGGAGGCCAC  1 
+ENC_ATF2_1751            (   82) CTGCTGTTCT  1 
+ENC_ATF2_1829            (   93) GGGAGGGAAC  1 
+ENC_ATF2_1836            (   47) GGGCCGCCTT  1 
+ENC_ATF2_1837            (   74) GTGAGACCGT  1 
+ENC_ATF2_1738            (    8) CACCTGTCAG  1 
+ENC_ATF2_1787            (   44) GTGACCACGC  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif RTGACGTCAT MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 10 n= 23800 bayes= 6.88264 E= 1.3e-296 
+    73   -127     84  -1429 
+  -190  -1429   -297    229 
+ -1429   -365    164  -1429 
+   230   -188  -1429  -1429 
+ -1429    112   -158     21 
+  -422   -397    161   -363 
+  -322   -197   -397    224 
+   -41    143  -1429   -363 
+   230   -297   -438   -290 
+  -522    -93   -111    188 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif RTGACGTCAT MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 10 nsites= 200 E= 1.3e-296 
+ 0.310000  0.130000  0.560000  0.000000 
+ 0.050000  0.000000  0.040000  0.910000 
+ 0.000000  0.025000  0.975000  0.000000 
+ 0.915000  0.085000  0.000000  0.000000 
+ 0.000000  0.680000  0.105000  0.215000 
+ 0.010000  0.020000  0.955000  0.015000 
+ 0.020000  0.080000  0.020000  0.880000 
+ 0.140000  0.845000  0.000000  0.015000 
+ 0.920000  0.040000  0.015000  0.025000 
+ 0.005000  0.165000  0.145000  0.685000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif RTGACGTCAT MEME-1 regular expression
+--------------------------------------------------------------------------------
+[GA]TGA[CT]GTCAT
+--------------------------------------------------------------------------------
+
+
+
+
+Time  5.59 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+ENC_ATF2_1701                    4.10e-04  4_[-1(1.72e-06)]_38_[-1(1.72e-06)]_\
+    6_[-1(1.72e-06)]_22_[-1(8.32e-05)]_5_[-1(9.64e-06)]_3
+ENC_ATF2_1702                    4.10e-04  3_[-1(1.72e-06)]_12_[-1(1.72e-06)]_\
+    12_[-1(1.72e-06)]_12_[-1(1.72e-06)]_12_[-1(1.72e-06)]_27
+ENC_ATF2_1703                    2.58e-04  65_[+1(5.95e-06)]_34_[+1(1.08e-06)]_\
+    9
+ENC_ATF2_1704                    2.58e-04  9_[+1(1.72e-06)]_46_[+1(1.72e-06)]_\
+    38_[+1(1.08e-06)]_5
+ENC_ATF2_1705                    2.75e-01  128
+ENC_ATF2_1706                    4.10e-04  5_[+1(3.36e-05)]_6_[+1(1.72e-06)]_6_\
+    [+1(1.72e-06)]_21_[+1(1.72e-06)]_7_[+1(1.72e-06)]_6_[+1(1.72e-06)]_6_\
+    [+1(1.72e-06)]_1
+ENC_ATF2_1707                    2.29e-03  46_[+1(9.64e-06)]_72
+ENC_ATF2_1708                    1.94e-03  33_[-1(8.16e-06)]_85
+ENC_ATF2_1709                    2.58e-04  72_[-1(1.08e-06)]_46
+ENC_ATF2_1710                    1.94e-03  100_[+1(8.16e-06)]_18
+ENC_ATF2_1711                    2.58e-04  31_[-1(1.08e-06)]_41_[-1(1.08e-06)]_\
+    36
+ENC_ATF2_1712                    2.58e-04  37_[+1(1.08e-06)]_81
+ENC_ATF2_1713                    4.10e-04  20_[+1(1.72e-06)]_22_[+1(1.72e-06)]_\
+    20_[+1(5.69e-05)]_36
+ENC_ATF2_1714                    1.42e-03  98_[-1(5.95e-06)]_20
+ENC_ATF2_1715                    4.10e-04  53_[+1(1.72e-06)]_22_[+1(6.51e-05)]_\
+    7_[+1(1.72e-06)]_16
+ENC_ATF2_1716                    2.58e-04  21_[+1(1.08e-06)]_97
+ENC_ATF2_1717                    2.58e-04  61_[+1(1.08e-06)]_57
+ENC_ATF2_1718                    4.10e-04  10_[+1(3.36e-05)]_53_[+1(1.72e-06)]_\
+    45
+ENC_ATF2_1719                    2.58e-04  11_[+1(1.08e-06)]_83_[+1(1.59e-05)]_\
+    14
+ENC_ATF2_1720                    9.06e-03  19_[+1(3.82e-05)]_30_[+1(3.82e-05)]_\
+    31_[+1(3.82e-05)]_18
+ENC_ATF2_1721                    4.18e-03  90_[-1(1.76e-05)]_28
+ENC_ATF2_1722                    1.42e-03  75_[+1(5.95e-06)]_43
+ENC_ATF2_1723                    1.42e-03  95_[+1(5.95e-06)]_23
+ENC_ATF2_1724                    1.73e-01  128
+ENC_ATF2_1725                    6.57e-01  128
+ENC_ATF2_1726                    4.10e-04  21_[+1(4.47e-05)]_13_[+1(9.64e-06)]_\
+    7_[+1(1.72e-06)]_4_[+1(8.56e-06)]_21_[+1(1.72e-06)]_12
+ENC_ATF2_1727                    1.42e-03  76_[+1(5.95e-06)]_42
+ENC_ATF2_1728                    4.10e-04  77_[-1(1.72e-06)]_41
+ENC_ATF2_1729                    5.55e-02  128
+ENC_ATF2_1730                    2.58e-04  31_[-1(1.08e-06)]_25_[-1(6.51e-05)]_\
+    52
+ENC_ATF2_1731                    1.42e-03  36_[+1(5.95e-06)]_82
+ENC_ATF2_1732                    7.97e-03  55_[+1(3.36e-05)]_63
+ENC_ATF2_1733                    6.01e-03  35_[+1(2.53e-05)]_83
+ENC_ATF2_1734                    1.94e-03  90_[-1(8.16e-06)]_28
+ENC_ATF2_1735                    7.18e-02  128
+ENC_ATF2_1736                    2.58e-04  65_[+1(1.08e-06)]_53
+ENC_ATF2_1737                    2.58e-04  57_[+1(1.08e-06)]_61
+ENC_ATF2_1738                    8.96e-01  128
+ENC_ATF2_1739                    4.10e-04  68_[-1(1.72e-06)]_50
+ENC_ATF2_1740                    2.58e-04  37_[+1(1.08e-06)]_81
+ENC_ATF2_1741                    5.90e-01  128
+ENC_ATF2_1742                    2.58e-04  49_[+1(1.08e-06)]_69
+ENC_ATF2_1743                    4.87e-03  53_[+1(2.53e-05)]_15_[+1(2.05e-05)]_\
+    40
+ENC_ATF2_1744                    4.10e-04  51_[+1(1.72e-06)]_12_[-1(1.76e-05)]_\
+    45
+ENC_ATF2_1745                    6.06e-01  128
+ENC_ATF2_1746                    4.18e-03  118_[+1(1.76e-05)]
+ENC_ATF2_1747                    2.58e-04  67_[+1(1.08e-06)]_51
+ENC_ATF2_1748                    7.24e-04  58_[+1(3.04e-06)]_60
+ENC_ATF2_1749                    7.24e-04  66_[+1(3.04e-06)]_52
+ENC_ATF2_1750                    1.42e-03  42_[+1(5.95e-06)]_76
+ENC_ATF2_1751                    7.34e-01  128
+ENC_ATF2_1752                    1.42e-03  74_[+1(5.95e-06)]_44
+ENC_ATF2_1753                    2.58e-04  39_[-1(1.08e-06)]_43_[-1(1.08e-06)]_\
+    26
+ENC_ATF2_1754                    2.58e-04  50_[+1(1.08e-06)]_68
+ENC_ATF2_1755                    4.10e-04  95_[-1(1.72e-06)]_23
+ENC_ATF2_1756                    2.58e-04  54_[-1(1.08e-06)]_64
+ENC_ATF2_1757                    1.94e-03  69_[+1(8.16e-06)]_49
+ENC_ATF2_1758                    3.67e-02  128
+ENC_ATF2_1759                    1.94e-03  62_[-1(8.16e-06)]_56
+ENC_ATF2_1760                    2.64e-03  34_[+1(1.11e-05)]_84
+ENC_ATF2_1761                    2.64e-03  48_[-1(1.11e-05)]_6_[-1(3.36e-05)]_\
+    54
+ENC_ATF2_1762                    4.10e-04  77_[-1(1.72e-06)]_41
+ENC_ATF2_1763                    4.10e-04  111_[+1(1.72e-06)]_7
+ENC_ATF2_1764                    7.24e-04  50_[-1(7.34e-05)]_2_[+1(7.34e-05)]_\
+    1_[+1(3.04e-06)]_45
+ENC_ATF2_1765                    2.58e-04  25_[-1(2.36e-06)]_6_[+1(9.02e-05)]_\
+    26_[+1(1.08e-06)]_41
+ENC_ATF2_1766                    2.58e-04  28_[-1(1.08e-06)]_90
+ENC_ATF2_1767                    2.75e-01  128
+ENC_ATF2_1768                    3.67e-01  128
+ENC_ATF2_1769                    1.42e-03  51_[-1(5.95e-06)]_67
+ENC_ATF2_1770                    2.58e-04  31_[+1(1.08e-06)]_87
+ENC_ATF2_1771                    2.58e-04  26_[-1(1.08e-06)]_27_[+1(5.95e-06)]_\
+    19_[+1(3.36e-05)]_26
+ENC_ATF2_1772                    2.29e-03  99_[-1(9.64e-06)]_19
+ENC_ATF2_1773                    7.24e-04  67_[+1(3.04e-06)]_51
+ENC_ATF2_1774                    2.29e-03  24_[-1(9.64e-06)]_94
+ENC_ATF2_1775                    2.58e-04  60_[+1(1.08e-06)]_58
+ENC_ATF2_1776                    6.01e-03  67_[+1(2.53e-05)]_51
+ENC_ATF2_1777                    2.58e-04  41_[+1(1.08e-06)]_77
+ENC_ATF2_1778                    2.58e-04  58_[+1(5.95e-06)]_4_[+1(1.08e-06)]_\
+    46
+ENC_ATF2_1779                    4.18e-03  73_[-1(1.76e-05)]_45
+ENC_ATF2_1780                    3.97e-02  128
+ENC_ATF2_1781                    4.10e-04  43_[-1(1.72e-06)]_75
+ENC_ATF2_1782                    1.94e-03  67_[-1(8.16e-06)]_51
+ENC_ATF2_1783                    2.58e-04  15_[+1(9.02e-05)]_9_[+1(1.08e-06)]_\
+    20_[+1(2.05e-05)]_54
+ENC_ATF2_1784                    7.24e-04  70_[+1(3.04e-06)]_48
+ENC_ATF2_1785                    4.10e-04  58_[-1(1.72e-06)]_60
+ENC_ATF2_1786                    2.58e-04  106_[+1(1.08e-06)]_12
+ENC_ATF2_1787                    8.52e-01  128
+ENC_ATF2_1788                    4.96e-02  128
+ENC_ATF2_1789                    1.42e-03  60_[+1(5.95e-06)]_58
+ENC_ATF2_1790                    2.58e-04  71_[-1(1.08e-06)]_22_[-1(1.11e-05)]_\
+    15
+ENC_ATF2_1791                    1.13e-01  128
+ENC_ATF2_1792                    2.58e-04  80_[-1(1.08e-06)]_38
+ENC_ATF2_1793                    2.58e-04  90_[-1(1.08e-06)]_28
+ENC_ATF2_1794                    2.58e-04  54_[-1(1.08e-06)]_64
+ENC_ATF2_1795                    2.12e-01  128
+ENC_ATF2_1796                    6.01e-03  15_[+1(2.53e-05)]_103
+ENC_ATF2_1797                    2.58e-04  32_[+1(1.08e-06)]_86
+ENC_ATF2_1798                    2.58e-04  49_[+1(1.08e-06)]_69
+ENC_ATF2_1799                    4.96e-02  128
+ENC_ATF2_1800                    1.42e-03  49_[+1(5.95e-06)]_69
+ENC_ATF2_1801                    1.42e-03  34_[+1(5.95e-06)]_84
+ENC_ATF2_1802                    1.94e-03  46_[+1(8.16e-06)]_72
+ENC_ATF2_1803                    2.64e-03  72_[-1(1.11e-05)]_46
+ENC_ATF2_1804                    1.42e-03  42_[+1(5.95e-06)]_76
+ENC_ATF2_1805                    1.94e-03  67_[+1(8.16e-06)]_51
+ENC_ATF2_1806                    1.06e-02  60_[+1(4.47e-05)]_58
+ENC_ATF2_1807                    2.00e-01  128
+ENC_ATF2_1808                    7.24e-04  85_[-1(3.04e-06)]_33
+ENC_ATF2_1809                    7.24e-04  63_[-1(3.04e-06)]_55
+ENC_ATF2_1810                    2.58e-04  31_[+1(9.71e-05)]_30_[+1(1.08e-06)]_\
+    47
+ENC_ATF2_1811                    2.58e-04  26_[+1(1.08e-06)]_49_[+1(8.32e-05)]_\
+    33
+ENC_ATF2_1812                    5.63e-04  67_[+1(2.36e-06)]_51
+ENC_ATF2_1813                    6.57e-01  128
+ENC_ATF2_1814                    2.12e-01  128
+ENC_ATF2_1815                    1.42e-03  60_[+1(5.95e-06)]_58
+ENC_ATF2_1816                    2.58e-04  52_[+1(1.08e-06)]_41_[+1(3.82e-05)]_\
+    15
+ENC_ATF2_1817                    7.24e-04  30_[+1(3.04e-06)]_88
+ENC_ATF2_1818                    5.48e-01  128
+ENC_ATF2_1819                    4.77e-01  128
+ENC_ATF2_1820                    4.08e-01  128
+ENC_ATF2_1821                    2.58e-04  35_[-1(1.08e-06)]_1_[-1(1.59e-05)]_\
+    20_[+1(2.36e-06)]_42
+ENC_ATF2_1822                    7.18e-02  128
+ENC_ATF2_1823                    1.42e-03  78_[+1(5.95e-06)]_40
+ENC_ATF2_1824                    5.30e-01  128
+ENC_ATF2_1825                    6.06e-01  128
+ENC_ATF2_1826                    4.96e-02  128
+ENC_ATF2_1827                    1.22e-01  128
+ENC_ATF2_1828                    2.58e-04  45_[-1(1.08e-06)]_73
+ENC_ATF2_1829                    8.24e-01  128
+ENC_ATF2_1830                    4.10e-04  33_[+1(5.95e-06)]_15_[+1(1.72e-06)]_\
+    60
+ENC_ATF2_1831                    1.34e-02  14_[-1(5.69e-05)]_66_[+1(5.69e-05)]_\
+    28
+ENC_ATF2_1832                    2.58e-04  36_[+1(9.71e-05)]_14_[+1(1.08e-06)]_\
+    58
+ENC_ATF2_1833                    1.36e-01  128
+ENC_ATF2_1834                    2.58e-04  59_[+1(1.08e-06)]_59
+ENC_ATF2_1835                    4.10e-04  43_[+1(1.72e-06)]_75
+ENC_ATF2_1836                    8.39e-01  128
+ENC_ATF2_1837                    8.76e-01  128
+ENC_ATF2_1838                    1.42e-03  62_[+1(5.95e-06)]_56
+ENC_ATF2_1839                    2.58e-04  49_[+1(1.08e-06)]_69
+ENC_ATF2_1840                    1.42e-03  103_[+1(5.95e-06)]_15
+ENC_ATF2_1841                    2.58e-04  39_[+1(1.08e-06)]_79
+ENC_ATF2_1842                    1.42e-03  46_[+1(5.95e-06)]_37_[+1(1.40e-05)]_\
+    25
+ENC_ATF2_1843                    2.58e-04  73_[+1(1.08e-06)]_45
+ENC_ATF2_1844                    2.58e-04  64_[-1(1.08e-06)]_54
+ENC_ATF2_1845                    1.42e-03  75_[+1(5.95e-06)]_43
+ENC_ATF2_1846                    4.10e-04  57_[-1(1.72e-06)]_13_[-1(1.76e-05)]_\
+    38
+ENC_ATF2_1847                    3.21e-01  128
+ENC_ATF2_1848                    5.63e-04  93_[+1(2.36e-06)]_25
+ENC_ATF2_1849                    1.34e-02  60_[+1(5.69e-05)]_58
+ENC_ATF2_1850                    3.52e-01  128
+ENC_ATF2_1851                    1.94e-03  61_[-1(8.16e-06)]_57
+ENC_ATF2_1852                    1.42e-03  71_[-1(7.34e-05)]_12_[+1(5.95e-06)]_\
+    25
+ENC_ATF2_1853                    1.42e-03  56_[-1(5.95e-06)]_62
+ENC_ATF2_1854                    2.58e-04  37_[+1(1.08e-06)]_81
+ENC_ATF2_1855                    3.36e-01  128
+ENC_ATF2_1856                    1.42e-03  83_[+1(5.95e-06)]_35
+ENC_ATF2_1857                    2.58e-04  52_[-1(1.08e-06)]_66
+ENC_ATF2_1858                    1.73e-02  78_[-1(7.34e-05)]_40
+ENC_ATF2_1859                    1.96e-02  42_[-1(8.32e-05)]_76
+ENC_ATF2_1860                    1.42e-03  49_[+1(5.95e-06)]_69
+ENC_ATF2_1861                    4.87e-03  60_[+1(2.05e-05)]_58
+ENC_ATF2_1862                    2.58e-04  65_[+1(1.08e-06)]_53
+ENC_ATF2_1863                    2.58e-04  32_[+1(1.08e-06)]_86
+ENC_ATF2_1864                    5.63e-04  87_[-1(2.36e-06)]_31
+ENC_ATF2_1865                    7.24e-04  84_[+1(3.04e-06)]_34
+ENC_ATF2_1866                    2.58e-04  70_[-1(1.08e-06)]_48
+ENC_ATF2_1867                    1.94e-03  72_[-1(8.16e-06)]_46
+ENC_ATF2_1868                    2.58e-04  111_[-1(1.08e-06)]_7
+ENC_ATF2_1869                    2.58e-04  40_[+1(1.08e-06)]_78
+ENC_ATF2_1870                    2.58e-04  61_[-1(1.08e-06)]_57
+ENC_ATF2_1871                    2.58e-04  60_[+1(1.08e-06)]_58
+ENC_ATF2_1872                    3.87e-01  128
+ENC_ATF2_1873                    6.42e-01  128
+ENC_ATF2_1874                    5.63e-04  80_[+1(2.36e-06)]_38
+ENC_ATF2_1875                    2.58e-04  58_[+1(1.08e-06)]_60
+ENC_ATF2_1876                    2.58e-04  37_[+1(1.08e-06)]_17_[-1(1.08e-06)]_\
+    24_[-1(3.36e-05)]_20
+ENC_ATF2_1877                    1.34e-02  62_[-1(5.69e-05)]_56
+ENC_ATF2_1878                    4.10e-04  39_[+1(6.51e-05)]_22_[+1(1.72e-06)]_\
+    47
+ENC_ATF2_1879                    7.24e-04  71_[+1(3.04e-06)]_47
+ENC_ATF2_1880                    1.94e-03  37_[+1(8.16e-06)]_9_[+1(6.51e-05)]_\
+    15_[-1(3.36e-05)]_37
+ENC_ATF2_1881                    2.58e-04  75_[+1(1.08e-06)]_43
+ENC_ATF2_1882                    2.58e-04  52_[-1(1.08e-06)]_66
+ENC_ATF2_1883                    2.58e-04  66_[+1(1.08e-06)]_52
+ENC_ATF2_1884                    1.42e-03  21_[+1(5.95e-06)]_97
+ENC_ATF2_1885                    1.51e-03  55_[+1(6.33e-06)]_28_[-1(5.15e-05)]_\
+    25
+ENC_ATF2_1886                    2.58e-04  75_[+1(1.08e-06)]_43
+ENC_ATF2_1887                    1.51e-03  11_[-1(6.33e-06)]_13_[-1(6.33e-06)]_\
+    41_[-1(6.33e-06)]_13_[-1(6.33e-06)]_10
+ENC_ATF2_1888                    1.42e-03  52_[-1(5.95e-06)]_66
+ENC_ATF2_1889                    2.58e-04  48_[+1(1.08e-06)]_70
+ENC_ATF2_1890                    2.58e-04  16_[+1(1.08e-06)]_23_[-1(3.36e-05)]_\
+    69
+ENC_ATF2_1891                    1.94e-03  85_[+1(8.16e-06)]_33
+ENC_ATF2_1892                    3.87e-01  128
+ENC_ATF2_1893                    6.01e-03  4_[+1(2.53e-05)]_114
+ENC_ATF2_1894                    2.58e-04  50_[+1(5.69e-05)]_14_[+1(1.08e-06)]_\
+    44
+ENC_ATF2_1895                    4.18e-03  67_[+1(1.76e-05)]_51
+ENC_ATF2_1896                    5.63e-04  22_[-1(2.36e-06)]_17_[-1(6.33e-06)]_\
+    18_[-1(6.33e-06)]_18_[-1(8.32e-05)]_13
+ENC_ATF2_1897                    1.00e-01  128
+ENC_ATF2_1898                    2.58e-04  64_[+1(1.08e-06)]_6_[+1(8.16e-06)]_\
+    38
+ENC_ATF2_1899                    7.24e-04  70_[-1(3.04e-06)]_48
+ENC_ATF2_1900                    4.10e-04  52_[-1(3.53e-05)]_20_[+1(1.72e-06)]_\
+    23_[+1(1.72e-06)]_3
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because requested number of motifs (1) found.
+********************************************************************************
+
+CPU: bars-MacBook-Air.local
+
+********************************************************************************

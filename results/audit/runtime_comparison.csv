@@ -1,0 +1,8 @@
+Method,Parameters,Transformer_Train_s_T4,Checkpoint_Load_s_CPU,Transformer_Infer_s_360seq,Classical_or_Gibbs_s_360seq,Total_Inference_Runtime_s_360seq,Per_Sequence_ms
+M1_Kmer,0,0.0,0.0,0.0,0.7163,0.7163,1.99
+M2_JASPAR_PWM_Ref,0,0.0,0.0,0.0,0.0269,0.0269,0.07
+M3_Standard_Gibbs,0,0.0,0.0,0.0,0.895,0.895,2.49
+M4_EM,0,0.0,0.0,0.0,4.1711,4.1711,11.59
+M5_V10_D3_BIO,452046,955.91,0.037,4.3212,0.0,4.3212,12.0
+M6a_InitOnly_Gibbs,452046,955.91,0.037,4.3212,0.9141,5.2352,14.54
+M6_Guided_Gibbs,452046,955.91,0.037,4.3212,0.8599,5.1811,14.39

@@ -1,0 +1,18 @@
+Writing results to output directory '/Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/Independent_synthetic/MAX/meme'.
+BACKGROUND: using background model of order 0
+PRIMARY (classic): n 120 p0 120 p1 0 p2 0
+SEQUENCE GROUP USAGE-- Starts/EM: p0; Trim: p0; pvalue: p0; nsites: p0,p1,p2
+w set, setting max and min widths to 6
+SEEDS: maxwords 15360 highwater mark: seq 120 pos 122
+Initializing the motif probability tables for 2 to 120 sites...
+nsites = 2nsites = 3nsites = 4nsites = 5nsites = 6nsites = 7nsites = 8nsites = 9nsites = 10nsites = 11nsites = 12nsites = 13nsites = 14nsites = 15nsites = 16nsites = 17nsites = 18nsites = 19nsites = 20nsites = 21nsites = 22nsites = 23nsites = 24nsites = 25nsites = 26nsites = 27nsites = 28nsites = 29nsites = 30nsites = 31nsites = 32nsites = 33nsites = 34nsites = 35nsites = 36nsites = 37nsites = 38nsites = 39nsites = 40nsites = 41nsites = 42nsites = 43nsites = 44nsites = 45nsites = 46nsites = 47nsites = 48nsites = 49nsites = 50nsites = 51nsites = 52nsites = 53nsites = 54nsites = 55nsites = 56nsites = 57nsites = 58nsites = 59nsites = 60nsites = 61nsites = 62nsites = 63nsites = 64nsites = 65nsites = 66nsites = 67nsites = 68nsites = 69nsites = 70nsites = 71nsites = 72nsites = 73nsites = 74nsites = 75nsites = 76nsites = 77nsites = 78nsites = 79nsites = 80nsites = 81nsites = 82nsites = 83nsites = 84nsites = 85nsites = 86nsites = 87nsites = 88nsites = 89nsites = 90nsites = 91nsites = 92nsites = 93nsites = 94nsites = 95nsites = 96nsites = 97nsites = 98nsites = 99nsites = 100nsites = 101nsites = 102nsites = 103nsites = 104nsites = 105nsites = 106nsites = 107nsites = 108nsites = 109nsites = 110nsites = 111nsites = 112nsites = 113nsites = 114nsites = 115nsites = 116nsites = 117nsites = 118nsites = 119nsites = 120
+Done initializing.
+
+seqs=   120, min_w= 128, max_w=  128, total_size=    15360
+
+motif=1
+SEED DEPTHS: 120
+SEED WIDTHS: 6
+starts: w=6, seq=0, l=128				starts: w=6, seq=5, l=128				starts: w=6, seq=10, l=128				starts: w=6, seq=15, l=128				starts: w=6, seq=20, l=128				starts: w=6, seq=25, l=128				starts: w=6, seq=30, l=128				starts: w=6, seq=35, l=128				starts: w=6, seq=40, l=128				starts: w=6, seq=45, l=128				starts: w=6, seq=50, l=128				starts: w=6, seq=55, l=128				starts: w=6, seq=60, l=128				starts: w=6, seq=65, l=128				starts: w=6, seq=70, l=128				starts: w=6, seq=75, l=128				starts: w=6, seq=80, l=128				starts: w=6, seq=85, l=128				starts: w=6, seq=90, l=128				starts: w=6, seq=95, l=128				starts: w=6, seq=100, l=128				starts: w=6, seq=105, l=128				starts: w=6, seq=110, l=128				starts: w=6, seq=115, l=128				em: w=   6, psites= 120, iter=   0 em: w=   6, psites= 120, iter=  10 em: w=   6, psites= 120, iter=  20 em: w=   6, psites= 120, iter=  30 em: w=   6, psites= 120, iter=  40 Warning: Cannot convert EPS file to PNG as no install of Image Magick or Ghostscript is usable.
+Warning: Cannot convert EPS file to PNG as no install of Image Magick or Ghostscript is usable.
+

@@ -1,0 +1,1160 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.8 (Release date: Thu May 15 15:01:46 2025 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/GABPA/discovery.fa
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+ENC_GABPA_1101           1.0000    128  ENC_GABPA_1102           1.0000    128  
+ENC_GABPA_1103           1.0000    128  ENC_GABPA_1104           1.0000    128  
+ENC_GABPA_1105           1.0000    128  ENC_GABPA_1106           1.0000    128  
+ENC_GABPA_1107           1.0000    128  ENC_GABPA_1108           1.0000    128  
+ENC_GABPA_1109           1.0000    128  ENC_GABPA_1110           1.0000    128  
+ENC_GABPA_1111           1.0000    128  ENC_GABPA_1112           1.0000    128  
+ENC_GABPA_1113           1.0000    128  ENC_GABPA_1114           1.0000    128  
+ENC_GABPA_1115           1.0000    128  ENC_GABPA_1116           1.0000    128  
+ENC_GABPA_1117           1.0000    128  ENC_GABPA_1118           1.0000    128  
+ENC_GABPA_1119           1.0000    128  ENC_GABPA_1120           1.0000    128  
+ENC_GABPA_1121           1.0000    128  ENC_GABPA_1122           1.0000    128  
+ENC_GABPA_1123           1.0000    128  ENC_GABPA_1124           1.0000    128  
+ENC_GABPA_1125           1.0000    128  ENC_GABPA_1126           1.0000    128  
+ENC_GABPA_1127           1.0000    128  ENC_GABPA_1128           1.0000    128  
+ENC_GABPA_1129           1.0000    128  ENC_GABPA_1130           1.0000    128  
+ENC_GABPA_1131           1.0000    128  ENC_GABPA_1132           1.0000    128  
+ENC_GABPA_1133           1.0000    128  ENC_GABPA_1134           1.0000    128  
+ENC_GABPA_1135           1.0000    128  ENC_GABPA_1136           1.0000    128  
+ENC_GABPA_1137           1.0000    128  ENC_GABPA_1138           1.0000    128  
+ENC_GABPA_1139           1.0000    128  ENC_GABPA_1140           1.0000    128  
+ENC_GABPA_1141           1.0000    128  ENC_GABPA_1142           1.0000    128  
+ENC_GABPA_1143           1.0000    128  ENC_GABPA_1144           1.0000    128  
+ENC_GABPA_1145           1.0000    128  ENC_GABPA_1146           1.0000    128  
+ENC_GABPA_1147           1.0000    128  ENC_GABPA_1148           1.0000    128  
+ENC_GABPA_1149           1.0000    128  ENC_GABPA_1150           1.0000    128  
+ENC_GABPA_1151           1.0000    128  ENC_GABPA_1152           1.0000    128  
+ENC_GABPA_1153           1.0000    128  ENC_GABPA_1154           1.0000    128  
+ENC_GABPA_1155           1.0000    128  ENC_GABPA_1156           1.0000    128  
+ENC_GABPA_1157           1.0000    128  ENC_GABPA_1158           1.0000    128  
+ENC_GABPA_1159           1.0000    128  ENC_GABPA_1160           1.0000    128  
+ENC_GABPA_1161           1.0000    128  ENC_GABPA_1162           1.0000    128  
+ENC_GABPA_1163           1.0000    128  ENC_GABPA_1164           1.0000    128  
+ENC_GABPA_1165           1.0000    128  ENC_GABPA_1166           1.0000    128  
+ENC_GABPA_1167           1.0000    128  ENC_GABPA_1168           1.0000    128  
+ENC_GABPA_1169           1.0000    128  ENC_GABPA_1170           1.0000    128  
+ENC_GABPA_1171           1.0000    128  ENC_GABPA_1172           1.0000    128  
+ENC_GABPA_1173           1.0000    128  ENC_GABPA_1174           1.0000    128  
+ENC_GABPA_1175           1.0000    128  ENC_GABPA_1176           1.0000    128  
+ENC_GABPA_1177           1.0000    128  ENC_GABPA_1178           1.0000    128  
+ENC_GABPA_1179           1.0000    128  ENC_GABPA_1180           1.0000    128  
+ENC_GABPA_1181           1.0000    128  ENC_GABPA_1182           1.0000    128  
+ENC_GABPA_1183           1.0000    128  ENC_GABPA_1184           1.0000    128  
+ENC_GABPA_1185           1.0000    128  ENC_GABPA_1186           1.0000    128  
+ENC_GABPA_1187           1.0000    128  ENC_GABPA_1188           1.0000    128  
+ENC_GABPA_1189           1.0000    128  ENC_GABPA_1190           1.0000    128  
+ENC_GABPA_1191           1.0000    128  ENC_GABPA_1192           1.0000    128  
+ENC_GABPA_1193           1.0000    128  ENC_GABPA_1194           1.0000    128  
+ENC_GABPA_1195           1.0000    128  ENC_GABPA_1196           1.0000    128  
+ENC_GABPA_1197           1.0000    128  ENC_GABPA_1198           1.0000    128  
+ENC_GABPA_1199           1.0000    128  ENC_GABPA_1200           1.0000    128  
+ENC_GABPA_1201           1.0000    128  ENC_GABPA_1202           1.0000    128  
+ENC_GABPA_1203           1.0000    128  ENC_GABPA_1204           1.0000    128  
+ENC_GABPA_1205           1.0000    128  ENC_GABPA_1206           1.0000    128  
+ENC_GABPA_1207           1.0000    128  ENC_GABPA_1208           1.0000    128  
+ENC_GABPA_1209           1.0000    128  ENC_GABPA_1210           1.0000    128  
+ENC_GABPA_1211           1.0000    128  ENC_GABPA_1212           1.0000    128  
+ENC_GABPA_1213           1.0000    128  ENC_GABPA_1214           1.0000    128  
+ENC_GABPA_1215           1.0000    128  ENC_GABPA_1216           1.0000    128  
+ENC_GABPA_1217           1.0000    128  ENC_GABPA_1218           1.0000    128  
+ENC_GABPA_1219           1.0000    128  ENC_GABPA_1220           1.0000    128  
+ENC_GABPA_1221           1.0000    128  ENC_GABPA_1222           1.0000    128  
+ENC_GABPA_1223           1.0000    128  ENC_GABPA_1224           1.0000    128  
+ENC_GABPA_1225           1.0000    128  ENC_GABPA_1226           1.0000    128  
+ENC_GABPA_1227           1.0000    128  ENC_GABPA_1228           1.0000    128  
+ENC_GABPA_1229           1.0000    128  ENC_GABPA_1230           1.0000    128  
+ENC_GABPA_1231           1.0000    128  ENC_GABPA_1232           1.0000    128  
+ENC_GABPA_1233           1.0000    128  ENC_GABPA_1234           1.0000    128  
+ENC_GABPA_1235           1.0000    128  ENC_GABPA_1236           1.0000    128  
+ENC_GABPA_1237           1.0000    128  ENC_GABPA_1238           1.0000    128  
+ENC_GABPA_1239           1.0000    128  ENC_GABPA_1240           1.0000    128  
+ENC_GABPA_1241           1.0000    128  ENC_GABPA_1242           1.0000    128  
+ENC_GABPA_1243           1.0000    128  ENC_GABPA_1244           1.0000    128  
+ENC_GABPA_1245           1.0000    128  ENC_GABPA_1246           1.0000    128  
+ENC_GABPA_1247           1.0000    128  ENC_GABPA_1248           1.0000    128  
+ENC_GABPA_1249           1.0000    128  ENC_GABPA_1250           1.0000    128  
+ENC_GABPA_1251           1.0000    128  ENC_GABPA_1252           1.0000    128  
+ENC_GABPA_1253           1.0000    128  ENC_GABPA_1254           1.0000    128  
+ENC_GABPA_1255           1.0000    128  ENC_GABPA_1256           1.0000    128  
+ENC_GABPA_1257           1.0000    128  ENC_GABPA_1258           1.0000    128  
+ENC_GABPA_1259           1.0000    128  ENC_GABPA_1260           1.0000    128  
+ENC_GABPA_1261           1.0000    128  ENC_GABPA_1262           1.0000    128  
+ENC_GABPA_1263           1.0000    128  ENC_GABPA_1264           1.0000    128  
+ENC_GABPA_1265           1.0000    128  ENC_GABPA_1266           1.0000    128  
+ENC_GABPA_1267           1.0000    128  ENC_GABPA_1268           1.0000    128  
+ENC_GABPA_1269           1.0000    128  ENC_GABPA_1270           1.0000    128  
+ENC_GABPA_1271           1.0000    128  ENC_GABPA_1272           1.0000    128  
+ENC_GABPA_1273           1.0000    128  ENC_GABPA_1274           1.0000    128  
+ENC_GABPA_1275           1.0000    128  ENC_GABPA_1276           1.0000    128  
+ENC_GABPA_1277           1.0000    128  ENC_GABPA_1278           1.0000    128  
+ENC_GABPA_1279           1.0000    128  ENC_GABPA_1280           1.0000    128  
+ENC_GABPA_1281           1.0000    128  ENC_GABPA_1282           1.0000    128  
+ENC_GABPA_1283           1.0000    128  ENC_GABPA_1284           1.0000    128  
+ENC_GABPA_1285           1.0000    128  ENC_GABPA_1286           1.0000    128  
+ENC_GABPA_1287           1.0000    128  ENC_GABPA_1288           1.0000    128  
+ENC_GABPA_1289           1.0000    128  ENC_GABPA_1290           1.0000    128  
+ENC_GABPA_1291           1.0000    128  ENC_GABPA_1292           1.0000    128  
+ENC_GABPA_1293           1.0000    128  ENC_GABPA_1294           1.0000    128  
+ENC_GABPA_1295           1.0000    128  ENC_GABPA_1296           1.0000    128  
+ENC_GABPA_1297           1.0000    128  ENC_GABPA_1298           1.0000    128  
+ENC_GABPA_1299           1.0000    128  ENC_GABPA_1300           1.0000    128  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/GABPA/discovery.fa -dna -mod oops -nmotifs 1 -w 10 -revcomp -oc /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/GABPA/meme -seed 42 
+
+model:  mod=          oops    nmotifs=         1    evt=           inf
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: + -
+width:  minw=           10    maxw=           10
+nsites: minsites=      200    maxsites=      200    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=           25600    N=             200
+sample: seed=           42    hsfrac=          0
+        searchsize=  25600    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.177 C 0.323 G 0.323 T 0.177 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.177 C 0.323 G 0.323 T 0.177 
+Background model order: 0
+********************************************************************************
+
+
+********************************************************************************
+MOTIF CACTTCCGGY MEME-1	width =  10  sites = 200  llr = 1857  E-value = 2.2e-296
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif CACTTCCGGY MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  17::::::::
+pos.-specific     C  6:9::aa:14
+probability       G  22:::::981
+matrix            T  2:1aa::114
+
+         bits    2.5    **     
+                 2.3    **     
+                 2.0    **     
+                 1.8    ****   
+Relative         1.5    ****   
+Entropy          1.3   ******  
+(13.4 bits)      1.0  ******** 
+                 0.8  ******** 
+                 0.5  *********
+                 0.3 **********
+                 0.0 ----------
+
+Multilevel           CACTTCCGGC
+consensus             G       T
+sequence                       
+                               
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACTTCCGGY MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value               Site 
+-------------            ------  ----- ---------            ----------
+ENC_GABPA_1293               +     59  1.11e-06 CCGCCGGACC CACTTCCGGT GCGTTTTACA
+ENC_GABPA_1288               -     73  1.11e-06 GCGCGACCCG CACTTCCGGT AGCGGCATTG
+ENC_GABPA_1285               -     51  1.11e-06 TTCCGCCCCC CACTTCCGGT CCGTTGCTTT
+ENC_GABPA_1280               -    102  1.11e-06 GGCGCTAATG CACTTCCGGT GTCGCCGGAA
+ENC_GABPA_1278               -     34  1.11e-06 GACCTCTAGC CACTTCCGGT TGCTAACGGT
+ENC_GABPA_1270               +     41  1.11e-06 CCGGGTGCTG CACTTCCGGT CAGGCGGTCG
+ENC_GABPA_1264               +     95  1.11e-06 TCCCGCCCTT CACTTCCGGT CGCTTTCGGT
+ENC_GABPA_1259               -     81  1.11e-06 GCCCGCCCCG CACTTCCGGT TCTCGGCCCC
+ENC_GABPA_1253               -     57  1.11e-06 AGCGCAAGGG CACTTCCGGT ACCGCTCCTC
+ENC_GABPA_1224               -     78  1.11e-06 GACTGCTCGC CACTTCCGGT GCCGCCCTCA
+ENC_GABPA_1222               -     37  1.11e-06 TCCGGCCTCG CACTTCCGGT GGGGAGATTC
+ENC_GABPA_1193               -     33  1.11e-06 GGGGCCAATT CACTTCCGGT TACGGAGTGA
+ENC_GABPA_1173               +     54  1.11e-06 GTTGGGAAGC CACTTCCGGT AAAGTTGGCG
+ENC_GABPA_1171               +     24  1.11e-06 ACCTGAGAAC CACTTCCGGT GAGTAGCTTC
+ENC_GABPA_1153               -     53  1.11e-06 GGAACAGGGA CACTTCCGGT GCGTCACTTC
+ENC_GABPA_1151               -     40  1.11e-06 CCGCAGGAGG CACTTCCGGT CCAAACCGGA
+ENC_GABPA_1125               -     44  1.11e-06 CTCCTCTTCT CACTTCCGGT CGGAAGCCGA
+ENC_GABPA_1121               +     86  1.11e-06 CGCTGCTGCA CACTTCCGGT CCGTTCAACC
+ENC_GABPA_1113               +     78  1.11e-06 GGCTGCGCGC CACTTCCGGT CTGTGCCTCC
+ENC_GABPA_1105               -     49  1.11e-06 TCCGATCGGA CACTTCCGGT GGAAGGACTG
+ENC_GABPA_1101               -     38  1.11e-06 CCGACAGAAA CACTTCCGGT CGGTGTTGTA
+ENC_GABPA_1299               +     83  3.15e-06 AAGAGCCGAG CACTTCCGGC GTCGCTGGCA
+ENC_GABPA_1284               -     53  3.15e-06 GTCCCGCCCT CACTTCCGGC GGCGGAGGAT
+ENC_GABPA_1250               +     13  3.15e-06 CACACCTCCA CACTTCCGGC GGTGTACCGG
+ENC_GABPA_1249               +     91  3.15e-06 GCGCGCTGTC CACTTCCGGC CGGGACCCCG
+ENC_GABPA_1238               -     37  3.15e-06 GAAGGCAGGC CACTTCCGGC GTAGCCATGG
+ENC_GABPA_1236               -     57  3.15e-06 AGTCCCGGGG CACTTCCGGC ACTCGCGGAA
+ENC_GABPA_1228               -     87  3.15e-06 CAACCGCCTC CACTTCCGGC ACCCACGAGC
+ENC_GABPA_1220               -     74  3.15e-06 ACTGGAAAGG CACTTCCGGC AAGTGGATTC
+ENC_GABPA_1202               +     19  3.15e-06 CTCCGCACCC CACTTCCGGC GCACTTCCGT
+ENC_GABPA_1200               +     52  3.15e-06 GAATGCCCAC CACTTCCGGC GCTTAGACTT
+ENC_GABPA_1196               +     33  3.15e-06 CGGAACAGCT CACTTCCGGC GCCGGGCCCG
+ENC_GABPA_1190               -     77  3.15e-06 GGCGGACGGC CACTTCCGGC GACCCCGCCC
+ENC_GABPA_1188               +     58  3.15e-06 GGCTGGAAGG CACTTCCGGC GGAAGTTAGA
+ENC_GABPA_1186               -     95  3.15e-06 GTTCAGCTGC CACTTCCGGC GTGCAGCGGC
+ENC_GABPA_1185               -     77  3.15e-06 GCAGCTCATG CACTTCCGGC GCAGACCGAA
+ENC_GABPA_1183               +     85  3.15e-06 GACGCGGCCG CACTTCCGGC GACGGGCCCC
+ENC_GABPA_1150               -     99  3.15e-06 CGCAGGGGAT CACTTCCGGC GCACAGGGAA
+ENC_GABPA_1146               -     31  3.15e-06 GTGAAAAGAA CACTTCCGGC CGGTGAGTTT
+ENC_GABPA_1143               +     46  3.15e-06 CCCCGTCCTT CACTTCCGGC CCCCGGTCCG
+ENC_GABPA_1138               -     15  3.15e-06 GCTAAGGCAA CACTTCCGGC TCTCAGTGTG
+ENC_GABPA_1137               +     35  3.15e-06 GCCGACTGGC CACTTCCGGC GTCCGCAGCC
+ENC_GABPA_1129               +     39  3.15e-06 GGGCTCTCGT CACTTCCGGC GCCCGCCTAC
+ENC_GABPA_1118               -     47  3.15e-06 AGAAGAGGAC CACTTCCGGC GAGGGACGGG
+ENC_GABPA_1111               +     70  3.15e-06 TGGACGCACG CACTTCCGGC CCCCTGGAAC
+ENC_GABPA_1102               -     23  3.15e-06 TACGCAGACA CACTTCCGGC GCTAAGTTCT
+ENC_GABPA_1290               -     64  3.76e-06 GCGCCGCCAC TACTTCCGGT GCGCAGTCCT
+ENC_GABPA_1275               +     65  3.76e-06 GAGGTACGTC TACTTCCGGT TAACGAACCA
+ENC_GABPA_1212               +     41  3.76e-06 GAGCCCAATT TACTTCCGGT GGGGAAGGGA
+ENC_GABPA_1179               -     30  3.76e-06 CGTCTCGCAT TACTTCCGGT GGCGTTCCCA
+ENC_GABPA_1163               +     60  3.76e-06 GGTAGAAACC TACTTCCGGT CCAGCTCACT
+ENC_GABPA_1147               -     58  3.76e-06 TGGGCCCGGG TACTTCCGGT TTTGCGCGGG
+ENC_GABPA_1141               -     57  3.76e-06 AACAACCAGT TACTTCCGGT TCATGGCAAC
+ENC_GABPA_1109               -     68  3.76e-06 GGGGCAGCTC TACTTCCGGT GCCTTCTGCT
+ENC_GABPA_1104               +     50  3.76e-06 CGGGGGCAGC TACTTCCGGT CCCCCTGGGA
+ENC_GABPA_1296               +    108  5.48e-06 CTGTTGGGAC TACTTCCGGC TTCCCCGCCC
+ENC_GABPA_1281               +     49  5.48e-06 TTCCTCGATG TACTTCCGGC TGGCCTGGGA
+ENC_GABPA_1271               +     50  5.48e-06 CGCTTCCGGG TACTTCCGGC GGCCGCGGGG
+ENC_GABPA_1266               +     93  5.48e-06 TTGATGACGT AACTTCCGGT TGCTGTGCTG
+ENC_GABPA_1246               -     83  5.48e-06 AGTGGGCGGG AACTTCCGGT GTTGCCGCGG
+ENC_GABPA_1223               +     59  5.48e-06 CTGCGGCCAC TACTTCCGGC GTGTACCGAG
+ENC_GABPA_1207               +     54  5.48e-06 AGCTCAGAGC AACTTCCGGT GCGCTTAGCG
+ENC_GABPA_1199               +     46  5.48e-06 CCTCCCCGAC TACTTCCGGC ACCGCTCCCC
+ENC_GABPA_1161               +     88  5.48e-06 CCCCCGGATG TACTTCCGGC AGCTCCCTCC
+ENC_GABPA_1124               +     92  5.48e-06 AAAGCTGGAG AACTTCCGGT GCGTTTCCGC
+ENC_GABPA_1114               +     50  5.48e-06 CTACCCGGTA AACTTCCGGT GAGTTTCCAA
+ENC_GABPA_1286               +     73  6.60e-06 CCCGCATCCT GACTTCCGGT CTGGGAGGCC
+ENC_GABPA_1165               -     36  6.60e-06 GTCTGCAGGA GACTTCCGGT TACTAGGGCA
+ENC_GABPA_1155               -     88  6.60e-06 AGAGTGACCG GACTTCCGGT CGCGCTCGCC
+ENC_GABPA_1263               -     38  7.71e-06 CGGTGGCCCA AACTTCCGGC GCGCAGTAAG
+ENC_GABPA_1245               +     37  7.71e-06 AGCGAGGACC AACTTCCGGC TGCGACTTCC
+ENC_GABPA_1226               -     55  7.71e-06 GCGTTTGAAA AACTTCCGGC GGGAACCGGA
+ENC_GABPA_1127               +     15  7.71e-06 TCCGGGACAC AACTTCCGGC TTCTGGCGGC
+ENC_GABPA_1115               -     96  7.71e-06 CGCCTGCATG AACTTCCGGC TACACGCCAT
+ENC_GABPA_1106               -     26  7.71e-06 GAGTGAACAC AACTTCCGGC CCCACTGAGC
+ENC_GABPA_1273               +     82  9.75e-06 GCCGGGGCGG GACTTCCGGC AAGGCGCGGA
+ENC_GABPA_1272               -     39  9.75e-06 CTCTTCCGGT GACTTCCGGC CGGACCGCTG
+ENC_GABPA_1262               -     63  9.75e-06 CAGGAGGCGG GACTTCCGGC GCGCGGCGCT
+ENC_GABPA_1252               +    107  9.75e-06 CTGCGGGATA GACTTCCGGC CGCCGGCTGC
+ENC_GABPA_1229               +     88  9.75e-06 CCCGTACCCC GACTTCCGGC CTGTACTGAG
+ENC_GABPA_1189               -     77  9.75e-06 CTCTCGGAGG GACTTCCGGC CCCAACCGGA
+ENC_GABPA_1180               +     68  9.75e-06 TCTTGGGCAG GACTTCCGGC GGAAAAGCGG
+ENC_GABPA_1178               -     76  9.75e-06 AAGGCCGTGG GACTTCCGGC GTCGGGTAGG
+ENC_GABPA_1174               +     63  9.75e-06 TCGGAACAGT GACTTCCGGC GGAAGAAGAA
+ENC_GABPA_1158               -     41  9.75e-06 CTGGTTCGAC GACTTCCGGC CGCGGCTAGG
+ENC_GABPA_1135               -     68  9.75e-06 GGAGGGGCGG GACTTCCGGC CCTTCCTGTT
+ENC_GABPA_1134               -     71  9.75e-06 ACCGGCTAAG GACTTCCGGC CTTCGCTTCC
+ENC_GABPA_1133               +     99  9.75e-06 CTGGGAAGCC GACTTCCGGC GCCCTATTTT
+ENC_GABPA_1107               +     90  9.75e-06 CGGCACAAGG GACTTCCGGC TCTTGACTCC
+ENC_GABPA_1291               +     79  1.24e-05 CTTTAACTTC CGCTTCCGGT TCCTAGCGTT
+ENC_GABPA_1257               +     61  1.24e-05 ACCTGGCTTC CGCTTCCGGT GGCTTCTCGT
+ENC_GABPA_1247               +     81  1.24e-05 CTTTCATTTC CGCTTCCGGT GCGGGCCGCG
+ENC_GABPA_1214               +    119  1.24e-05 AAAAGCCGGA CGCTTCCGGT           
+ENC_GABPA_1168               +     88  1.24e-05 CTGGCACTTC CGCTTCCGGT TGCGCACGGC
+ENC_GABPA_1156               -     60  1.24e-05 CCCCTTGCCC CGCTTCCGGT TCCGGCGTCG
+ENC_GABPA_1148               +     76  1.24e-05 ATCTGCTGCA CACTTCCGTT TCCGGTCCGT
+ENC_GABPA_1130               +     59  1.24e-05 CCGGCTCCTC CACTTCCGTT AGGCTGAGCA
+ENC_GABPA_1126               -     70  1.24e-05 AAAAAGGAAG CACTTCCGTT AGCATGACCC
+ENC_GABPA_1274               -     36  1.50e-05 GGAGCAGAGG CACTTCCGGG CCGGTCTAGG
+ENC_GABPA_1268               +     64  1.50e-05 GGCCTACTTC CACTTCCGGG GTCACCAGGG
+ENC_GABPA_1261               -     38  1.50e-05 CGCGTAACGC CACTTCCGGG GACGGCCTCG
+ENC_GABPA_1237               -     36  1.50e-05 CGCCGGGCAG CACTTCCGGG AGCCTGGGGC
+ENC_GABPA_1231               -      6  1.50e-05 CCGCTCCCGC CACTTCCGGG GTCGC     
+ENC_GABPA_1182               +     50  1.50e-05 CAGTGCGCGT CACTTCCGGG ACTCAGGGTC
+ENC_GABPA_1136               +     44  1.50e-05 GCCCCCGTGC CATTTCCGGT ACTAGCAAAT
+ENC_GABPA_1242               +     67  2.16e-05 GTCCGCAGCT CACTTCCGGA CCGCGGATAG
+ENC_GABPA_1234               -     33  2.16e-05 CCTTGGGGGG CGCTTCCGGC AGCGGCGCCA
+ENC_GABPA_1232               +     97  2.16e-05 TGTCAGGTGA CGCTTCCGGC GCAGAAAAAT
+ENC_GABPA_1218               -     74  2.16e-05 CGCCCCGCCC CGCTTCCGGC GGAAGCGGCC
+ENC_GABPA_1205               -     29  2.16e-05 GAGCATAGGT CACTTCCTGT GTTTCCATAG
+ENC_GABPA_1191               -     12  2.16e-05 CAGAGACTTT CGCTTCCGGC TGCCGCAGGC
+ENC_GABPA_1177               +     22  2.16e-05 GTGATAGCGT CACTTCCGTC GCCGGAAACC
+ENC_GABPA_1164               -     45  2.16e-05 CCCCCGTGGC CGCTTCCGGC CTTTGTGGGT
+ENC_GABPA_1159               -     87  2.16e-05 GCTCGCAATC CACTTCCGGA TCCGGTCAGC
+ENC_GABPA_1140               -     10  2.16e-05 CGGGTAGTTC CGCTTCCGGC AGCGCGAGA 
+ENC_GABPA_1132               -     25  2.16e-05 CGGCTGGTCC CACTTCCGGA GGGAGTGAAA
+ENC_GABPA_1131               +     36  2.16e-05 TCCGGTCACC CACTTCCGTC TGTGTCTCCG
+ENC_GABPA_1122               -     27  2.16e-05 GCATGGCGGA CACTTCCTGT GGGGGCAACG
+ENC_GABPA_1119               -     41  2.16e-05 GGGCAACGAG CACTTCCGGA ATCTCTCGGC
+ENC_GABPA_1112               +     93  2.16e-05 CCTCACAGTT CACTTCCGTC CTCCACCTGC
+ENC_GABPA_1103               +     64  2.16e-05 CCCTCTCTTC CGCTTCCGGC CTGGCGCCTT
+ENC_GABPA_1297               +     36  2.42e-05 CGGGAAGGCG CACTTCCGCT CCCCAGTTGC
+ENC_GABPA_1279               -     56  2.42e-05 CACCGATCGG CACTTCCGCT TCCTGCGCTC
+ENC_GABPA_1269               -     73  2.42e-05 CCCCAACGAG CACTTCCGCT TCCCGCAGCT
+ENC_GABPA_1256               -     60  2.42e-05 GCCACTAGGC TGCTTCCGGT GTGTCACTGA
+ENC_GABPA_1240               +     53  2.42e-05 CCGAAGATCG CACTTCCGCT TCCGGGGCAT
+ENC_GABPA_1227               +     43  2.42e-05 TTGCGACCGA CACTTCCGCT GAGCAACGGA
+ENC_GABPA_1221               +      1  2.42e-05          . CACTTCCGCT ATATCACGCT
+ENC_GABPA_1209               +     38  2.42e-05 ATTTGCAAGC TGCTTCCGGT GGCTCCGGAA
+ENC_GABPA_1160               +     72  2.42e-05 GCAGTGCTTG CACTTCCGCT TCCGGGGCGG
+ENC_GABPA_1287               +     53  2.53e-05 TGTGCCGTAG CATTTCCGGC GGAAGTTGCT
+ENC_GABPA_1255               -     76  2.53e-05 GCCGCTGCGC CATTTCCGGC AGGCCCCAGC
+ENC_GABPA_1167               +    103  2.67e-05 CGGCTAGGCC TATTTCCGGT AGGAATCAGT
+ENC_GABPA_1162               +     38  2.78e-05 GCGGTGCTCC CACTTCCTGC AGTCCGAGGT
+ENC_GABPA_1282               -     44  3.49e-05 AACGAGGGGG AACTTCCGTT CTTTGTTCTG
+ENC_GABPA_1184               +     14  3.49e-05 AGGGCACGAC TACTTCCGGA GCCGCACCGG
+ENC_GABPA_1154               +     25  3.49e-05 CCCTCCTCCT CACTTCCGCC GGAGCGGAAA
+ENC_GABPA_1152               -     73  3.49e-05 CTGGTGTCCC CACTTCCGCC GGCGCCCCCG
+ENC_GABPA_1239               -     58  3.82e-05 GCCCTGGGGT GGCTTCCGGT TTCCGGTTTC
+ENC_GABPA_1235               -     49  3.82e-05 GGGGCTTCTG GGCTTCCGGT CCCTCTTCCG
+ENC_GABPA_1216               +     59  3.82e-05 CTCGTAGCCT GACTTCCGTT TCCGGGGGCG
+ENC_GABPA_1172               +     94  3.82e-05 GGCGGTGAGG GGCTTCCGGT TGGGGTGGCA
+ENC_GABPA_1108               +     64  3.82e-05 GTCCCCGCCG GGCTTCCGGT CCCGCTGGAA
+ENC_GABPA_1298               -     42  4.02e-05 TGCAGCGCGG AATTTCCGGT TTCCGGCGAG
+ENC_GABPA_1203               -     66  4.02e-05 ACTGTGCAAC AACTTCCGGG AGGGCCGGGA
+ENC_GABPA_1251               -     75  4.40e-05 CCGCAGTGAC GACTTCCGGG ATGCTCCGAC
+ENC_GABPA_1149               -      8  4.40e-05 CAGCCCCTTT CTCTTCCGGT TCTAGGC   
+ENC_GABPA_1248               +     61  4.82e-05 CCGGAAGAGA AGCTTCCGGC CTCGGCGCCG
+ENC_GABPA_1244               -     29  4.82e-05 CCGGGACAGC AGCTTCCGGC GCCCCGGCAG
+ENC_GABPA_1206               +     87  4.82e-05 AAGGCTCCGG AACTTCCGTC CTGGGAGGTT
+ENC_GABPA_1194               +     87  4.82e-05 CACACGCAGC AGCTTCCGGC GGCGCGTAGT
+ENC_GABPA_1277               +     71  5.65e-05 CGGCGGCAGC GGCTTCCGGC CGCGGCGGAC
+ENC_GABPA_1243               -     57  5.65e-05 CCGCGGCCCT GACTTCCGGA AGGTGGACGG
+ENC_GABPA_1117               -     52  5.65e-05 AACCAGGGAG GACTTCCGGA CGCCAACATC
+ENC_GABPA_1241               -     63  6.45e-05 GACCCAGATT CCCTTCCGGT GCGTGTGAAG
+ENC_GABPA_1211               +     73  6.45e-05 CGGGTCCACG CTCTTCCGGC TTTGGACTGC
+ENC_GABPA_1254               +     70  7.20e-05 ATGGTACTAT CGCTTCCGGG GCTGCCTAGC
+ENC_GABPA_1225               +     47  7.20e-05 CACCCGTTTC CGCTTCCGGG TCACGCTTCT
+ENC_GABPA_1170               +     77  7.20e-05 AGGGGGTTTC CGCTTCCGGG AGAGGCTGAC
+ENC_GABPA_1144               +     52  7.20e-05 CGCTCTCCTC CGTTTCCGGT CTGGCTTGTT
+ENC_GABPA_1195               +     62  7.42e-05 CAGTCCCCTC AACTTCCGCC TCTACGCGGG
+ENC_GABPA_1176               +     29  7.42e-05 GCTCGGAAGC AACTTCCGCC GATCCGATAG
+ENC_GABPA_1300               -    105  8.35e-05 GCGTTTCTTC CACTTCCTTT CGTTCCAAAT
+ENC_GABPA_1258               -     40  8.35e-05 GTCTCCGAGA CGCTTCCTGT CCGGTGAGCG
+ENC_GABPA_1181               -     65  8.35e-05 TGGCGTAGCA CACTTCCTTT ACCGGGTTCG
+ENC_GABPA_1175               -     23  8.35e-05 CTAGGCTGAA GACTTCCGCC CCGCAGAGGA
+ENC_GABPA_1139               -     20  9.85e-05 GCGTCGTTTC CGTTTCCGGC CGAGGCTGCG
+ENC_GABPA_1294               -     68  1.06e-04 AAACAACAAC TGCTTCCGGG TCTAGGGAAA
+ENC_GABPA_1289               -     47  1.06e-04 CTGGCGCAAC TGCTTCCGGG TCACCCTGAG
+ENC_GABPA_1213               +     59  1.06e-04 TGGCCCCTAC CATTTCCGCT TCCTGCCGTG
+ENC_GABPA_1204               +     55  1.06e-04 CACCGGGGAC TGCTTCCGGG CCACCGTCGC
+ENC_GABPA_1128               +     75  1.06e-04 AGGGACAGAC TGCTTCCGGG TCGAAGGGCT
+ENC_GABPA_1276               -     33  1.22e-04 GGGCTGTAAG TGCTTCCGGA GTCAGGAAGG
+ENC_GABPA_1142               +    119  1.22e-04 GTTGCGCACC AGCTTCCGTT           
+ENC_GABPA_1260               -     88  1.29e-04 AGCGAGCGGC TCCTTCCGGC GGCGCGGGTT
+ENC_GABPA_1217               +     69  1.29e-04 GGGGTCCGGC GGCTTCCGTT CCGAGAGGGC
+ENC_GABPA_1197               -     51  1.41e-04 AACTGGCGCC TGTTTCCGGC CGGACAGCAG
+ENC_GABPA_1192               +     71  1.41e-04 TGGGACACGC AGCTTCCGGG TCAAGCGCTT
+ENC_GABPA_1145               -     52  1.41e-04 GCTCTTGCGC TGTTTCCGGC CACCTCAGCG
+ENC_GABPA_1123               -     42  1.41e-04 GGGCCCGGGA TATTTCCTGT TCCGGGGCGT
+ENC_GABPA_1120               +    113  1.41e-04 TCTTTCGTCT GCCTTCCGGT TCACTA    
+ENC_GABPA_1116               +     95  1.41e-04 TCCGGGTGTG TGTTTCCGGC GTCGGCGGCC
+ENC_GABPA_1265               -     62  1.49e-04 GCCGGGATTC GGCTTCCGGG AGTCCGGGCA
+ENC_GABPA_1208               -     75  1.49e-04 CCCCCGCGCT CTCTTCCGTT TCTGGTCTGG
+ENC_GABPA_1230               -     54  1.75e-04 TCGAGATAAT TAGTTCCGGC AGGAAACAGC
+ENC_GABPA_1219               +     91  1.75e-04 GTAGGAGGGG TGCTTCCGCC CATGGTCCCG
+ENC_GABPA_1292               -     58  1.85e-04 TTCCACGGGC GCCTTCCGGC GGAAAGTGTT
+ENC_GABPA_1198               -     51  1.85e-04 CCCGCCTCTT GCCTTCCGGC CCGGCGCCCG
+ENC_GABPA_1233               -     66  1.97e-04 CCCCCTGGCC CTCTTCCTGT CCGTCCCTCG
+ENC_GABPA_1166               +     55  1.97e-04 CTTCCACTCA CACATCCGGT ACGGCGCTGC
+ENC_GABPA_1295               +     88  2.05e-04 ACAGTCCCGC CTCTTCCGCT GCGTGCCGGA
+ENC_GABPA_1283               -     59  2.20e-04 TTCCCACTTC CCCTTCCGGG TCGGGACCCT
+ENC_GABPA_1157               +     82  2.61e-04 TCCCCAGAGC CGCTTCCTGG GACTCTCTAG
+ENC_GABPA_1201               +     60  2.84e-04 CTCTCGCGAC TCCTTCCGGG GTGCCGGGGC
+ENC_GABPA_1110               -     50  3.03e-04 CGCTCGCCCA CGCTTCCTCT TGGGAGTAGG
+ENC_GABPA_1215               +     73  3.86e-04 TTTGCCGCGC GGTTTCCGGG CGGCTCCCTT
+ENC_GABPA_1187               +    105  3.86e-04 GCAGCTCAGC TGGTTCCGGC TGGGGAAGAT
+ENC_GABPA_1267               -    101  4.43e-04 GAAGTAACGT CACTTCCTAC TGTCGCACTG
+ENC_GABPA_1210               -     90  4.65e-04 TCCTCCCCGA AGGTTCCGGC AGCCAAGATT
+ENC_GABPA_1169               -     33  6.30e-04 GGCCCTTCCC GTCTTCCGTA CAGGTTCCTG
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACTTCCGGY MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+ENC_GABPA_1293                    1.1e-06  58_[+1]_60
+ENC_GABPA_1288                    1.1e-06  72_[-1]_46
+ENC_GABPA_1285                    1.1e-06  50_[-1]_68
+ENC_GABPA_1280                    1.1e-06  101_[-1]_17
+ENC_GABPA_1278                    1.1e-06  33_[-1]_85
+ENC_GABPA_1270                    1.1e-06  40_[+1]_78
+ENC_GABPA_1264                    1.1e-06  94_[+1]_24
+ENC_GABPA_1259                    1.1e-06  80_[-1]_38
+ENC_GABPA_1253                    1.1e-06  56_[-1]_62
+ENC_GABPA_1224                    1.1e-06  77_[-1]_41
+ENC_GABPA_1222                    1.1e-06  36_[-1]_82
+ENC_GABPA_1193                    1.1e-06  32_[-1]_86
+ENC_GABPA_1173                    1.1e-06  53_[+1]_65
+ENC_GABPA_1171                    1.1e-06  23_[+1]_95
+ENC_GABPA_1153                    1.1e-06  52_[-1]_66
+ENC_GABPA_1151                    1.1e-06  39_[-1]_79
+ENC_GABPA_1125                    1.1e-06  43_[-1]_75
+ENC_GABPA_1121                    1.1e-06  85_[+1]_33
+ENC_GABPA_1113                    1.1e-06  77_[+1]_41
+ENC_GABPA_1105                    1.1e-06  48_[-1]_70
+ENC_GABPA_1101                    1.1e-06  37_[-1]_81
+ENC_GABPA_1299                    3.1e-06  82_[+1]_36
+ENC_GABPA_1284                    3.1e-06  52_[-1]_66
+ENC_GABPA_1250                    3.1e-06  12_[+1]_106
+ENC_GABPA_1249                    3.1e-06  90_[+1]_28
+ENC_GABPA_1238                    3.1e-06  36_[-1]_82
+ENC_GABPA_1236                    3.1e-06  56_[-1]_62
+ENC_GABPA_1228                    3.1e-06  86_[-1]_32
+ENC_GABPA_1220                    3.1e-06  73_[-1]_45
+ENC_GABPA_1202                    3.1e-06  18_[+1]_100
+ENC_GABPA_1200                    3.1e-06  51_[+1]_67
+ENC_GABPA_1196                    3.1e-06  32_[+1]_86
+ENC_GABPA_1190                    3.1e-06  76_[-1]_42
+ENC_GABPA_1188                    3.1e-06  57_[+1]_61
+ENC_GABPA_1186                    3.1e-06  94_[-1]_24
+ENC_GABPA_1185                    3.1e-06  76_[-1]_42
+ENC_GABPA_1183                    3.1e-06  84_[+1]_34
+ENC_GABPA_1150                    3.1e-06  98_[-1]_20
+ENC_GABPA_1146                    3.1e-06  30_[-1]_88
+ENC_GABPA_1143                    3.1e-06  45_[+1]_73
+ENC_GABPA_1138                    3.1e-06  14_[-1]_104
+ENC_GABPA_1137                    3.1e-06  34_[+1]_84
+ENC_GABPA_1129                    3.1e-06  38_[+1]_80
+ENC_GABPA_1118                    3.1e-06  46_[-1]_72
+ENC_GABPA_1111                    3.1e-06  69_[+1]_49
+ENC_GABPA_1102                    3.1e-06  22_[-1]_96
+ENC_GABPA_1290                    3.8e-06  63_[-1]_55
+ENC_GABPA_1275                    3.8e-06  64_[+1]_54
+ENC_GABPA_1212                    3.8e-06  40_[+1]_78
+ENC_GABPA_1179                    3.8e-06  29_[-1]_89
+ENC_GABPA_1163                    3.8e-06  59_[+1]_59
+ENC_GABPA_1147                    3.8e-06  57_[-1]_61
+ENC_GABPA_1141                    3.8e-06  56_[-1]_62
+ENC_GABPA_1109                    3.8e-06  67_[-1]_51
+ENC_GABPA_1104                    3.8e-06  49_[+1]_69
+ENC_GABPA_1296                    5.5e-06  107_[+1]_11
+ENC_GABPA_1281                    5.5e-06  48_[+1]_70
+ENC_GABPA_1271                    5.5e-06  49_[+1]_69
+ENC_GABPA_1266                    5.5e-06  92_[+1]_26
+ENC_GABPA_1246                    5.5e-06  82_[-1]_36
+ENC_GABPA_1223                    5.5e-06  58_[+1]_60
+ENC_GABPA_1207                    5.5e-06  53_[+1]_65
+ENC_GABPA_1199                    5.5e-06  45_[+1]_73
+ENC_GABPA_1161                    5.5e-06  87_[+1]_31
+ENC_GABPA_1124                    5.5e-06  91_[+1]_27
+ENC_GABPA_1114                    5.5e-06  49_[+1]_69
+ENC_GABPA_1286                    6.6e-06  72_[+1]_46
+ENC_GABPA_1165                    6.6e-06  35_[-1]_83
+ENC_GABPA_1155                    6.6e-06  87_[-1]_31
+ENC_GABPA_1263                    7.7e-06  37_[-1]_81
+ENC_GABPA_1245                    7.7e-06  36_[+1]_82
+ENC_GABPA_1226                    7.7e-06  54_[-1]_64
+ENC_GABPA_1127                    7.7e-06  14_[+1]_104
+ENC_GABPA_1115                    7.7e-06  95_[-1]_23
+ENC_GABPA_1106                    7.7e-06  25_[-1]_93
+ENC_GABPA_1273                    9.7e-06  81_[+1]_37
+ENC_GABPA_1272                    9.7e-06  38_[-1]_80
+ENC_GABPA_1262                    9.7e-06  62_[-1]_56
+ENC_GABPA_1252                    9.7e-06  106_[+1]_12
+ENC_GABPA_1229                    9.7e-06  87_[+1]_31
+ENC_GABPA_1189                    9.7e-06  76_[-1]_42
+ENC_GABPA_1180                    9.7e-06  67_[+1]_51
+ENC_GABPA_1178                    9.7e-06  75_[-1]_43
+ENC_GABPA_1174                    9.7e-06  62_[+1]_56
+ENC_GABPA_1158                    9.7e-06  40_[-1]_78
+ENC_GABPA_1135                    9.7e-06  67_[-1]_51
+ENC_GABPA_1134                    9.7e-06  70_[-1]_48
+ENC_GABPA_1133                    9.7e-06  98_[+1]_20
+ENC_GABPA_1107                    9.7e-06  89_[+1]_29
+ENC_GABPA_1291                    1.2e-05  78_[+1]_40
+ENC_GABPA_1257                    1.2e-05  60_[+1]_58
+ENC_GABPA_1247                    1.2e-05  80_[+1]_38
+ENC_GABPA_1214                    1.2e-05  118_[+1]
+ENC_GABPA_1168                    1.2e-05  87_[+1]_31
+ENC_GABPA_1156                    1.2e-05  59_[-1]_59
+ENC_GABPA_1148                    1.2e-05  75_[+1]_43
+ENC_GABPA_1130                    1.2e-05  58_[+1]_60
+ENC_GABPA_1126                    1.2e-05  69_[-1]_49
+ENC_GABPA_1274                    1.5e-05  35_[-1]_83
+ENC_GABPA_1268                    1.5e-05  63_[+1]_55
+ENC_GABPA_1261                    1.5e-05  37_[-1]_81
+ENC_GABPA_1237                    1.5e-05  35_[-1]_83
+ENC_GABPA_1231                    1.5e-05  5_[-1]_113
+ENC_GABPA_1182                    1.5e-05  49_[+1]_69
+ENC_GABPA_1136                    1.5e-05  43_[+1]_75
+ENC_GABPA_1242                    2.2e-05  66_[+1]_52
+ENC_GABPA_1234                    2.2e-05  32_[-1]_86
+ENC_GABPA_1232                    2.2e-05  96_[+1]_22
+ENC_GABPA_1218                    2.2e-05  73_[-1]_45
+ENC_GABPA_1205                    2.2e-05  28_[-1]_90
+ENC_GABPA_1191                    2.2e-05  11_[-1]_107
+ENC_GABPA_1177                    2.2e-05  21_[+1]_97
+ENC_GABPA_1164                    2.2e-05  44_[-1]_74
+ENC_GABPA_1159                    2.2e-05  86_[-1]_32
+ENC_GABPA_1140                    2.2e-05  9_[-1]_109
+ENC_GABPA_1132                    2.2e-05  24_[-1]_94
+ENC_GABPA_1131                    2.2e-05  35_[+1]_83
+ENC_GABPA_1122                    2.2e-05  26_[-1]_92
+ENC_GABPA_1119                    2.2e-05  40_[-1]_78
+ENC_GABPA_1112                    2.2e-05  92_[+1]_26
+ENC_GABPA_1103                    2.2e-05  63_[+1]_55
+ENC_GABPA_1297                    2.4e-05  35_[+1]_83
+ENC_GABPA_1279                    2.4e-05  55_[-1]_63
+ENC_GABPA_1269                    2.4e-05  72_[-1]_46
+ENC_GABPA_1256                    2.4e-05  59_[-1]_59
+ENC_GABPA_1240                    2.4e-05  52_[+1]_66
+ENC_GABPA_1227                    2.4e-05  42_[+1]_76
+ENC_GABPA_1221                    2.4e-05  [+1]_118
+ENC_GABPA_1209                    2.4e-05  37_[+1]_81
+ENC_GABPA_1160                    2.4e-05  71_[+1]_47
+ENC_GABPA_1287                    2.5e-05  52_[+1]_66
+ENC_GABPA_1255                    2.5e-05  75_[-1]_43
+ENC_GABPA_1167                    2.7e-05  102_[+1]_16
+ENC_GABPA_1162                    2.8e-05  37_[+1]_81
+ENC_GABPA_1282                    3.5e-05  43_[-1]_75
+ENC_GABPA_1184                    3.5e-05  13_[+1]_105
+ENC_GABPA_1154                    3.5e-05  24_[+1]_94
+ENC_GABPA_1152                    3.5e-05  72_[-1]_46
+ENC_GABPA_1239                    3.8e-05  57_[-1]_61
+ENC_GABPA_1235                    3.8e-05  48_[-1]_70
+ENC_GABPA_1216                    3.8e-05  58_[+1]_60
+ENC_GABPA_1172                    3.8e-05  93_[+1]_25
+ENC_GABPA_1108                    3.8e-05  63_[+1]_55
+ENC_GABPA_1298                      4e-05  41_[-1]_77
+ENC_GABPA_1203                      4e-05  65_[-1]_53
+ENC_GABPA_1251                    4.4e-05  74_[-1]_44
+ENC_GABPA_1149                    4.4e-05  7_[-1]_111
+ENC_GABPA_1248                    4.8e-05  60_[+1]_58
+ENC_GABPA_1244                    4.8e-05  28_[-1]_90
+ENC_GABPA_1206                    4.8e-05  86_[+1]_32
+ENC_GABPA_1194                    4.8e-05  86_[+1]_32
+ENC_GABPA_1277                    5.6e-05  70_[+1]_48
+ENC_GABPA_1243                    5.6e-05  56_[-1]_62
+ENC_GABPA_1117                    5.6e-05  51_[-1]_67
+ENC_GABPA_1241                    6.4e-05  62_[-1]_56
+ENC_GABPA_1211                    6.4e-05  72_[+1]_46
+ENC_GABPA_1254                    7.2e-05  69_[+1]_49
+ENC_GABPA_1225                    7.2e-05  46_[+1]_72
+ENC_GABPA_1170                    7.2e-05  76_[+1]_42
+ENC_GABPA_1144                    7.2e-05  51_[+1]_67
+ENC_GABPA_1195                    7.4e-05  61_[+1]_57
+ENC_GABPA_1176                    7.4e-05  28_[+1]_90
+ENC_GABPA_1300                    8.3e-05  104_[-1]_14
+ENC_GABPA_1258                    8.3e-05  39_[-1]_79
+ENC_GABPA_1181                    8.3e-05  64_[-1]_54
+ENC_GABPA_1175                    8.3e-05  22_[-1]_96
+ENC_GABPA_1139                    9.8e-05  19_[-1]_99
+ENC_GABPA_1294                    0.00011  67_[-1]_51
+ENC_GABPA_1289                    0.00011  46_[-1]_72
+ENC_GABPA_1213                    0.00011  58_[+1]_60
+ENC_GABPA_1204                    0.00011  54_[+1]_64
+ENC_GABPA_1128                    0.00011  74_[+1]_44
+ENC_GABPA_1276                    0.00012  32_[-1]_86
+ENC_GABPA_1142                    0.00012  118_[+1]
+ENC_GABPA_1260                    0.00013  87_[-1]_31
+ENC_GABPA_1217                    0.00013  68_[+1]_50
+ENC_GABPA_1197                    0.00014  50_[-1]_68
+ENC_GABPA_1192                    0.00014  70_[+1]_48
+ENC_GABPA_1145                    0.00014  51_[-1]_67
+ENC_GABPA_1123                    0.00014  41_[-1]_77
+ENC_GABPA_1120                    0.00014  112_[+1]_6
+ENC_GABPA_1116                    0.00014  94_[+1]_24
+ENC_GABPA_1265                    0.00015  61_[-1]_57
+ENC_GABPA_1208                    0.00015  74_[-1]_44
+ENC_GABPA_1230                    0.00017  53_[-1]_65
+ENC_GABPA_1219                    0.00017  90_[+1]_28
+ENC_GABPA_1292                    0.00018  57_[-1]_61
+ENC_GABPA_1198                    0.00018  50_[-1]_68
+ENC_GABPA_1233                     0.0002  65_[-1]_53
+ENC_GABPA_1166                     0.0002  54_[+1]_64
+ENC_GABPA_1295                    0.00021  87_[+1]_31
+ENC_GABPA_1283                    0.00022  58_[-1]_60
+ENC_GABPA_1157                    0.00026  81_[+1]_37
+ENC_GABPA_1201                    0.00028  59_[+1]_59
+ENC_GABPA_1110                     0.0003  49_[-1]_69
+ENC_GABPA_1215                    0.00039  72_[+1]_46
+ENC_GABPA_1187                    0.00039  104_[+1]_14
+ENC_GABPA_1267                    0.00044  100_[-1]_18
+ENC_GABPA_1210                    0.00047  89_[-1]_29
+ENC_GABPA_1169                    0.00063  32_[-1]_86
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACTTCCGGY MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF CACTTCCGGY width=10 seqs=200
+ENC_GABPA_1293           (   59) CACTTCCGGT  1 
+ENC_GABPA_1288           (   73) CACTTCCGGT  1 
+ENC_GABPA_1285           (   51) CACTTCCGGT  1 
+ENC_GABPA_1280           (  102) CACTTCCGGT  1 
+ENC_GABPA_1278           (   34) CACTTCCGGT  1 
+ENC_GABPA_1270           (   41) CACTTCCGGT  1 
+ENC_GABPA_1264           (   95) CACTTCCGGT  1 
+ENC_GABPA_1259           (   81) CACTTCCGGT  1 
+ENC_GABPA_1253           (   57) CACTTCCGGT  1 
+ENC_GABPA_1224           (   78) CACTTCCGGT  1 
+ENC_GABPA_1222           (   37) CACTTCCGGT  1 
+ENC_GABPA_1193           (   33) CACTTCCGGT  1 
+ENC_GABPA_1173           (   54) CACTTCCGGT  1 
+ENC_GABPA_1171           (   24) CACTTCCGGT  1 
+ENC_GABPA_1153           (   53) CACTTCCGGT  1 
+ENC_GABPA_1151           (   40) CACTTCCGGT  1 
+ENC_GABPA_1125           (   44) CACTTCCGGT  1 
+ENC_GABPA_1121           (   86) CACTTCCGGT  1 
+ENC_GABPA_1113           (   78) CACTTCCGGT  1 
+ENC_GABPA_1105           (   49) CACTTCCGGT  1 
+ENC_GABPA_1101           (   38) CACTTCCGGT  1 
+ENC_GABPA_1299           (   83) CACTTCCGGC  1 
+ENC_GABPA_1284           (   53) CACTTCCGGC  1 
+ENC_GABPA_1250           (   13) CACTTCCGGC  1 
+ENC_GABPA_1249           (   91) CACTTCCGGC  1 
+ENC_GABPA_1238           (   37) CACTTCCGGC  1 
+ENC_GABPA_1236           (   57) CACTTCCGGC  1 
+ENC_GABPA_1228           (   87) CACTTCCGGC  1 
+ENC_GABPA_1220           (   74) CACTTCCGGC  1 
+ENC_GABPA_1202           (   19) CACTTCCGGC  1 
+ENC_GABPA_1200           (   52) CACTTCCGGC  1 
+ENC_GABPA_1196           (   33) CACTTCCGGC  1 
+ENC_GABPA_1190           (   77) CACTTCCGGC  1 
+ENC_GABPA_1188           (   58) CACTTCCGGC  1 
+ENC_GABPA_1186           (   95) CACTTCCGGC  1 
+ENC_GABPA_1185           (   77) CACTTCCGGC  1 
+ENC_GABPA_1183           (   85) CACTTCCGGC  1 
+ENC_GABPA_1150           (   99) CACTTCCGGC  1 
+ENC_GABPA_1146           (   31) CACTTCCGGC  1 
+ENC_GABPA_1143           (   46) CACTTCCGGC  1 
+ENC_GABPA_1138           (   15) CACTTCCGGC  1 
+ENC_GABPA_1137           (   35) CACTTCCGGC  1 
+ENC_GABPA_1129           (   39) CACTTCCGGC  1 
+ENC_GABPA_1118           (   47) CACTTCCGGC  1 
+ENC_GABPA_1111           (   70) CACTTCCGGC  1 
+ENC_GABPA_1102           (   23) CACTTCCGGC  1 
+ENC_GABPA_1290           (   64) TACTTCCGGT  1 
+ENC_GABPA_1275           (   65) TACTTCCGGT  1 
+ENC_GABPA_1212           (   41) TACTTCCGGT  1 
+ENC_GABPA_1179           (   30) TACTTCCGGT  1 
+ENC_GABPA_1163           (   60) TACTTCCGGT  1 
+ENC_GABPA_1147           (   58) TACTTCCGGT  1 
+ENC_GABPA_1141           (   57) TACTTCCGGT  1 
+ENC_GABPA_1109           (   68) TACTTCCGGT  1 
+ENC_GABPA_1104           (   50) TACTTCCGGT  1 
+ENC_GABPA_1296           (  108) TACTTCCGGC  1 
+ENC_GABPA_1281           (   49) TACTTCCGGC  1 
+ENC_GABPA_1271           (   50) TACTTCCGGC  1 
+ENC_GABPA_1266           (   93) AACTTCCGGT  1 
+ENC_GABPA_1246           (   83) AACTTCCGGT  1 
+ENC_GABPA_1223           (   59) TACTTCCGGC  1 
+ENC_GABPA_1207           (   54) AACTTCCGGT  1 
+ENC_GABPA_1199           (   46) TACTTCCGGC  1 
+ENC_GABPA_1161           (   88) TACTTCCGGC  1 
+ENC_GABPA_1124           (   92) AACTTCCGGT  1 
+ENC_GABPA_1114           (   50) AACTTCCGGT  1 
+ENC_GABPA_1286           (   73) GACTTCCGGT  1 
+ENC_GABPA_1165           (   36) GACTTCCGGT  1 
+ENC_GABPA_1155           (   88) GACTTCCGGT  1 
+ENC_GABPA_1263           (   38) AACTTCCGGC  1 
+ENC_GABPA_1245           (   37) AACTTCCGGC  1 
+ENC_GABPA_1226           (   55) AACTTCCGGC  1 
+ENC_GABPA_1127           (   15) AACTTCCGGC  1 
+ENC_GABPA_1115           (   96) AACTTCCGGC  1 
+ENC_GABPA_1106           (   26) AACTTCCGGC  1 
+ENC_GABPA_1273           (   82) GACTTCCGGC  1 
+ENC_GABPA_1272           (   39) GACTTCCGGC  1 
+ENC_GABPA_1262           (   63) GACTTCCGGC  1 
+ENC_GABPA_1252           (  107) GACTTCCGGC  1 
+ENC_GABPA_1229           (   88) GACTTCCGGC  1 
+ENC_GABPA_1189           (   77) GACTTCCGGC  1 
+ENC_GABPA_1180           (   68) GACTTCCGGC  1 
+ENC_GABPA_1178           (   76) GACTTCCGGC  1 
+ENC_GABPA_1174           (   63) GACTTCCGGC  1 
+ENC_GABPA_1158           (   41) GACTTCCGGC  1 
+ENC_GABPA_1135           (   68) GACTTCCGGC  1 
+ENC_GABPA_1134           (   71) GACTTCCGGC  1 
+ENC_GABPA_1133           (   99) GACTTCCGGC  1 
+ENC_GABPA_1107           (   90) GACTTCCGGC  1 
+ENC_GABPA_1291           (   79) CGCTTCCGGT  1 
+ENC_GABPA_1257           (   61) CGCTTCCGGT  1 
+ENC_GABPA_1247           (   81) CGCTTCCGGT  1 
+ENC_GABPA_1214           (  119) CGCTTCCGGT  1 
+ENC_GABPA_1168           (   88) CGCTTCCGGT  1 
+ENC_GABPA_1156           (   60) CGCTTCCGGT  1 
+ENC_GABPA_1148           (   76) CACTTCCGTT  1 
+ENC_GABPA_1130           (   59) CACTTCCGTT  1 
+ENC_GABPA_1126           (   70) CACTTCCGTT  1 
+ENC_GABPA_1274           (   36) CACTTCCGGG  1 
+ENC_GABPA_1268           (   64) CACTTCCGGG  1 
+ENC_GABPA_1261           (   38) CACTTCCGGG  1 
+ENC_GABPA_1237           (   36) CACTTCCGGG  1 
+ENC_GABPA_1231           (    6) CACTTCCGGG  1 
+ENC_GABPA_1182           (   50) CACTTCCGGG  1 
+ENC_GABPA_1136           (   44) CATTTCCGGT  1 
+ENC_GABPA_1242           (   67) CACTTCCGGA  1 
+ENC_GABPA_1234           (   33) CGCTTCCGGC  1 
+ENC_GABPA_1232           (   97) CGCTTCCGGC  1 
+ENC_GABPA_1218           (   74) CGCTTCCGGC  1 
+ENC_GABPA_1205           (   29) CACTTCCTGT  1 
+ENC_GABPA_1191           (   12) CGCTTCCGGC  1 
+ENC_GABPA_1177           (   22) CACTTCCGTC  1 
+ENC_GABPA_1164           (   45) CGCTTCCGGC  1 
+ENC_GABPA_1159           (   87) CACTTCCGGA  1 
+ENC_GABPA_1140           (   10) CGCTTCCGGC  1 
+ENC_GABPA_1132           (   25) CACTTCCGGA  1 
+ENC_GABPA_1131           (   36) CACTTCCGTC  1 
+ENC_GABPA_1122           (   27) CACTTCCTGT  1 
+ENC_GABPA_1119           (   41) CACTTCCGGA  1 
+ENC_GABPA_1112           (   93) CACTTCCGTC  1 
+ENC_GABPA_1103           (   64) CGCTTCCGGC  1 
+ENC_GABPA_1297           (   36) CACTTCCGCT  1 
+ENC_GABPA_1279           (   56) CACTTCCGCT  1 
+ENC_GABPA_1269           (   73) CACTTCCGCT  1 
+ENC_GABPA_1256           (   60) TGCTTCCGGT  1 
+ENC_GABPA_1240           (   53) CACTTCCGCT  1 
+ENC_GABPA_1227           (   43) CACTTCCGCT  1 
+ENC_GABPA_1221           (    1) CACTTCCGCT  1 
+ENC_GABPA_1209           (   38) TGCTTCCGGT  1 
+ENC_GABPA_1160           (   72) CACTTCCGCT  1 
+ENC_GABPA_1287           (   53) CATTTCCGGC  1 
+ENC_GABPA_1255           (   76) CATTTCCGGC  1 
+ENC_GABPA_1167           (  103) TATTTCCGGT  1 
+ENC_GABPA_1162           (   38) CACTTCCTGC  1 
+ENC_GABPA_1282           (   44) AACTTCCGTT  1 
+ENC_GABPA_1184           (   14) TACTTCCGGA  1 
+ENC_GABPA_1154           (   25) CACTTCCGCC  1 
+ENC_GABPA_1152           (   73) CACTTCCGCC  1 
+ENC_GABPA_1239           (   58) GGCTTCCGGT  1 
+ENC_GABPA_1235           (   49) GGCTTCCGGT  1 
+ENC_GABPA_1216           (   59) GACTTCCGTT  1 
+ENC_GABPA_1172           (   94) GGCTTCCGGT  1 
+ENC_GABPA_1108           (   64) GGCTTCCGGT  1 
+ENC_GABPA_1298           (   42) AATTTCCGGT  1 
+ENC_GABPA_1203           (   66) AACTTCCGGG  1 
+ENC_GABPA_1251           (   75) GACTTCCGGG  1 
+ENC_GABPA_1149           (    8) CTCTTCCGGT  1 
+ENC_GABPA_1248           (   61) AGCTTCCGGC  1 
+ENC_GABPA_1244           (   29) AGCTTCCGGC  1 
+ENC_GABPA_1206           (   87) AACTTCCGTC  1 
+ENC_GABPA_1194           (   87) AGCTTCCGGC  1 
+ENC_GABPA_1277           (   71) GGCTTCCGGC  1 
+ENC_GABPA_1243           (   57) GACTTCCGGA  1 
+ENC_GABPA_1117           (   52) GACTTCCGGA  1 
+ENC_GABPA_1241           (   63) CCCTTCCGGT  1 
+ENC_GABPA_1211           (   73) CTCTTCCGGC  1 
+ENC_GABPA_1254           (   70) CGCTTCCGGG  1 
+ENC_GABPA_1225           (   47) CGCTTCCGGG  1 
+ENC_GABPA_1170           (   77) CGCTTCCGGG  1 
+ENC_GABPA_1144           (   52) CGTTTCCGGT  1 
+ENC_GABPA_1195           (   62) AACTTCCGCC  1 
+ENC_GABPA_1176           (   29) AACTTCCGCC  1 
+ENC_GABPA_1300           (  105) CACTTCCTTT  1 
+ENC_GABPA_1258           (   40) CGCTTCCTGT  1 
+ENC_GABPA_1181           (   65) CACTTCCTTT  1 
+ENC_GABPA_1175           (   23) GACTTCCGCC  1 
+ENC_GABPA_1139           (   20) CGTTTCCGGC  1 
+ENC_GABPA_1294           (   68) TGCTTCCGGG  1 
+ENC_GABPA_1289           (   47) TGCTTCCGGG  1 
+ENC_GABPA_1213           (   59) CATTTCCGCT  1 
+ENC_GABPA_1204           (   55) TGCTTCCGGG  1 
+ENC_GABPA_1128           (   75) TGCTTCCGGG  1 
+ENC_GABPA_1276           (   33) TGCTTCCGGA  1 
+ENC_GABPA_1142           (  119) AGCTTCCGTT  1 
+ENC_GABPA_1260           (   88) TCCTTCCGGC  1 
+ENC_GABPA_1217           (   69) GGCTTCCGTT  1 
+ENC_GABPA_1197           (   51) TGTTTCCGGC  1 
+ENC_GABPA_1192           (   71) AGCTTCCGGG  1 
+ENC_GABPA_1145           (   52) TGTTTCCGGC  1 
+ENC_GABPA_1123           (   42) TATTTCCTGT  1 
+ENC_GABPA_1120           (  113) GCCTTCCGGT  1 
+ENC_GABPA_1116           (   95) TGTTTCCGGC  1 
+ENC_GABPA_1265           (   62) GGCTTCCGGG  1 
+ENC_GABPA_1208           (   75) CTCTTCCGTT  1 
+ENC_GABPA_1230           (   54) TAGTTCCGGC  1 
+ENC_GABPA_1219           (   91) TGCTTCCGCC  1 
+ENC_GABPA_1292           (   58) GCCTTCCGGC  1 
+ENC_GABPA_1198           (   51) GCCTTCCGGC  1 
+ENC_GABPA_1233           (   66) CTCTTCCTGT  1 
+ENC_GABPA_1166           (   55) CACATCCGGT  1 
+ENC_GABPA_1295           (   88) CTCTTCCGCT  1 
+ENC_GABPA_1283           (   59) CCCTTCCGGG  1 
+ENC_GABPA_1157           (   82) CGCTTCCTGG  1 
+ENC_GABPA_1201           (   60) TCCTTCCGGG  1 
+ENC_GABPA_1110           (   50) CGCTTCCTCT  1 
+ENC_GABPA_1215           (   73) GGTTTCCGGG  1 
+ENC_GABPA_1187           (  105) TGGTTCCGGC  1 
+ENC_GABPA_1267           (  101) CACTTCCTAC  1 
+ENC_GABPA_1210           (   90) AGGTTCCGGC  1 
+ENC_GABPA_1169           (   33) GTCTTCCGTA  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACTTCCGGY MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 10 n= 23800 bayes= 6.88264 E= 2.2e-296 
+   -62     77    -93    -10 
+   199   -321    -46   -256 
+ -1429    151   -443   -144 
+  -514  -1429  -1429    249 
+ -1429  -1429  -1429    250 
+ -1429    163  -1429  -1429 
+ -1429    163  -1429  -1429 
+ -1429  -1429    155   -168 
+  -514   -202    138   -123 
+  -197     43   -162    123 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACTTCCGGY MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 10 nsites= 200 E= 2.2e-296 
+ 0.115000  0.550000  0.170000  0.165000 
+ 0.700000  0.035000  0.235000  0.030000 
+ 0.000000  0.920000  0.015000  0.065000 
+ 0.005000  0.000000  0.000000  0.995000 
+ 0.000000  0.000000  0.000000  1.000000 
+ 0.000000  1.000000  0.000000  0.000000 
+ 0.000000  1.000000  0.000000  0.000000 
+ 0.000000  0.000000  0.945000  0.055000 
+ 0.005000  0.080000  0.840000  0.075000 
+ 0.045000  0.435000  0.105000  0.415000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CACTTCCGGY MEME-1 regular expression
+--------------------------------------------------------------------------------
+C[AG]CTTCCGG[CT]
+--------------------------------------------------------------------------------
+
+
+
+
+Time  5.91 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+ENC_GABPA_1101                   2.65e-04  37_[-1(1.11e-06)]_30_[-1(7.71e-06)]_\
+    41
+ENC_GABPA_1102                   7.49e-04  22_[-1(3.15e-06)]_48_[-1(5.65e-05)]_\
+    27_[+1(2.16e-05)]_1
+ENC_GABPA_1103                   5.12e-03  63_[+1(2.16e-05)]_55
+ENC_GABPA_1104                   8.95e-04  49_[+1(3.76e-06)]_69
+ENC_GABPA_1105                   2.65e-04  48_[-1(1.11e-06)]_70
+ENC_GABPA_1106                   1.83e-03  25_[-1(7.71e-06)]_31_[-1(8.35e-05)]_\
+    52
+ENC_GABPA_1107                   2.32e-03  45_[+1(9.10e-05)]_34_[+1(9.75e-06)]_\
+    29
+ENC_GABPA_1108                   9.04e-03  63_[+1(3.82e-05)]_55
+ENC_GABPA_1109                   8.95e-04  46_[+1(3.49e-05)]_11_[-1(3.76e-06)]_\
+    51
+ENC_GABPA_1110                   6.95e-02  128
+ENC_GABPA_1111                   7.49e-04  50_[+1(2.42e-05)]_9_[+1(3.15e-06)]_\
+    49
+ENC_GABPA_1112                   5.12e-03  92_[+1(2.16e-05)]_26
+ENC_GABPA_1113                   2.65e-04  77_[+1(1.11e-06)]_41
+ENC_GABPA_1114                   1.30e-03  49_[+1(5.48e-06)]_49_[-1(5.48e-06)]_\
+    10
+ENC_GABPA_1115                   1.83e-03  95_[-1(7.71e-06)]_23
+ENC_GABPA_1116                   3.29e-02  128
+ENC_GABPA_1117                   1.33e-02  51_[-1(5.65e-05)]_67
+ENC_GABPA_1118                   7.49e-04  17_[-1(5.65e-05)]_19_[-1(3.15e-06)]_\
+    72
+ENC_GABPA_1119                   5.12e-03  40_[-1(2.16e-05)]_78
+ENC_GABPA_1120                   3.29e-02  128
+ENC_GABPA_1121                   2.65e-04  44_[+1(5.48e-06)]_31_[+1(1.11e-06)]_\
+    33
+ENC_GABPA_1122                   5.12e-03  26_[-1(2.16e-05)]_18_[-1(2.67e-05)]_\
+    64
+ENC_GABPA_1123                   3.29e-02  128
+ENC_GABPA_1124                   1.30e-03  91_[+1(5.48e-06)]_27
+ENC_GABPA_1125                   2.65e-04  43_[-1(1.11e-06)]_75
+ENC_GABPA_1126                   2.95e-03  31_[+1(3.82e-05)]_28_[-1(1.24e-05)]_\
+    49
+ENC_GABPA_1127                   1.83e-03  14_[+1(7.71e-06)]_79_[+1(2.42e-05)]_\
+    15
+ENC_GABPA_1128                   2.48e-02  128
+ENC_GABPA_1129                   7.49e-04  38_[+1(3.15e-06)]_13_[+1(1.24e-05)]_\
+    57
+ENC_GABPA_1130                   2.95e-03  58_[+1(1.24e-05)]_60
+ENC_GABPA_1131                   5.12e-03  35_[+1(2.16e-05)]_83
+ENC_GABPA_1132                   5.12e-03  24_[-1(2.16e-05)]_28_[+1(7.42e-05)]_\
+    56
+ENC_GABPA_1133                   2.32e-03  98_[+1(9.75e-06)]_20
+ENC_GABPA_1134                   2.32e-03  70_[-1(9.75e-06)]_48
+ENC_GABPA_1135                   2.32e-03  35_[-1(5.65e-05)]_22_[-1(9.75e-06)]_\
+    51
+ENC_GABPA_1136                   3.57e-03  43_[+1(1.50e-05)]_75
+ENC_GABPA_1137                   7.49e-04  34_[+1(3.15e-06)]_39_[+1(5.48e-06)]_\
+    35
+ENC_GABPA_1138                   7.49e-04  14_[-1(3.15e-06)]_50_[-1(2.42e-05)]_\
+    11_[-1(5.65e-05)]_23
+ENC_GABPA_1139                   2.32e-02  19_[-1(9.85e-05)]_99
+ENC_GABPA_1140                   5.12e-03  9_[-1(2.16e-05)]_85_[-1(6.45e-05)]_\
+    14
+ENC_GABPA_1141                   8.95e-04  56_[-1(3.76e-06)]_62
+ENC_GABPA_1142                   2.85e-02  128
+ENC_GABPA_1143                   7.49e-04  16_[-1(3.49e-05)]_19_[+1(3.15e-06)]_\
+    73
+ENC_GABPA_1144                   1.70e-02  51_[+1(7.20e-05)]_67
+ENC_GABPA_1145                   3.29e-02  128
+ENC_GABPA_1146                   7.49e-04  30_[-1(3.15e-06)]_88
+ENC_GABPA_1147                   8.95e-04  57_[-1(3.76e-06)]_29_[-1(5.93e-05)]_\
+    22
+ENC_GABPA_1148                   2.95e-03  34_[+1(2.16e-05)]_31_[+1(1.24e-05)]_\
+    43
+ENC_GABPA_1149                   1.04e-02  7_[-1(4.40e-05)]_111
+ENC_GABPA_1150                   7.49e-04  98_[-1(3.15e-06)]_20
+ENC_GABPA_1151                   2.65e-04  39_[-1(1.11e-06)]_12_[-1(7.42e-05)]_\
+    57
+ENC_GABPA_1152                   8.27e-03  72_[-1(3.49e-05)]_46
+ENC_GABPA_1153                   2.65e-04  52_[-1(1.11e-06)]_66
+ENC_GABPA_1154                   8.27e-03  24_[+1(3.49e-05)]_94
+ENC_GABPA_1155                   1.57e-03  43_[-1(1.50e-05)]_34_[-1(6.60e-06)]_\
+    31
+ENC_GABPA_1156                   2.95e-03  59_[-1(1.24e-05)]_59
+ENC_GABPA_1157                   6.02e-02  128
+ENC_GABPA_1158                   2.32e-03  40_[-1(9.75e-06)]_18_[+1(8.35e-05)]_\
+    50
+ENC_GABPA_1159                   5.12e-03  26_[+1(2.67e-05)]_50_[-1(2.16e-05)]_\
+    32
+ENC_GABPA_1160                   5.73e-03  71_[+1(2.42e-05)]_47
+ENC_GABPA_1161                   1.30e-03  87_[+1(5.48e-06)]_31
+ENC_GABPA_1162                   6.60e-03  37_[+1(2.78e-05)]_81
+ENC_GABPA_1163                   8.95e-04  16_[-1(1.50e-05)]_33_[+1(3.76e-06)]_\
+    59
+ENC_GABPA_1164                   5.12e-03  44_[-1(2.16e-05)]_74
+ENC_GABPA_1165                   1.57e-03  11_[+1(6.45e-05)]_14_[-1(6.60e-06)]_\
+    83
+ENC_GABPA_1166                   4.57e-02  128
+ENC_GABPA_1167                   6.34e-03  102_[+1(2.67e-05)]_16
+ENC_GABPA_1168                   2.95e-03  87_[+1(1.24e-05)]_31
+ENC_GABPA_1169                   1.39e-01  128
+ENC_GABPA_1170                   1.70e-02  76_[+1(7.20e-05)]_16_[+1(8.35e-05)]_\
+    16
+ENC_GABPA_1171                   2.65e-04  23_[+1(1.11e-06)]_10_[+1(3.49e-05)]_\
+    24_[-1(7.20e-05)]_27_[+1(3.15e-06)]_4
+ENC_GABPA_1172                   9.04e-03  53_[+1(5.93e-05)]_7_[+1(4.40e-05)]_\
+    13_[+1(3.82e-05)]_25
+ENC_GABPA_1173                   2.65e-04  53_[+1(1.11e-06)]_65
+ENC_GABPA_1174                   2.32e-03  62_[+1(9.75e-06)]_56
+ENC_GABPA_1175                   1.97e-02  22_[-1(8.35e-05)]_96
+ENC_GABPA_1176                   1.75e-02  28_[+1(7.42e-05)]_90
+ENC_GABPA_1177                   5.12e-03  21_[+1(2.16e-05)]_97
+ENC_GABPA_1178                   2.32e-03  40_[+1(2.42e-05)]_5_[-1(4.02e-05)]_\
+    10_[-1(9.75e-06)]_43
+ENC_GABPA_1179                   8.95e-04  29_[-1(3.76e-06)]_74_[-1(1.24e-05)]_\
+    5
+ENC_GABPA_1180                   2.32e-03  67_[+1(9.75e-06)]_51
+ENC_GABPA_1181                   1.97e-02  64_[-1(8.35e-05)]_54
+ENC_GABPA_1182                   3.57e-03  49_[+1(1.50e-05)]_19_[+1(2.67e-05)]_\
+    40
+ENC_GABPA_1183                   7.49e-04  84_[+1(3.15e-06)]_34
+ENC_GABPA_1184                   8.27e-03  13_[+1(3.49e-05)]_62_[+1(4.82e-05)]_\
+    33
+ENC_GABPA_1185                   7.49e-04  76_[-1(3.15e-06)]_42
+ENC_GABPA_1186                   7.49e-04  94_[-1(3.15e-06)]_24
+ENC_GABPA_1187                   8.79e-02  128
+ENC_GABPA_1188                   7.49e-04  57_[+1(3.15e-06)]_61
+ENC_GABPA_1189                   2.32e-03  62_[+1(4.40e-05)]_4_[-1(9.75e-06)]_\
+    42
+ENC_GABPA_1190                   7.49e-04  76_[-1(3.15e-06)]_42
+ENC_GABPA_1191                   5.12e-03  11_[-1(2.16e-05)]_62_[-1(7.20e-05)]_\
+    35
+ENC_GABPA_1192                   3.29e-02  128
+ENC_GABPA_1193                   2.65e-04  32_[-1(1.11e-06)]_86
+ENC_GABPA_1194                   1.14e-02  86_[+1(4.82e-05)]_32
+ENC_GABPA_1195                   1.75e-02  61_[+1(7.42e-05)]_57
+ENC_GABPA_1196                   7.49e-04  32_[+1(3.15e-06)]_86
+ENC_GABPA_1197                   3.29e-02  128
+ENC_GABPA_1198                   4.30e-02  128
+ENC_GABPA_1199                   1.30e-03  45_[+1(5.48e-06)]_33_[+1(6.45e-05)]_\
+    30
+ENC_GABPA_1200                   7.49e-04  15_[-1(4.82e-05)]_26_[+1(3.15e-06)]_\
+    11_[+1(4.40e-05)]_46
+ENC_GABPA_1201                   6.53e-02  128
+ENC_GABPA_1202                   7.49e-04  18_[+1(3.15e-06)]_1_[+1(8.35e-05)]_\
+    3_[+1(6.45e-05)]_76
+ENC_GABPA_1203                   9.53e-03  65_[-1(4.02e-05)]_53
+ENC_GABPA_1204                   2.48e-02  128
+ENC_GABPA_1205                   5.12e-03  28_[-1(2.16e-05)]_68_[-1(3.49e-05)]_\
+    12
+ENC_GABPA_1206                   1.14e-02  86_[+1(4.82e-05)]_32
+ENC_GABPA_1207                   1.30e-03  53_[+1(5.48e-06)]_11_[+1(5.48e-06)]_\
+    8_[-1(8.35e-05)]_26
+ENC_GABPA_1208                   3.48e-02  128
+ENC_GABPA_1209                   5.73e-03  37_[+1(2.42e-05)]_3_[-1(9.85e-05)]_\
+    68
+ENC_GABPA_1210                   1.05e-01  128
+ENC_GABPA_1211                   1.52e-02  72_[+1(6.45e-05)]_46
+ENC_GABPA_1212                   8.95e-04  40_[+1(3.76e-06)]_23_[-1(2.42e-05)]_\
+    45
+ENC_GABPA_1213                   2.48e-02  128
+ENC_GABPA_1214                   2.95e-03  25_[+1(7.42e-05)]_83_[+1(1.24e-05)]
+ENC_GABPA_1215                   8.79e-02  128
+ENC_GABPA_1216                   9.04e-03  58_[+1(3.82e-05)]_9_[+1(5.65e-05)]_\
+    41
+ENC_GABPA_1217                   3.03e-02  128
+ENC_GABPA_1218                   5.12e-03  73_[-1(2.16e-05)]_45
+ENC_GABPA_1219                   4.08e-02  128
+ENC_GABPA_1220                   7.49e-04  73_[-1(3.15e-06)]_45
+ENC_GABPA_1221                   5.73e-03  [+1(2.42e-05)]_32_[+1(2.78e-05)]_76
+ENC_GABPA_1222                   2.65e-04  36_[-1(1.11e-06)]_46_[-1(4.82e-05)]_\
+    26
+ENC_GABPA_1223                   1.30e-03  58_[+1(5.48e-06)]_60
+ENC_GABPA_1224                   2.65e-04  48_[-1(3.49e-05)]_19_[-1(1.11e-06)]_\
+    41
+ENC_GABPA_1225                   1.70e-02  46_[+1(7.20e-05)]_72
+ENC_GABPA_1226                   1.83e-03  54_[-1(7.71e-06)]_64
+ENC_GABPA_1227                   5.73e-03  42_[+1(2.42e-05)]_4_[-1(5.93e-05)]_\
+    62
+ENC_GABPA_1228                   7.49e-04  86_[-1(3.15e-06)]_32
+ENC_GABPA_1229                   2.32e-03  35_[-1(7.42e-05)]_42_[+1(9.75e-06)]_\
+    31
+ENC_GABPA_1230                   4.08e-02  128
+ENC_GABPA_1231                   3.57e-03  5_[-1(1.50e-05)]_62_[-1(4.02e-05)]_\
+    41
+ENC_GABPA_1232                   5.12e-03  96_[+1(2.16e-05)]_22
+ENC_GABPA_1233                   4.57e-02  128
+ENC_GABPA_1234                   5.12e-03  32_[-1(2.16e-05)]_86
+ENC_GABPA_1235                   9.04e-03  48_[-1(3.82e-05)]_70
+ENC_GABPA_1236                   7.49e-04  56_[-1(3.15e-06)]_62
+ENC_GABPA_1237                   3.57e-03  35_[-1(1.50e-05)]_11_[-1(8.35e-05)]_\
+    62
+ENC_GABPA_1238                   7.49e-04  36_[-1(3.15e-06)]_38_[+1(9.10e-05)]_\
+    34
+ENC_GABPA_1239                   9.04e-03  36_[-1(5.65e-05)]_11_[-1(3.82e-05)]_\
+    61
+ENC_GABPA_1240                   5.73e-03  52_[+1(2.42e-05)]_66
+ENC_GABPA_1241                   1.52e-02  62_[-1(6.45e-05)]_56
+ENC_GABPA_1242                   5.12e-03  66_[+1(2.16e-05)]_52
+ENC_GABPA_1243                   1.33e-02  56_[-1(5.65e-05)]_62
+ENC_GABPA_1244                   1.14e-02  28_[-1(4.82e-05)]_90
+ENC_GABPA_1245                   1.83e-03  36_[+1(7.71e-06)]_82
+ENC_GABPA_1246                   1.30e-03  51_[-1(4.02e-05)]_21_[-1(5.48e-06)]_\
+    36
+ENC_GABPA_1247                   2.95e-03  13_[-1(3.49e-05)]_57_[+1(1.24e-05)]_\
+    38
+ENC_GABPA_1248                   1.14e-02  25_[+1(9.85e-05)]_14_[-1(6.45e-05)]_\
+    1_[+1(4.82e-05)]_58
+ENC_GABPA_1249                   7.49e-04  45_[+1(3.49e-05)]_6_[-1(2.16e-05)]_\
+    19_[+1(3.15e-06)]_28
+ENC_GABPA_1250                   7.49e-04  12_[+1(3.15e-06)]_29_[+1(4.82e-05)]_\
+    67
+ENC_GABPA_1251                   1.04e-02  74_[-1(4.40e-05)]_11_[+1(8.35e-05)]_\
+    23
+ENC_GABPA_1252                   2.32e-03  53_[-1(3.49e-05)]_43_[+1(9.75e-06)]_\
+    12
+ENC_GABPA_1253                   2.65e-04  9_[-1(9.10e-05)]_37_[-1(1.11e-06)]_\
+    62
+ENC_GABPA_1254                   1.70e-02  52_[-1(8.35e-05)]_7_[+1(7.20e-05)]_\
+    49
+ENC_GABPA_1255                   6.00e-03  42_[-1(2.67e-05)]_23_[-1(2.53e-05)]_\
+    43
+ENC_GABPA_1256                   5.73e-03  59_[-1(2.42e-05)]_59
+ENC_GABPA_1257                   2.95e-03  60_[+1(1.24e-05)]_58
+ENC_GABPA_1258                   1.97e-02  39_[-1(8.35e-05)]_79
+ENC_GABPA_1259                   2.65e-04  48_[-1(3.15e-06)]_22_[-1(1.11e-06)]_\
+    38
+ENC_GABPA_1260                   3.03e-02  128
+ENC_GABPA_1261                   3.57e-03  37_[-1(1.50e-05)]_11_[+1(3.49e-05)]_\
+    60
+ENC_GABPA_1262                   2.32e-03  28_[+1(2.16e-05)]_24_[-1(9.75e-06)]_\
+    56
+ENC_GABPA_1263                   1.83e-03  37_[-1(7.71e-06)]_81
+ENC_GABPA_1264                   2.65e-04  57_[+1(1.11e-06)]_27_[+1(1.11e-06)]_\
+    24
+ENC_GABPA_1265                   3.48e-02  128
+ENC_GABPA_1266                   1.30e-03  39_[+1(3.49e-05)]_43_[+1(5.48e-06)]_\
+    26
+ENC_GABPA_1267                   1.00e-01  128
+ENC_GABPA_1268                   3.57e-03  63_[+1(1.50e-05)]_55
+ENC_GABPA_1269                   5.73e-03  72_[-1(2.42e-05)]_46
+ENC_GABPA_1270                   2.65e-04  40_[+1(1.11e-06)]_38_[-1(9.75e-06)]_\
+    30
+ENC_GABPA_1271                   1.30e-03  39_[+1(7.20e-05)]_[+1(5.48e-06)]_69
+ENC_GABPA_1272                   2.32e-03  38_[-1(9.75e-06)]_[-1(4.40e-05)]_32_\
+    [-1(2.16e-05)]_28
+ENC_GABPA_1273                   2.32e-03  37_[+1(4.82e-05)]_34_[+1(9.75e-06)]_\
+    37
+ENC_GABPA_1274                   3.57e-03  35_[-1(1.50e-05)]_83
+ENC_GABPA_1275                   8.95e-04  64_[+1(3.76e-06)]_23_[+1(4.40e-05)]_\
+    21
+ENC_GABPA_1276                   2.85e-02  128
+ENC_GABPA_1277                   1.33e-02  70_[+1(5.65e-05)]_48
+ENC_GABPA_1278                   2.65e-04  33_[-1(1.11e-06)]_85
+ENC_GABPA_1279                   5.73e-03  55_[-1(2.42e-05)]_29_[-1(3.49e-05)]_\
+    24
+ENC_GABPA_1280                   2.65e-04  11_[+1(9.75e-06)]_67_[+1(9.75e-06)]_\
+    3_[-1(1.11e-06)]_17
+ENC_GABPA_1281                   1.30e-03  48_[+1(5.48e-06)]_70
+ENC_GABPA_1282                   8.27e-03  43_[-1(3.49e-05)]_11_[+1(7.20e-05)]_\
+    54
+ENC_GABPA_1283                   5.10e-02  128
+ENC_GABPA_1284                   7.49e-04  15_[-1(9.85e-05)]_27_[-1(3.15e-06)]_\
+    66
+ENC_GABPA_1285                   2.65e-04  50_[-1(1.11e-06)]_3_[-1(3.49e-05)]_\
+    55
+ENC_GABPA_1286                   1.57e-03  52_[+1(4.82e-05)]_10_[+1(6.60e-06)]_\
+    46
+ENC_GABPA_1287                   6.00e-03  52_[+1(2.53e-05)]_66
+ENC_GABPA_1288                   2.65e-04  72_[-1(1.11e-06)]_7_[+1(2.16e-05)]_\
+    29
+ENC_GABPA_1289                   2.48e-02  128
+ENC_GABPA_1290                   8.95e-04  63_[-1(3.76e-06)]_55
+ENC_GABPA_1291                   2.95e-03  52_[+1(5.65e-05)]_16_[+1(1.24e-05)]_\
+    40
+ENC_GABPA_1292                   4.30e-02  128
+ENC_GABPA_1293                   2.65e-04  58_[+1(1.11e-06)]_60
+ENC_GABPA_1294                   2.48e-02  128
+ENC_GABPA_1295                   4.30e-02  128
+ENC_GABPA_1296                   1.30e-03  107_[+1(5.48e-06)]_11
+ENC_GABPA_1297                   5.73e-03  35_[+1(2.42e-05)]_83
+ENC_GABPA_1298                   9.53e-03  41_[-1(4.02e-05)]_77
+ENC_GABPA_1299                   7.49e-04  82_[+1(3.15e-06)]_36
+ENC_GABPA_1300                   1.97e-02  104_[-1(8.35e-05)]_14
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because requested number of motifs (1) found.
+********************************************************************************
+
+CPU: bars-MacBook-Air.local
+
+********************************************************************************

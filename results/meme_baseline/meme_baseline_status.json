@@ -1,0 +1,14 @@
+{
+  "binaries": {
+    "meme": "/tmp/motiflab-meme-install/bin/meme",
+    "streme": "/tmp/motiflab-meme-install/bin/streme",
+    "tomtom": "/tmp/motiflab-meme-install/bin/tomtom"
+  },
+  "meme_installed": true,
+  "completed_runs": 22,
+  "total_runs": 22,
+  "tomtom_reference_database": "data/jaspar/JASPAR2024_CORE_vertebrates.meme",
+  "tomtom_core_profiles": 879,
+  "local_installation": ".tools/meme-5.5.8/bin",
+  "version": "5.5.8"
+}

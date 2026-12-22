@@ -1,0 +1,391 @@
+{
+  "prohibited_ready_made_transformer_hits": {},
+  "all_custom_from_scratch_verified": true,
+  "checkpoints_audited": {
+    "CNN_Only": {
+      "loadable": true,
+      "params": 207899,
+      "trainable_params": 207899,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 3.552989,
+      "output_keys": [
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 0,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V1": {
+      "loadable": true,
+      "params": 8737,
+      "trainable_params": 8737,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 0.819247,
+      "output_keys": [
+        "seg_logits"
+      ],
+      "tokenization": "1mer",
+      "d_model": 32,
+      "n_layers": 1,
+      "has_conv_stem": false,
+      "has_abs_pe": true
+    },
+    "M5_V10_D2_BIO": {
+      "loadable": true,
+      "params": 452046,
+      "trainable_params": 452046,
+      "rc_symmetric_flag": true,
+      "rc_seg_max_abs_diff": 0.0,
+      "output_keys": [
+        "end_logits",
+        "presence_logits",
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V10_D2_BIO_seed43": {
+      "loadable": true,
+      "params": 452046,
+      "trainable_params": 452046,
+      "rc_symmetric_flag": true,
+      "rc_seg_max_abs_diff": 0.0,
+      "output_keys": [
+        "end_logits",
+        "presence_logits",
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V10_D2_BIO_seed44": {
+      "loadable": true,
+      "params": 452046,
+      "trainable_params": 452046,
+      "rc_symmetric_flag": true,
+      "rc_seg_max_abs_diff": 0.0,
+      "output_keys": [
+        "end_logits",
+        "presence_logits",
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V10_D3_BIO": {
+      "loadable": true,
+      "params": 452046,
+      "trainable_params": 452046,
+      "rc_symmetric_flag": true,
+      "rc_seg_max_abs_diff": 0.0,
+      "output_keys": [
+        "end_logits",
+        "presence_logits",
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V10_D3_BIO_seed43": {
+      "loadable": true,
+      "params": 452046,
+      "trainable_params": 452046,
+      "rc_symmetric_flag": true,
+      "rc_seg_max_abs_diff": 0.0,
+      "output_keys": [
+        "end_logits",
+        "presence_logits",
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V10_D3_BIO_seed44": {
+      "loadable": true,
+      "params": 452046,
+      "trainable_params": 452046,
+      "rc_symmetric_flag": true,
+      "rc_seg_max_abs_diff": 0.0,
+      "output_keys": [
+        "end_logits",
+        "presence_logits",
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V1_1": {
+      "loadable": true,
+      "params": 8737,
+      "trainable_params": 8737,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 0.509374,
+      "output_keys": [
+        "seg_logits"
+      ],
+      "tokenization": "1mer",
+      "d_model": 32,
+      "n_layers": 1,
+      "has_conv_stem": false,
+      "has_abs_pe": true
+    },
+    "M5_V2": {
+      "loadable": true,
+      "params": 77249,
+      "trainable_params": 77249,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 2.750271,
+      "output_keys": [
+        "seg_logits"
+      ],
+      "tokenization": "1mer_3mer",
+      "d_model": 64,
+      "n_layers": 2,
+      "has_conv_stem": false,
+      "has_abs_pe": true
+    },
+    "M5_V3": {
+      "loadable": true,
+      "params": 77769,
+      "trainable_params": 77769,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 3.365741,
+      "output_keys": [
+        "seg_logits"
+      ],
+      "tokenization": "1mer_3mer",
+      "d_model": 64,
+      "n_layers": 2,
+      "has_conv_stem": false,
+      "has_abs_pe": true
+    },
+    "M5_V4": {
+      "loadable": true,
+      "params": 149793,
+      "trainable_params": 149793,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 2.815781,
+      "output_keys": [
+        "seg_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 64,
+      "n_layers": 2,
+      "has_conv_stem": false,
+      "has_abs_pe": true
+    },
+    "M5_V5": {
+      "loadable": true,
+      "params": 149923,
+      "trainable_params": 149923,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 3.049404,
+      "output_keys": [
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 64,
+      "n_layers": 2,
+      "has_conv_stem": false,
+      "has_abs_pe": true
+    },
+    "M5_V5_D2": {
+      "loadable": true,
+      "params": 149923,
+      "trainable_params": 149923,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 2.879728,
+      "output_keys": [
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 64,
+      "n_layers": 2,
+      "has_conv_stem": false,
+      "has_abs_pe": true
+    },
+    "M5_V5_D2_BIO": {
+      "loadable": true,
+      "params": 149923,
+      "trainable_params": 149923,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 2.543546,
+      "output_keys": [
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 64,
+      "n_layers": 2,
+      "has_conv_stem": false,
+      "has_abs_pe": true
+    },
+    "M5_V5_D3": {
+      "loadable": true,
+      "params": 149923,
+      "trainable_params": 149923,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 2.400921,
+      "output_keys": [
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 64,
+      "n_layers": 2,
+      "has_conv_stem": false,
+      "has_abs_pe": true
+    },
+    "M5_V5_RelOnly": {
+      "loadable": true,
+      "params": 149923,
+      "trainable_params": 149923,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 2.19291,
+      "output_keys": [
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 64,
+      "n_layers": 2,
+      "has_conv_stem": false,
+      "has_abs_pe": false
+    },
+    "M5_V6": {
+      "loadable": true,
+      "params": 310157,
+      "trainable_params": 310157,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 2.94768,
+      "output_keys": [
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": false,
+      "has_abs_pe": false
+    },
+    "M5_V7": {
+      "loadable": true,
+      "params": 433421,
+      "trainable_params": 433421,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 4.920238,
+      "output_keys": [
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V8": {
+      "loadable": true,
+      "params": 433421,
+      "trainable_params": 433421,
+      "rc_symmetric_flag": true,
+      "rc_seg_max_abs_diff": 0.0,
+      "output_keys": [
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V9": {
+      "loadable": true,
+      "params": 452046,
+      "trainable_params": 452046,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 3.118145,
+      "output_keys": [
+        "end_logits",
+        "presence_logits",
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V9_Curriculum": {
+      "loadable": true,
+      "params": 452046,
+      "trainable_params": 452046,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 3.510296,
+      "output_keys": [
+        "end_logits",
+        "presence_logits",
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    },
+    "M5_V9_DiceCosine": {
+      "loadable": true,
+      "params": 452046,
+      "trainable_params": 452046,
+      "rc_symmetric_flag": false,
+      "rc_seg_max_abs_diff": 3.660742,
+      "output_keys": [
+        "end_logits",
+        "presence_logits",
+        "seg_logits",
+        "start_logits"
+      ],
+      "tokenization": "1mer_3mer_5mer",
+      "d_model": 96,
+      "n_layers": 3,
+      "has_conv_stem": true,
+      "has_abs_pe": false
+    }
+  },
+  "classical_math_checks": {
+    "gibbs_base2_prob_ratio_ok": true,
+    "em_logsumexp_overflow_safe": true
+  }
+}

@@ -1,0 +1,7 @@
+Warning: Target database size too small (8) for accurate p-value computation.
+Provide at least 50 motifs for accurate p-value computation.
+Writing results to output directory '/Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/YY1/streme_tomtom'.
+Processing query 1 out of 1 
+# Computing q-values.
+#   Cannot estimate pi_0 accurately from fewer than 100 p-values.
+#   Total p-values = 16. Using pi_zero = 1.0.

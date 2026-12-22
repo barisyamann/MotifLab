@@ -1,0 +1,20 @@
+{
+  "path": "data/synthetic_scaled/D3_BIO_train.csv",
+  "nested_from": "data/synthetic_scaled/D2_BIO_train.csv",
+  "base_size": 10000,
+  "added_size": 20000,
+  "num_sequences": 30000,
+  "positive_count": 24000,
+  "negative_count": 6000,
+  "gc_mean": 0.535104,
+  "duplicate_count": 0,
+  "protected_overlap": 0,
+  "screened_out_in_delta": 12622,
+  "sha256": "f7eaec0ce207d48caf057791ec3ec9015bc396c3525002a3694a947863dcdce1",
+  "seed": 3027,
+  "dataset_hash": "d19f466892f6546a9a68bd1eaedaea7c7d38679f3868d03fc76a0a55fd670def",
+  "checkpoint_dataset_hash": "d19f466892f6546a9a68bd1eaedaea7c7d38679f3868d03fc76a0a55fd670def",
+  "checkpoint_match": true,
+  "val_exact_or_rc_overlap": 0,
+  "test_exact_or_rc_overlap": 0
+}

@@ -1,0 +1,8 @@
+Method,Scope,Mean_Base_F1,Mean_Macro_Pos_IoU,Mean_Exact_Start,Mean_All_MAE,Mean_Detection_Rate,Mean_Phase_Shift_1_3,Mean_Objective,Mean_JASPAR_r,Total_Runtime_s,Notes
+1_M3_Random_Gibbs,Val_Positives_360,0.3903,0.3713,0.3056,27.606,0.45,0.0528,698.76,0.6684,0.7612,Random init + standard PWM Gibbs
+2_M5_Transformer_Argmax_Only,Val_Positives_360,0.7642,0.7585,0.7389,10.886,0.7806,0.0194,1098.52,0.9909,2.8027,Direct Transformer argmax (0 Gibbs updates)
+3_Transformer_ProbSample_Init_Only,Val_Positives_360,0.7517,0.7459,0.7228,11.796,0.7689,0.0244,1092.06,0.9906,2.8027,"Sampled from pi_T (0 Gibbs updates, 5-seed mean)"
+4_M6a_InitOnly_Standard_Gibbs,Val_Positives_360,0.7685,0.7635,0.7444,9.942,0.7861,0.0194,1271.3,0.9891,3.4972,Transformer init + pure PWM Gibbs (beta=0)
+5_M6_Full_BetaGuided_Gibbs,Val_Positives_360,0.8062,0.8026,0.7889,8.392,0.8167,0.0167,1297.69,0.9928,3.4805,Transformer init + Bayesian prior Gibbs (beta=1.0)
+6_M6_MixedVal_NoPresenceGate,Val_Mixed_450,0.7571,0.758,0.7528,,,,,,3.4805,Mixed val Neg_FP_Rate=0.1741
+7_M6_MixedVal_WithPresenceGate,Val_Mixed_450,0.7555,0.7534,0.75,,,,,,3.4805,Mixed val Neg_FP_Rate=0.1704

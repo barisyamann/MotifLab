@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Large temporary or raw downloaded archives if any
+*.tmp
+*.bak
+
+# Local external bioinformatics executables
+.tools/

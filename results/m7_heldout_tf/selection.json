@@ -1,0 +1,18 @@
+{
+  "c_low": 0.5,
+  "c_high": 0.95,
+  "calibration_ids": {
+    "MAX": "MA0058.4",
+    "CTCF": "MA0139.2",
+    "REST": "MA0138.2",
+    "YY1": "MA0095.2",
+    "GABPA": "MA0062.4"
+  },
+  "test_ids": {
+    "FOXA1": "MA0148.5",
+    "GATA1": "MA0035.5",
+    "SOX2": "MA0143.5",
+    "HNF4A": "MA0114.5"
+  },
+  "selection_metric": "macro exact start"
+}

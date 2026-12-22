@@ -1,0 +1,38 @@
+{
+  "model_config": {
+    "vocab_size": 5,
+    "seq_length": 128,
+    "d_model": 32,
+    "n_heads": 2,
+    "n_layers": 1,
+    "d_ff": 64,
+    "dropout": 0.1
+  },
+  "training_config": {
+    "batch_size": 64,
+    "max_epochs": 15,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "early_stopping_patience": 3,
+    "seed": 42,
+    "grad_clip_norm": 1.0,
+    "rc_augment_prob": 0.5,
+    "epoch_eval_threshold": 0.5,
+    "checkpoint_metric": "val_loss"
+  },
+  "device": "cpu",
+  "trainable_parameters": 8737,
+  "train_samples": 2100,
+  "val_samples": 450,
+  "train_positive_bases": 23520,
+  "train_negative_bases": 245280,
+  "pos_weight": 10.428571,
+  "checkpoint_selection_criterion": "min val_loss",
+  "best_epoch": 14,
+  "best_val_f1": 0.191727,
+  "best_val_loss": 1.228692,
+  "epochs_completed": 15,
+  "early_stopped": false,
+  "total_training_duration_s": 19.3648,
+  "checkpoint_path": "/Users/baris/Desktop/NodeFlow/MotifLab/checkpoints/transformer_best.pt"
+}

@@ -1,0 +1,50 @@
+{
+  "MAX": {
+    "jaspar_id": "MA0058.4",
+    "length": 6,
+    "consensus": "CACGTG",
+    "seen_during_transformer_training": true
+  },
+  "CTCF": {
+    "jaspar_id": "MA0139.2",
+    "length": 15,
+    "consensus": "GCCACCAGGGGGCGC",
+    "seen_during_transformer_training": true
+  },
+  "REST": {
+    "jaspar_id": "MA0138.2",
+    "length": 21,
+    "consensus": "TTCAGCACCATGGACAGCGCC",
+    "seen_during_transformer_training": true
+  },
+  "YY1": {
+    "jaspar_id": "MA0095.2",
+    "length": 12,
+    "consensus": "CAAGATGGCGGC",
+    "seen_during_transformer_training": false
+  },
+  "GABPA": {
+    "jaspar_id": "MA0062.4",
+    "length": 10,
+    "consensus": "CACTTCCTGT",
+    "seen_during_transformer_training": false
+  },
+  "ELF1": {
+    "jaspar_id": "MA0473.2",
+    "length": 12,
+    "consensus": "AACCCGGAAGTG",
+    "seen_during_transformer_training": false
+  },
+  "EGR1": {
+    "jaspar_id": "MA0162.3",
+    "length": 14,
+    "consensus": "TACGCCCACGCATT",
+    "seen_during_transformer_training": false
+  },
+  "ATF2": {
+    "jaspar_id": "MA1632.2",
+    "length": 10,
+    "consensus": "ATGAGGTCAT",
+    "seen_during_transformer_training": false
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "experimental_assumptions": {
+    "motif_family_and_length_known": true,
+    "test_split_used": false,
+    "encode_peak_summit_as_ground_truth": false,
+    "synthetic_background_probs": {
+      "A": 0.249275,
+      "C": 0.253917,
+      "G": 0.255703,
+      "T": 0.241105
+    },
+    "encode_background_probs": {
+      "A": 0.172526,
+      "C": 0.327734,
+      "G": 0.330221,
+      "T": 0.169518
+    }
+  },
+  "toy_sanity_check": {
+    "planted_motif": "CACGTG",
+    "num_sequences": 6,
+    "kmer": {
+      "consensus": "CACGTG",
+      "runtime_s": 0.000633,
+      "exact_match_rate": 0.8333,
+      "iou_ge_0_5_rate": 1.0
+    },
+    "pwm": {
+      "consensus": "CACGTG",
+      "runtime_s": 0.000448,
+      "exact_match_rate": 0.8333,
+      "iou_ge_0_5_rate": 1.0
+    },
+    "gibbs": {
+      "consensus": "CACGTG",
+      "objective": 54.400567,
+      "runtime_s": 0.02523,
+      "exact_match_rate": 0.8333,
+      "iou_ge_0_5_rate": 1.0
+    },
+    "em": {
+      "consensus": "CACGTG",
+      "objective": -20.246346,
+      "iterations": 6,
+      "converged": true,
+      "runtime_s": 0.006816,
+      "exact_match_rate": 0.8333,
+      "iou_ge_0_5_rate": 1.0
+    }
+  },
+  "synthetic_train_subset_40": {
+    "MAX": {
+      "jaspar_id": "MA0058.4",
+      "motif_length": 6,
+      "reference_consensus": "CACGTG",
+      "reference_total_ic_bits": 10.8926,
+      "num_train_positive_sequences": 40,
+      "kmer": {
+        "consensus": "CACGTG",
+        "observed_unique_kmers": 2811,
+        "top_kmer_count": 9,
+        "top_kmer_log2_enrichment": 2.852,
+        "runtime_s": 0.042268,
+        "posthoc_eval": {
+          "exact_match_rate": 0.5,
+          "iou_ge_0_5_rate": 0.55
+        }
+      },
+      "pwm": {
+        "consensus": "CACGTG",
+        "val_calibration": {
+          "threshold": 2.892723,
+          "val_f1": 0.81746,
+          "val_precision": 0.780303,
+          "val_recall": 0.858333,
+          "val_balanced_accuracy": 0.768056
+        },
+        "detected_above_threshold": 32,
+        "runtime_s": 0.00396,
+        "posthoc_eval": {
+          "exact_match_rate": 0.425,
+          "iou_ge_0_5_rate": 0.45
+        }
+      },
+      "gibbs": {
+        "consensus": "AGCGTC",
+        "objective_score": 143.668641,
+        "initial_objective": 13.798654,
+        "iteration_count": 300,
+        "sweep_count": 7.5,
+        "discovered_ic_bits": 2.9404,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.0135,
+          "aligned_orientation": "-"
+        },
+        "pos_vs_neg_mean_pwm_score": {
+          "pos_mean": 3.5917,
+          "val_neg20_mean": 5.1614
+        },
+        "runtime_s": 0.102007,
+        "posthoc_eval": {
+          "exact_match_rate": 0.0,
+          "iou_ge_0_5_rate": 0.0
+        }
+      },
+      "em": {
+        "consensus": "CGTGTG",
+        "objective_score": -32.574256,
+        "initial_objective": -33.651448,
+        "iteration_count": 50,
+        "converged": false,
+        "discovered_ic_bits": 0.5692,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.5359,
+          "aligned_orientation": "-"
+        },
+        "runtime_s": 0.551698,
+        "posthoc_eval": {
+          "exact_match_rate": 0.025,
+          "iou_ge_0_5_rate": 0.225
+        }
+      }
+    },
+    "CTCF": {
+      "jaspar_id": "MA0139.2",
+      "motif_length": 15,
+      "reference_consensus": "GCCACCAGGGGGCGC",
+      "reference_total_ic_bits": 16.0903,
+      "num_train_positive_sequences": 40,
+      "kmer": {
+        "consensus": "TTTTGCTTATGATTT",
+        "observed_unique_kmers": 4560,
+        "top_kmer_count": 1,
+        "top_kmer_log2_enrichment": 18.2887,
+        "runtime_s": 0.06377,
+        "posthoc_eval": {
+          "exact_match_rate": 0.0,
+          "iou_ge_0_5_rate": 0.05
+        }
+      },
+      "pwm": {
+        "consensus": "GCCACCAGGGGGCGC",
+        "val_calibration": {
+          "threshold": 2.94126,
+          "val_f1": 0.822034,
+          "val_precision": 0.836207,
+          "val_recall": 0.808333,
+          "val_balanced_accuracy": 0.798611
+        },
+        "detected_above_threshold": 31,
+        "runtime_s": 0.004555,
+        "posthoc_eval": {
+          "exact_match_rate": 0.65,
+          "iou_ge_0_5_rate": 0.7
+        }
+      },
+      "gibbs": {
+        "consensus": "ACCACCAGGGGGCGC",
+        "objective_score": 403.546556,
+        "initial_objective": 19.420436,
+        "iteration_count": 300,
+        "sweep_count": 7.5,
+        "discovered_ic_bits": 8.47,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.9656,
+          "aligned_orientation": "+"
+        },
+        "pos_vs_neg_mean_pwm_score": {
+          "pos_mean": 10.0887,
+          "val_neg20_mean": 5.2932
+        },
+        "runtime_s": 0.115156,
+        "posthoc_eval": {
+          "exact_match_rate": 0.575,
+          "iou_ge_0_5_rate": 0.6
+        }
+      },
+      "em": {
+        "consensus": "ACCACCAGGGGGCGC",
+        "objective_score": 2.860241,
+        "initial_objective": -84.852259,
+        "iteration_count": 43,
+        "converged": true,
+        "discovered_ic_bits": 8.5965,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.9702,
+          "aligned_orientation": "+"
+        },
+        "runtime_s": 0.599898,
+        "posthoc_eval": {
+          "exact_match_rate": 0.625,
+          "iou_ge_0_5_rate": 0.675
+        }
+      }
+    },
+    "REST": {
+      "jaspar_id": "MA0138.2",
+      "motif_length": 21,
+      "reference_consensus": "TTCAGCACCATGGACAGCGCC",
+      "reference_total_ic_bits": 23.0585,
+      "num_train_positive_sequences": 40,
+      "kmer": {
+        "consensus": "TATTTTTTTTGGTAATATCTG",
+        "observed_unique_kmers": 4320,
+        "top_kmer_count": 1,
+        "top_kmer_log2_enrichment": 30.4994,
+        "runtime_s": 0.071479,
+        "posthoc_eval": {
+          "exact_match_rate": 0.0,
+          "iou_ge_0_5_rate": 0.05
+        }
+      },
+      "pwm": {
+        "consensus": "TTCAGCACCATGGACAGCGCC",
+        "val_calibration": {
+          "threshold": 0.658906,
+          "val_f1": 0.895652,
+          "val_precision": 0.936364,
+          "val_recall": 0.858333,
+          "val_balanced_accuracy": 0.890278
+        },
+        "detected_above_threshold": 33,
+        "runtime_s": 0.005067,
+        "posthoc_eval": {
+          "exact_match_rate": 0.8,
+          "iou_ge_0_5_rate": 0.8
+        }
+      },
+      "gibbs": {
+        "consensus": "TCTTCAGCACCATGGACAGCA",
+        "objective_score": 584.542261,
+        "initial_objective": 52.079688,
+        "iteration_count": 300,
+        "sweep_count": 7.5,
+        "discovered_ic_bits": 12.1716,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.2297,
+          "aligned_orientation": "-"
+        },
+        "pos_vs_neg_mean_pwm_score": {
+          "pos_mean": 14.6136,
+          "val_neg20_mean": 3.7957
+        },
+        "runtime_s": 0.119225,
+        "posthoc_eval": {
+          "exact_match_rate": 0.0,
+          "iou_ge_0_5_rate": 0.925
+        }
+      },
+      "em": {
+        "consensus": "ATCTTCAGCACCATGGACAGC",
+        "objective_score": 69.501288,
+        "initial_objective": -117.600288,
+        "iteration_count": 23,
+        "converged": true,
+        "discovered_ic_bits": 12.2325,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.0751,
+          "aligned_orientation": "+"
+        },
+        "runtime_s": 0.328822,
+        "posthoc_eval": {
+          "exact_match_rate": 0.0,
+          "iou_ge_0_5_rate": 1.0
+        }
+      }
+    }
+  },
+  "encode_smoke_30": {
+    "MAX": {
+      "num_encode_sequences": 30,
+      "reference_consensus": "CACGTG",
+      "kmer": {
+        "consensus": "CACGTG",
+        "top_kmer_count": 46,
+        "runtime_s": 0.046978
+      },
+      "pwm": {
+        "mean_best_score": 8.101,
+        "strand_counts": {
+          "+": 27,
+          "-": 3
+        },
+        "runtime_s": 0.004392
+      },
+      "gibbs": {
+        "consensus": "CGTGGC",
+        "objective_score": 164.978861,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.2333,
+          "aligned_orientation": "-"
+        },
+        "strand_counts": {
+          "+": 15,
+          "-": 15
+        },
+        "runtime_s": 0.161077
+      },
+      "em": {
+        "consensus": "CACGTG",
+        "objective_score": -11.821656,
+        "iterations": 25,
+        "converged": true,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.9934,
+          "aligned_orientation": "-"
+        },
+        "strand_counts": {
+          "+": 25,
+          "-": 5
+        },
+        "runtime_s": 0.509444
+      }
+    },
+    "CTCF": {
+      "num_encode_sequences": 30,
+      "reference_consensus": "GCCACCAGGGGGCGC",
+      "kmer": {
+        "consensus": "TGCTGCTGCTGCTGC",
+        "top_kmer_count": 4,
+        "runtime_s": 0.115637
+      },
+      "pwm": {
+        "mean_best_score": 13.6472,
+        "strand_counts": {
+          "+": 17,
+          "-": 13
+        },
+        "runtime_s": 0.004099
+      },
+      "gibbs": {
+        "consensus": "CAGCGCCCCCTGGTG",
+        "objective_score": 418.310166,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.1473,
+          "aligned_orientation": "-"
+        },
+        "strand_counts": {
+          "+": 15,
+          "-": 15
+        },
+        "runtime_s": 0.172769
+      },
+      "em": {
+        "consensus": "AGCGCCCCCTGGTGG",
+        "objective_score": 17.962107,
+        "iterations": 33,
+        "converged": true,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.2563,
+          "aligned_orientation": "+"
+        },
+        "strand_counts": {
+          "+": 13,
+          "-": 17
+        },
+        "runtime_s": 0.76081
+      }
+    },
+    "REST": {
+      "num_encode_sequences": 30,
+      "reference_consensus": "TTCAGCACCATGGACAGCGCC",
+      "kmer": {
+        "consensus": "TTTCAGCACCGTGGACAGCCC",
+        "top_kmer_count": 2,
+        "runtime_s": 0.101318
+      },
+      "pwm": {
+        "mean_best_score": 16.8052,
+        "strand_counts": {
+          "+": 21,
+          "-": 9
+        },
+        "runtime_s": 0.003801
+      },
+      "gibbs": {
+        "consensus": "GTCAGCACCGTGGACAGCGCC",
+        "objective_score": 597.375937,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.9311,
+          "aligned_orientation": "+"
+        },
+        "strand_counts": {
+          "+": 19,
+          "-": 11
+        },
+        "runtime_s": 0.159461
+      },
+      "em": {
+        "consensus": "TTCAGCACCATGGACAGCGCC",
+        "objective_score": 82.261587,
+        "iterations": 18,
+        "converged": true,
+        "jaspar_ppm_similarity": {
+          "pearson_r": 0.9666,
+          "aligned_orientation": "+"
+        },
+        "strand_counts": {
+          "+": 19,
+          "-": 11
+        },
+        "runtime_s": 0.338649
+      }
+    }
+  }
+}

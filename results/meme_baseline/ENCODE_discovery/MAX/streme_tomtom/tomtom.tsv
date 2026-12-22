@@ -1,0 +1,13 @@
+Query_ID	Target_ID	Optimal_offset	p-value	E-value	q-value	Overlap	Query_consensus	Target_consensus	Orientation
+1-CACGTG	MAX	0	6.71386e-06	5.37109e-05	5.37109e-05	6	CACGTG	CACGTG	+
+1-CACGTG	EGR1	6	0.307843	2.46275	0.750528	6	CACGTG	TACGCCCACGCATT	+
+1-CACGTG	GABPA	0	0.324407	2.59526	0.750528	6	CACGTG	CACTTCCTGT	+
+1-CACGTG	CTCF	2	0.437386	3.49909	0.750528	6	CACGTG	GCCACCAGGGGGCGC	+
+1-CACGTG	ATF2	2	0.46908	3.75264	0.750528	6	CACGTG	ATGAGGTCAT	+
+1-CACGTG	ELF1	6	0.638006	5.10405	0.850675	6	CACGTG	AACCCGGAAGTG	+
+1-CACGTG	YY1	1	0.764694	6.11755	0.873936	6	CACGTG	CAAGATGGCGGC	+
+1-CACGTG	REST	5	0.91849	7.34792	0.91849	6	CACGTG	TTCAGCACCATGGACAGCGCC	+
+
+# Tomtom (Motif Comparison Tool): Version 5.5.8 compiled on Dec 18 2026 at 11:45:36
+# The format of this file is described at https://meme-suite.org/meme/doc/tomtom-output-format.html.
+# tomtom -oc /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/MAX/streme_tomtom -thresh 1 /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/ENCODE_discovery/MAX/streme/streme.txt /Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/jaspar.meme

@@ -1,0 +1,42 @@
+# Positive sequences "/Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/Independent_synthetic/MAX/discovery.fa" - training: 108 hold-out: 12
+# Negative sequences are shuffled primary sequences (2-order) - training: 108 hold-out: 12
+# Estimating background model from control sequences.
+# Background: A 0.247 C 0.253 G 0.253 T 0.247
+# Background order: 2 Background size: 84
+# Using Fisher Exact test for p-values.
+# Building suffix tree of positive and negative sequences...
+# SUFFIXTREE	0.01 seconds 	(cumulative 0.01 seconds)
+# Adding sequence counts and p-values to nodes using depth first search...
+# ADDCOUNTS	0.02 seconds 	(cumulative 0.03 seconds)
+# Sorting 19060 initial seed nodes by p-value...
+# SORTSEEDS	0.01 seconds 	(cumulative 0.03 seconds)
+#   Evaluating the top 25 seeds (out of 19060) of each width in range [3, 6] ...
+
+# EVALUATESEEDS	0.06 seconds 	(cumulative 0.09 seconds)
+# Refining the 4 best evaluated seeds of each width in range [6, 6]
+#   using score-based refinement (100 evaluated seeds)...
+#   Refining evaluated seed 1: CACGTG log_pvalue -21.86 width 6 w0 6
+#   CAND-1-1 w 6 w0 6 'CACGTG' 'CACGTG' sd_pos 23 sd_neg 6 sd_pv -7.51 tr_pos 93 tr_neg 50 tr_pv 3.2e-010 tr_rat 1.8 test_pos 10 test_neg 4 test_pv 1.8e-002 test_rat 2.2 score_threshold 5.5124
+#   Refining evaluated seed 2: ACGTGC log_pvalue -11.73 width 6 w0 6
+#     ITER 1 pvalue 5.1e-008 pos 94 neg 58 score_threshold 4.893
+#   CAND-1-2 w 6 w0 6 'ACGTGC' 'ACGTGC' sd_pos 22 sd_neg 7 sd_pv -6.09 tr_pos 94 tr_neg 58 tr_pv 5.1e-008 tr_rat 1.6 test_pos 8 test_neg 4 test_pv 1.1e-001 test_rat 1.8 score_threshold 4.89313
+#   Refining evaluated seed 3: CGTTAG log_pvalue -7.91 width 6 w0 6
+#     ITER 1 pvalue 1.2e-004 pos 35 neg 12 score_threshold 8.425
+#   CAND-1-3 w 6 w0 6 'CGTTAG' 'CGTTAG' sd_pos 13 sd_neg 1 sd_pv -7.33 tr_pos 35 tr_neg 12 tr_pv 1.2e-004 tr_rat 2.8 test_pos 2 test_neg 3 test_pv 8.4e-001 test_rat 0.8 score_threshold 8.42485
+#   Refining evaluated seed 4: CGGTTC log_pvalue -7.81 width 6 w0 6
+#   CAND-1-4 w 6 w0 6 'CGGTTC' 'CGGTTC' sd_pos 10 sd_neg 1 sd_pv -5.32 tr_pos 20 tr_neg 4 tr_pv 4.1e-004 tr_rat 4.2 test_pos 1 test_neg 2 test_pv 8.9e-001 test_rat 0.7 score_threshold 6.30331
+# Testing palindromic version of model: pal log_pvalue -21.857 non-pal log_pvalue -21.857 log_pvalue_ratio 1.000 ED 0.000...
+# Using palindromic version of final model (1.000 >= 0.850 AND 0.000 <= 5.000)...
+#  Refining final model: 'CACGTG' 'CACGTG'
+# REFINESEEDS	0.01 seconds 	(cumulative 0.10 seconds)
+# BEST-1 'CACGTG' 'CACGTG' w 6 start_w 6 pos_count 93 neg_count 50 train_pvalue 3.2e-010 train_ratio 1.8 test_pos 10 test_neg 4 test_pvalue 1.8e-002 test_ratio 2.2 score_thr 5.51
+
+# FINDBESTMODEL	0.00 seconds 	(cumulative 0.10 seconds)
+# Erasing 122 positive and 75 negative matches to the motif from seed: CACGTG
+# Positive sequences "/Users/baris/Desktop/NodeFlow/MotifLab/results/meme_baseline/Independent_synthetic/MAX/discovery.fa" - training: 108 hold-out: 12
+# Negative sequences are shuffled primary sequences (2-order) - training: 108 hold-out: 12
+# Estimating background model from control sequences.
+# Background: A 0.247 C 0.253 G 0.253 T 0.247
+# Background order: 2 Background size: 84
+# Using Fisher Exact test for p-values.
+# Freeing storage...

@@ -1,0 +1,339 @@
+{
+  "hashes_sha256": {
+    "train": "0a443068918a954703772e3dc1635b218d05b77d356766c86797a253e767ad7e",
+    "val": "41b599b26400c950804507e1868e65d18171ae3695ae5d752a573439f3af381a",
+    "test": "b52012a515134610b1e123b451d79251b51d374d08b1b8afbd51792b97e8cb7b",
+    "test_mutation_variants": "36623377dc4f1f9c88a1753265c1ec2b5c0755400c2c8a6352b4f816da10da31",
+    "D2_train": "3abd6cf493a15fd9d2968719d0cdc52c2fc7536e421235847dde531798b2342d",
+    "D3_train": "94f32e08d6481c03bfe1e0646a7a650c63f7f2726e72d05603809fef32ab21da",
+    "D2_BIO_train": "c7f3f3f0ce101e84bf995044dca116d14d0555239d63962ad0897b1997b33b91",
+    "val_bio_challenging": "e3abd395e94c82a8172b221fcf8f12c8c20e7e037cfcf1f21673309305394874",
+    "encode": "29feb54e252e4020b695a0ae59047e01685cf886751852874be2c656ec57cf1d"
+  },
+  "table_audits": {
+    "train": {
+      "name": "train",
+      "rows": 2100,
+      "positives": 1680,
+      "negatives": 420,
+      "seq_lengths": [
+        128
+      ],
+      "exact_internal_duplicates": 0,
+      "canonical_rc_internal_duplicates": 0,
+      "coord_errors": 0,
+      "mask_errors": 0,
+      "slice_errors": 0,
+      "mutation_metadata_errors": 0,
+      "strand_counts": {},
+      "gc_mean": 0.5096,
+      "gc_std": 0.0442
+    },
+    "val": {
+      "name": "val",
+      "rows": 450,
+      "positives": 360,
+      "negatives": 90,
+      "seq_lengths": [
+        128
+      ],
+      "exact_internal_duplicates": 0,
+      "canonical_rc_internal_duplicates": 0,
+      "coord_errors": 0,
+      "mask_errors": 0,
+      "slice_errors": 0,
+      "mutation_metadata_errors": 0,
+      "strand_counts": {},
+      "gc_mean": 0.5096,
+      "gc_std": 0.0426
+    },
+    "test": {
+      "name": "test",
+      "rows": 450,
+      "positives": 360,
+      "negatives": 90,
+      "seq_lengths": [
+        128
+      ],
+      "exact_internal_duplicates": 0,
+      "canonical_rc_internal_duplicates": 0,
+      "coord_errors": 0,
+      "mask_errors": 0,
+      "slice_errors": 0,
+      "mutation_metadata_errors": 0,
+      "strand_counts": {},
+      "gc_mean": 0.5107,
+      "gc_std": 0.0437
+    },
+    "test_mutation_variants": {
+      "name": "test_mutation_variants",
+      "rows": 1440,
+      "positives": 1440,
+      "negatives": 0,
+      "seq_lengths": [
+        128
+      ],
+      "exact_internal_duplicates": 9,
+      "canonical_rc_internal_duplicates": 9,
+      "coord_errors": 0,
+      "mask_errors": 0,
+      "slice_errors": 0,
+      "mutation_metadata_errors": 0,
+      "strand_counts": {},
+      "gc_mean": 0.5131,
+      "gc_std": 0.0436
+    },
+    "D2_train": {
+      "name": "D2_train",
+      "rows": 10000,
+      "positives": 8000,
+      "negatives": 2000,
+      "seq_lengths": [
+        128
+      ],
+      "exact_internal_duplicates": 0,
+      "canonical_rc_internal_duplicates": 0,
+      "coord_errors": 0,
+      "mask_errors": 0,
+      "slice_errors": 0,
+      "mutation_metadata_errors": 0,
+      "strand_counts": {},
+      "gc_mean": 0.5096,
+      "gc_std": 0.0446
+    },
+    "D3_train": {
+      "name": "D3_train",
+      "rows": 30000,
+      "positives": 24000,
+      "negatives": 6000,
+      "seq_lengths": [
+        128
+      ],
+      "exact_internal_duplicates": 0,
+      "canonical_rc_internal_duplicates": 0,
+      "coord_errors": 0,
+      "mask_errors": 0,
+      "slice_errors": 0,
+      "mutation_metadata_errors": 0,
+      "strand_counts": {},
+      "gc_mean": 0.5096,
+      "gc_std": 0.0445
+    },
+    "D2_BIO_train": {
+      "name": "D2_BIO_train",
+      "rows": 10000,
+      "positives": 8000,
+      "negatives": 2000,
+      "seq_lengths": [
+        128
+      ],
+      "exact_internal_duplicates": 0,
+      "canonical_rc_internal_duplicates": 0,
+      "coord_errors": 0,
+      "mask_errors": 0,
+      "slice_errors": 0,
+      "mutation_metadata_errors": 6,
+      "strand_counts": {
+        ".": 2000,
+        "+": 4004,
+        "-": 3996
+      },
+      "gc_mean": 0.5361,
+      "gc_std": 0.1117
+    },
+    "val_bio_challenging": {
+      "name": "val_bio_challenging",
+      "rows": 450,
+      "positives": 360,
+      "negatives": 90,
+      "seq_lengths": [
+        128
+      ],
+      "exact_internal_duplicates": 0,
+      "canonical_rc_internal_duplicates": 0,
+      "coord_errors": 0,
+      "mask_errors": 0,
+      "slice_errors": 0,
+      "mutation_metadata_errors": 0,
+      "strand_counts": {
+        "-": 180,
+        ".": 90,
+        "+": 180
+      },
+      "gc_mean": 0.5296,
+      "gc_std": 0.1061
+    },
+    "encode": {
+      "name": "encode",
+      "rows": 600,
+      "positives": 600,
+      "negatives": 0,
+      "seq_lengths": [
+        128
+      ],
+      "exact_internal_duplicates": 0,
+      "canonical_rc_internal_duplicates": 0,
+      "coord_errors": 0,
+      "mask_errors": 0,
+      "slice_errors": 0,
+      "mutation_metadata_errors": 0,
+      "strand_counts": {},
+      "gc_mean": 0.658,
+      "gc_std": 0.0773
+    }
+  },
+  "d3_bio_status": {
+    "present_locally": false,
+    "recorded_colab_dataset_hash": "d19f466892f6546a9a68bd1eaedaea7c7d38679f3868d03fc76a0a55fd670def",
+    "recorded_colab_n_train": null,
+    "direct_local_leakage_verifiable": false,
+    "audit_note": "D3_BIO_train.csv was generated and cached on Google Colab Drive (seed=3027 extending D2_BIO_train.csv) and excluded from MotifLab_Colab_Results.zip to keep exports lightweight. Because MotifLab_Colab.zip intentionally excluded synthetic_dataset_test.csv, extend_biological_dataset_nested checked D2_BIO and val_bio_challenging on Colab, not synthetic_dataset_test.csv directly (collision probability for random 128-bp Markov sequences is ~4^-128, but direct local sequence-level verification requires downloading D3_BIO_train.csv from Drive or regenerating it deterministically with seed=3027)."
+  },
+  "cross_split_leakage": {
+    "train_vs_val": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "train_vs_test": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "val_vs_test": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "D2_train_vs_val": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "D2_train_vs_test": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "D3_train_vs_val": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "D3_train_vs_test": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "D2_BIO_train_vs_val": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "D2_BIO_train_vs_test": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "D2_BIO_train_vs_val_bio_challenging": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "val_bio_challenging_vs_test": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "encode_vs_train": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "encode_vs_val": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "encode_vs_test": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    },
+    "encode_vs_D2_BIO_train": {
+      "exact_overlap": 0,
+      "rc_overlap": 0
+    }
+  },
+  "jaspar_profiles": {
+    "MAX": {
+      "jaspar_id": "MA0058.4",
+      "length": 6,
+      "consensus": "CACGTG",
+      "ppm_col_sum_min": 0.9999999999999999,
+      "ppm_col_sum_max": 1.0,
+      "ppm_normalized_ok": true,
+      "total_ic_bits": 10.8926
+    },
+    "CTCF": {
+      "jaspar_id": "MA0139.2",
+      "length": 15,
+      "consensus": "GCCACCAGGGGGCGC",
+      "ppm_col_sum_min": 0.9999999999999999,
+      "ppm_col_sum_max": 1.0,
+      "ppm_normalized_ok": true,
+      "total_ic_bits": 16.0903
+    },
+    "REST": {
+      "jaspar_id": "MA0138.2",
+      "length": 21,
+      "consensus": "TTCAGCACCATGGACAGCGCC",
+      "ppm_col_sum_min": 0.9999999999999999,
+      "ppm_col_sum_max": 1.0,
+      "ppm_normalized_ok": true,
+      "total_ic_bits": 23.0585
+    }
+  },
+  "hard_negative_pwm_screening": {
+    "D2_BIO_train": {
+      "n_negatives_total": 2000,
+      "n_audited": 300,
+      "negative_categories_sample": {
+        "easy_var_gc": 155,
+        "hard_mutated_decoy": 41,
+        "hard_shuffled_motif": 39,
+        "hard_dinuc_shuffled": 34,
+        "hard_low_complexity": 31
+      },
+      "hits_ge_85pct_max_pwm": {
+        "MAX": 0,
+        "CTCF": 0,
+        "REST": 0
+      }
+    },
+    "val_bio_challenging": {
+      "n_negatives_total": 90,
+      "n_audited": 90,
+      "negative_categories_sample": {
+        "easy_var_gc": 45,
+        "hard_mutated_decoy": 12,
+        "hard_low_complexity": 11,
+        "hard_shuffled_motif": 11,
+        "hard_dinuc_shuffled": 11
+      },
+      "hits_ge_85pct_max_pwm": {
+        "MAX": 0,
+        "CTCF": 0,
+        "REST": 0
+      }
+    }
+  },
+  "encode_isolation": {
+    "n_encode_sequences": 600,
+    "tfs": {
+      "MAX": 200,
+      "CTCF": 200,
+      "REST": 200
+    },
+    "used_in_transformer_training": false,
+    "used_in_hyperparameter_selection": false,
+    "used_in_threshold_calibration": false,
+    "note": "ENCODE K562 GRCh38 (600 seqs) was strictly isolated for label-free biological evaluation only.",
+    "sources_metadata_keys": [
+      "retrieved_at",
+      "genome_assembly",
+      "sequence_length",
+      "max_n_fraction",
+      "total_sequences",
+      "ground_truth_motif_labels",
+      "note",
+      "sources"
+    ]
+  }
+}
