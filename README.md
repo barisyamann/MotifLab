@@ -2,73 +2,48 @@
 
 **Hybrid DNA Motif Discovery Using Custom Transformer-Guided Gibbs Sampling**
 
-Bioinformatics dersi, bireysel proje (Group 18).
+CENG461 Bioinformatics · Individual project · Group 18
 
-## Projenin amacı
+MotifLab looks for short DNA patterns where transcription factors may bind. The project asks whether a Transformer can help Gibbs sampling find a motif by suggesting where to start and guiding later updates.
 
-DNA dizilerinde transkripsiyon faktörlerinin bağlandığı kısa örüntüleri (motifleri) bulmak. Projede klasik motif keşif algoritmaları uygulanıyor ve özel bir Transformer ile birleştirilerek Gibbs Sampling'in başlangıç seçimi ve yakınsaması inceleniyor.
+[Technical report](submission/MotifLab_Gazi_Report.pdf) · [Slides](submission/MotifLab_Presentation.pdf) · [Setup and datasets](submission/Execution_and_Data.md) · [Experiment scripts](scripts/README.md)
 
-## Çalıştırma
+## Run the demo
+
+Open a terminal in the folder that contains `main.py`. The project includes a trained model that runs on a CPU. These commands use macOS or Linux.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-Küçük bir DNA grubu üzerinde bütün algoritmaları denemek için:
-
-```bash
+python -m pip install -r requirements.txt
 python main.py
 ```
 
-Belirli bir algoritmayı incelemek için:
+On Windows, use `py -m venv .venv` and activate the environment with `.venv\Scripts\Activate.ps1` in PowerShell.
+
+The terminal demo compares seven methods on a small validation sample. The full experiments use separate test data. Sample size and random Gibbs updates can change the ranking.
+
+To inspect predictions in a browser, run the following command.
+
+```bash
+python -m streamlit run app.py
+```
+
+The interface uses Turkish labels. Select MAX and click **Motifi keşfet** (Find the motif). On synthetic data, teal marks the predicted region and purple marks the true region. Select a different method and run it on the same sequences to compare the predictions.
+
+## Compare Gibbs methods
+
+Run these commands in order to compare random initialization, guided initialization and guidance at every update.
 
 ```bash
 python main.py --method M3 --tf MAX
-python main.py --method M6 --tf CTCF
-python main.py --method M6 --tf CTCF --beta 0  # M6a: sadece başlangıç
+python main.py --method M6 --tf MAX --beta 0
+python main.py --method M6 --tf MAX --beta 1
 ```
 
-Bu örnekler validation grubundan küçük bir DNA örneklemi kullanır. Tam deney sonuçları `results/` klasöründedir.
-
-Arayüz ve testler:
-
-```bash
-streamlit run app.py
-pytest -q
-```
-
-## Dosya düzeni
-
-```text
-MotifLab_Teslim/
-├── main.py        # Terminal demosu
-├── app.py         # Streamlit arayüzü
-├── src/
-│   ├── classical/ # K-mer, PWM, Gibbs, EM
-│   ├── models/    # Transformer ve attention
-│   ├── hybrid/    # M6 ve M7
-│   ├── discovery.py
-│   └── ...        # Veri, eğitim ve değerlendirme
-├── ui/            # Arayüz ekranları
-├── scripts/       # Veri hazırlama, eğitim ve deneyler
-├── data/          # Sentetik DNA, JASPAR ve ENCODE
-├── checkpoints/   # Eğitilmiş final Transformer
-├── results/       # Raporlanan deney sonuçları
-├── tests/         # Otomatik testler
-└── submission/    # Rapor, sunum ve çalışma rehberi
-```
-
-Kodları main.py veya app.py ile takip etmeye başlayabilirsin. İkisi de src/discovery.py içindeki discover_motif fonksiyonuna ulaşır.
-
-Final modelin ağırlıkları checkpoints/M5_V10_D3_BIO/transformer_best.pt dosyasında bulunur. Klasör adı, deney kayıtlarındaki model kimliğiyle aynıdır.
-
-## Algoritmalar
-
-| Model | Yöntem | Kaynak kod |
+| ID | Method | Implementation |
 |---|---|---|
-| M1 | K-mer analizi | [kmer.py](src/classical/kmer.py) |
+| M1 | K-mer counting | [kmer.py](src/classical/kmer.py) |
 | M2 | Position Weight Matrix | [pwm.py](src/classical/pwm.py) |
 | M3 | Gibbs Sampling | [gibbs.py](src/classical/gibbs.py) |
 | M4 | Expectation-Maximization | [em.py](src/classical/em.py) |
@@ -76,34 +51,58 @@ Final modelin ağırlıkları checkpoints/M5_V10_D3_BIO/transformer_best.pt dosy
 | M6 | Transformer-guided Gibbs | [transformer_guided_gibbs.py](src/hybrid/transformer_guided_gibbs.py) |
 | M7 | Adaptive guided Gibbs | [adaptive_gibbs.py](src/hybrid/adaptive_gibbs.py) |
 
-M6a, Transformer'ın ürettiği konum olasılıklarıyla Gibbs Sampling'i başlatır. M6b bu olasılıkları örnekleme skorlarına da ekler. M7 aynı Gibbs döngüsünde rehberlik ağırlığını güven skoruna göre değiştirir.
+M6a uses Transformer predictions to choose starting positions. M6b also uses these predictions during each Gibbs update. M7 adjusts the strength of this guidance based on model confidence.
 
-## Temel deney sonuçları
+## Independent detection results
 
-Bağımsız sentetik testte motif profilleri eğitim grubundan çıkarılır, tespit eşikleri validation verisinde belirlenir ve ayrı test dizileri değerlendirilir.
+The experiment uses training sequences to learn motif profiles and validation sequences to set detection thresholds. The test set contains 360 sequences with a motif and 90 without one. Each factor uses its own 120 positive examples and the same 90 negative examples. The table shows averages across MAX, CTCF and REST.
 
-| Yöntem | Base-level F1 | Exact start | Negatif false positive |
+| Method | Base-level F1 | Exact start rate | False positive rate |
 |---|---:|---:|---:|
-| Reference PWM | 0.7453 | %71.11 | %19.26 |
-| Standard Gibbs | 0.2547 | %0.00 | %79.63 |
-| EM | 0.5488 | %5.28 | %44.44 |
-| Transformer | 0.6214 | %72.50 | %66.30 |
-| M6a | 0.7221 | %71.39 | %26.30 |
-| M6b | 0.7356 | %72.50 | %22.59 |
-| M7 | 0.7356 | %72.50 | %22.59 |
-| MEME | 0.6896 | %50.83 | %31.48 |
-| STREME | 0.6289 | %19.72 | %35.56 |
+| K-mer | 0.2872 | 20.56% | 78.52% |
+| Reference PWM | 0.7453 | 71.11% | 19.26% |
+| Standard Gibbs | 0.2547 | 0.00% | 79.63% |
+| EM | 0.5488 | 5.28% | 44.44% |
+| Transformer | 0.6214 | 72.50% | 66.30% |
+| M6a | 0.7221 | 71.39% | 26.30% |
+| M6b | 0.7356 | 72.50% | 22.59% |
+| M7 | 0.7356 | 72.50% | 22.59% |
+| MEME | 0.6896 | 50.83% | 31.48% |
+| STREME | 0.6289 | 19.72% | 35.56% |
 
-Eğitimde kullanılan MAX, CTCF ve REST için M6b'nin F1 avantajı Transformer'a göre yaklaşık 0.114'tür. 2.000 bootstrap örneklemesinde %95 güven aralığı [0.082, 0.147] olarak hesaplanmıştır. Yeni TF'lerde genelleme sınırlıdır. M7 ile M6b bağımsız testte aynı sonucu vermiştir. Gerçek ENCODE verisinde JASPAR profil benzerliği ve summit yakınlığı değerlendirilir.
+M6b increased base-level F1 by 11.4 percentage points over the Transformer. The 95% confidence interval was 8.2 to 14.7 points across 2,000 paired bootstrap samples. Both methods found the exact start in 72.5% of positive sequences. M6b raised fewer false alarms on negative sequences.
 
-Ayrıntılar [27 sayfalık İngilizce teknik raporda](submission/MotifLab_Gazi_Report_EN_FINAL.pdf) yer alır.
+Performance was weaker on new transcription factors. For real ENCODE data, the project measures similarity to JASPAR profiles and distance to the ChIP-seq peak summit. Exact motif positions are unknown in these data.
 
-## Deney ve eğitim komutları
+[Saved results](results/independent_benchmark/summary.csv) · [Results by factor](results/independent_benchmark/per_tf.csv)
+
+## Project structure
+
+Both [main.py](main.py) and [app.py](app.py) call `discover_motif` in [src/discovery.py](src/discovery.py).
+
+| Folder | Contents |
+|---|---|
+| `src/` | Classical methods, Transformer, hybrid sampling, training and evaluation |
+| `ui/` | Streamlit screens and DNA alignment views |
+| `scripts/` | Data preparation, training, experiments and figures |
+| `data/` | Synthetic sequences, JASPAR profiles and ENCODE data |
+| `checkpoints/` | Trained model at `M5_V10_D3_BIO/transformer_best.pt` |
+| `results/` | Saved predictions, metrics and plots |
+| `tests/` | Automated tests |
+| `submission/` | Report, slides, execution instructions and study guide |
+
+## Tests and experiments
+
+Run the test suite from the project root.
+
+```bash
+python -m pytest -q
+```
+
+The first two scripts below regenerate benchmark files. The last one trains a new model and saves its weights in `checkpoints/retrained/`.
 
 ```bash
 python scripts/experiments/run_final_benchmark.py
 python scripts/experiments/run_independent_benchmark.py
 python scripts/training/train_transformer.py
 ```
-
-Eğitim komutu yeni ağırlıkları checkpoints/retrained klasörüne yazar. Kayıtlı deneyler final modelin ağırlıklarını kullanır. Diğer deneylerin komutları scripts/README.md içinde yer alır.

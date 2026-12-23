@@ -4,7 +4,7 @@ CENG461 Bioinformatics · Group 18 · Individual term project · W14 (25 Decembe
 
 ## Run the project
 
-Unzip `MotifLab_Teslim.zip`, open the `MotifLab_Teslim` folder and run the following commands in that folder. Python 3.14 was used for the local verification. The requirements file lists the runtime dependencies, and `requirements-lock.txt` records the local environment.
+After cloning the repository or extracting the submission archive, open the folder containing `main.py` and run the following commands. Python 3.14 was used for the local verification. The requirements file lists the runtime dependencies, and `requirements-lock.txt` records the local environment.
 
 ```bash
 python3 -m venv .venv

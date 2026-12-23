@@ -1,173 +1,171 @@
-# CENG461 — MotifLab sunum ve sözlü sınav hazırlığı
+# MotifLab presentation and Q&A guide
 
-**W14 — 25 Aralık 2026 · Group 18**
+CENG461 · Group 18 · Week 14 · 25 December 2026
 
-**Prova rotası:** Motifi göster → pencereleri karşılaştır → modele başlangıç sordur → iki deneyi açıkla → canlı örneği göster.
-  
-18 slayt için hedef süre 11–13 dakika. İlk üç slayta 2 dakika, yöntemlere 5 dakika, ölçüm ve sonuçlara 2–3 dakika, canlı demo ve kapanışa 2–3 dakika ayır. PowerPoint Sunucu Görünümü’nde her slaytın Türkçe işareti ve kısa İngilizce anlatımı var. Prova ederken önce yalnızca renkli örneğe bakarak anlatmayı dene.
+Allow 11–13 minutes for the 18 slides. Spend about two minutes on the problem, five on the methods, two to three on the results and two to three on the demo and conclusion. PowerPoint Presenter View includes Turkish prompts and short English explanations. Try each slide once using only the figure as a cue.
 
-- **1.** Renkli altı harfi göster.
-- **2.** Üç dizide renkli bölgeyi göster.
-- **3.** Sentetik diziden gerçek DNA’ya geç.
-- **4.** Soldaki üç pencereyi sırayla göster.
-- **5.** İlk ve son satırın eşit skorunu göster.
-- **6.** İki uzun çubuğu ve seçilen son pencereyi göster.
-- **7.** İlk ve son C harfini işaret et.
-- **8.** Kutuları soldan sağa izle.
-- **9.** G çubuğunu göster.
-- **10.** İki renkli pencerenin yerini karşılaştır.
-- **11.** Önce iki eşit PWM ağırlığını, sonra yüzde 80 çubuğunu göster.
-- **12.** 98/2 ile 55/45 çiftlerini göster.
-- **13.** Mor ve turkuaz bölgenin başlangıçlarını işaret et.
-- **14.** 1 ve 291 sayılarını göster.
-- **15.** Sağdaki iki çubuğu göster.
-- **16.** Sağdaki FOXA1 satırını göster.
-- **17.** MAX seç. Aynı grupta önce Gibbs, sonra hibriti çalıştır.
-- **18.** Başlangıç fikrine geri dön ve tek bir gelecek adımını söyle.
+## Slide prompts
 
-## Canlı demo provası
+1. Point to the six colored letters.
+2. Find the shared pattern in the three sequences.
+3. Explain how synthetic DNA and real DNA answer different questions.
+4. Read the three windows from left to right.
+5. Show why the first and last windows have equal scores.
+6. Point to the two tall bars and the selected window.
+7. Add the weights of the two windows that start with C.
+8. Follow the model diagram from left to right.
+9. Point to G and explain why it gets the largest weight.
+10. Compare the two starting positions.
+11. Start with the equal PWM weights, then point to the 80% bar.
+12. Compare the 98/2 and 55/45 predictions.
+13. Point to the start of each colored region.
+14. Compare 1 and 291 correct starts out of 360.
+15. Show the two false positive rates on the right.
+16. Read the FOXA1 row and discuss transfer to new factors.
+17. Run Gibbs and the hybrid on the same MAX sequences.
+18. Return to the starting position and suggest one next step.
 
-1. Sunumdan önce terminalde proje klasöründe `source .venv/bin/activate` ve `streamlit run app.py` komutlarını çalıştır. Tarayıcıda uygulamayı aç.
-2. Motif keşfi sekmesinde Sentetik test, MAX, 6 bp ve 24 dizi seç. İlk olarak M3 seçip çalıştır. Konsensüsü, tahmin edilen aralığı ve F1'i göster.
-3. Aynı DNA grubunda M6a veya M6b'yi çalıştır. Sonucun gerçekten ekranda üretilmesini bekle. Eşleşme filtresinden önce tam eşleşme, sonra örtüşmeyen bir örnek seç. Turkuaz tahmini ve mor gerçek aralığı göster. Yüksek profil benzerliğinin her dizide doğru konumu garanti etmediğini açıkla. M6a'nın başlangıç konumlarından, M6b'nin örnekleme skorlarından yararlandığını belirt.
-4. Deney sonuçları sekmesini aç. Bağımsız motif tespiti tablosunda tam test skorlarını göster. Canlı küçük örnek grubunun skoruyla tam benchmark'ı karıştırma.
-5. Tarayıcı sorunu olursa hazır terminal komutu: `python main.py --method M6 --tf MAX` . Sunumdaki kayıtlı grafiklerle karşılaştırmayı tamamla.
+## Live demo
 
-## Bilmen gereken soru-cevaplar
+1. Run `source .venv/bin/activate` and `python -m streamlit run app.py` from the project root.
+2. Choose synthetic test data, MAX, a width of six bases and 24 sequences. Run M3. Show the consensus, predicted region and F1.
+3. Run M6a or M6b on the same group. Use the filter to show an exact match and a missed region if available. Teal marks the prediction and purple marks the true region. A strong overall profile can still miss an individual site.
+4. Open the experiment results and show the full independent test. Explain why the small demo can give a different ranking.
+5. If the browser is unavailable, run `python main.py --method M6 --tf MAX` and use the saved charts in the slides.
 
-### Biyoloji ve veri
+## Biology and data
 
-**1. DNA motifi nedir?**
+**1. What is a DNA motif?**
 
-Kısa, biyolojik işlevle ilişkili ve değişken örnekleri bulunan bir nükleotid örüntüsüdür. TF motiflerinde her pozisyonun baz tercihi bir olasılık matrisiyle gösterilebilir.
+A motif is a short pattern linked to a biological function. A probability matrix describes which bases occur most often at each position.
 
-**2. Transcription factor ve TFBS nedir?**
+**2. What are a TF and a TFBS?**
 
-TF, belirli DNA bölgelerine bağlanarak gen ekspresyonunun düzenlenmesinde rol oynayan proteindir. TFBS, bu bağlanmayla ilişkili DNA bölgesidir.
+A transcription factor (TF) is a protein that helps control gene expression by binding to DNA. A transcription factor binding site (TFBS) is the DNA region where it binds.
 
-**3. JASPAR ve ENCODE farklı hangi bilgiyi sağlar?**
+**3. What do JASPAR and ENCODE provide?**
 
-JASPAR, TF bağlanma tercihlerinin pozisyon frekans matrislerini sağlar. ENCODE ChIP-seq dosyaları deneysel bağlanma zenginleşmesini gösterir. Sentetik eğitim örnekleri JASPAR profillerinden; gerçek biyolojik değerlendirme ENCODE genom bölgelerinden üretilir.
+JASPAR provides binding profiles used to generate synthetic motifs. ENCODE provides ChIP-seq regions for testing on real DNA.
 
-**4. Neden sentetik DNA kullanıyorsun?**
+**4. Why use synthetic DNA?**
 
-Motifin başlangıç konumu, genişliği, mutasyonu ve gerçek maskesi üretim sırasında bilinir. Bu sayede kesin lokalizasyon metrikleri hesaplanabilir. Gerçek ChIP-seq peak summit kesin motif başlangıcı etiketi değildir.
+The generator records the motif start, width, mutations and true mask. This makes exact scoring possible. A ChIP-seq peak summit gives an approximate location.
 
-**5. Reverse complement neden var?**
+**5. Why use the reverse complement?**
 
-DNA zincirleri ters yönlü ve tamamlayıcıdır. A↔T, C↔G. Dizinin ters tamamlayıcısını alınca [s,e) aralığı [L−e,L−s) olur. Model iki yönün logitlerini uygun koordinatlarda ortalar; klasik taramalar iki yönü inceleyebilir.
+The two strands run in opposite directions. A pairs with T and C with G. For a sequence of length L, the interval [s, e) becomes [L − e, L − s). The model can average logits after aligning both orientations. Classical methods can scan both strands.
 
-**6. Data leakage kontrolü nasıl yapıldı?**
+**6. How did you check for data leakage?**
 
-Train, validation ve test ayrı tutuldu. Nihai 30K eğitim seti yeniden üretildi ve checkpoint içindeki tensor hash ile eşleşti. Validation ve test ile exact/RC örtüşme sıfır. Bağımsız testte PWM eğitim grubunda çıkarılır, eşik validation üzerinde seçilir ve testte dondurulmuş halde kullanılır.
+Training, validation and test sets were separate. The recovered training data matched the checkpoint tensor hash. The 30,000 training sequences had no exact or reverse-complement matches in validation or test data. Independent detection used fixed profiles and thresholds at test time.
 
-### Klasik algoritmalar
+## Classical methods
 
-**7. Bir 128 bp dizide 6-mer pencere sayısı kaçtır?**
+**7. How many six-base windows fit in 128 bases?**
 
-128−6+1=123. K-mer sayımı gözlenen pencereleri sözlükte tutar; tüm 4^k uzayını oluşturmaz.
+128 − 6 + 1 = 123. A dictionary stores observed words, so there is no need to generate all 4ᵏ possibilities.
 
-**8. PFM, PPM ve PWM farkı?**
+**8. How do PFM, PPM and PWM differ?**
 
-PFM sütunlardaki baz sayımları, PPM normalize edilmiş olasılıklar, PWM ise arka plan olasılığına göre log₂-odds skorudur. PWM(b,j)=log₂(PPM(b,j)/B(b)). Bir pencere skoru ilgili sütunların toplamıdır.
+A PFM counts bases by column. A PPM converts counts to probabilities. A PWM scores each base against the background using `log₂(PPM(b,j) / B(b))`. Add the column scores to score a window.
 
-**9. Pseudocount neyi çözer?**
+**9. Why add a pseudocount?**
 
-Sıfır gözlemden kaynaklanan sıfır olasılıkları engeller. P(b,j)=(C(b,j)+α)/(Σ C+4α). α=1 Gibbs deneylerinde kullanılmıştır.
+It gives an unseen base a positive probability. For a column with N observations, use `(count + α) / (N + 4α)`. The Gibbs experiments used α = 1.
 
-**10. Gibbs Sampling adımları neler?**
+**10. How does Gibbs sampling work?**
 
-Her diziden başlangıç penceresi seç; bir diziyi çıkar; diğerleriyle PFM/PPM/PWM hesapla; bütün adayları skorla; base-2 normalize edilmiş dağılımdan yeni konum örnekle; PFM'yi güncelle. En yüksek PWM amaç skoruna sahip hizalamayı sakla.
+Choose one window per sequence. Leave one sequence out, build a profile from the others and score its possible starts. Normalize the weights 2^score, draw a new start and update the counts. Repeat and keep the best alignment by the PWM objective.
 
-**11. Neden en iyi konumu direkt seçmiyorsun?**
+**11. Why sample a position?**
 
-Gibbs olasılıksal örnekleme yapar. Alternatif konumları araştırabilme şansı vardır. Büyük olasılıklı adayların seçilme ihtimali daha yüksektir.
+Sampling gives stronger candidates a higher chance while allowing the search to explore other positions.
 
-**12. EM ile Gibbs farkı?**
+**12. How does EM differ from Gibbs?**
 
-EM bütün aday konumlar için soft responsibilities hesaplar, ardından ağırlıklı PFM oluşturur. Gibbs her adımda bir konum örnekler ve günceller. İki yöntemde de lokal optimum ve initialization etkisi olabilir.
+EM gives every candidate a probability and builds a weighted count matrix. Gibbs draws one position per update. Both depend on their starting points and can settle near a local optimum.
 
-**13. Iteration, sweep ve restart ne demek?**
+**13. What are an iteration, a sweep and a restart?**
 
-Iteration bir dizi konumu güncellemesidir. Sweep N adet güncellemedir. Restart bağımsız yeni başlangıçtır. Orijinal benchmark 120 pozitif/TF, 600 iteration ve 3 restart kullanır, yani restart başına 5 sweep.
+An iteration updates one sequence. A sweep is N updates for N sequences. A restart begins a new search. With 120 positives per factor, 600 updates equal five sweeps per restart. The benchmark used three restarts.
 
-### Transformer ve hibrit yöntem
+## Transformer and hybrid methods
 
-**14. Tokenization ve embedding farkı?**
+**14. How do tokenization and embedding work?**
 
-Tokenization kimlik atar (A=0,C=1,G=2,T=3,N=4). Embedding öğrenilebilir vektör atar. Merkezlenmiş 1/3/5-mer'ler 16+24+24=64 boyut verir, linear projection bunu 96 boyuta taşır.
+Tokenization assigns IDs from 0 to 4 to A, C, G, T and N. Embeddings turn tokens into learned vectors. Centered 1-, 3- and 5-mers give 16 + 24 + 24 = 64 features. A linear layer maps them to 96 features.
 
-**15. Q, K, V ne işe yarar?**
+**15. What are queries, keys and values?**
 
-X embedding'lerinden üç ayrı öğrenilebilir projection ile Q,K,V çıkarılır. QKᵀ ile benzerlik hesaplanır, √d_k ile ölçeklenir, relative bias ve mask eklenir. Softmax ağırlıkları V ile çarpılarak bağlamsal pozisyon temsili elde edilir.
+Three learned projections produce Q, K and V. The model computes QKᵀ, scales by the square root of the key dimension and adds a relative position bias and mask. Softmax produces weights that mix the values into a context vector.
 
-**16. Neden 6 attention head?**
+**16. Why use six attention heads?**
 
-96 model boyutu / 6 head = 16 özellik/head. Dört head 24 bp yarıçaplı lokal attention kullanır; iki head globaldir. Üç encoder bloğu vardır. Local mask uzak konumları skor öncesinde devre dışı bırakır.
+Each head has 96 / 6 = 16 features. Four heads see positions within 24 bases. Two see the full sequence. The model has three encoder blocks.
 
-**17. Transformer nasıl eğitildi?**
+**17. How was the Transformer trained?**
 
-30K sentetik eğitim dizisi; 128 batch size, 0.0005 LR, AdamW. Dört başlık için segmentation, start, end, presence loss ve consistency loss kullanıldı. Validation segmentation loss üzerinden early stopping uygulanıp seed 42 checkpoint'i 8. epoch'ta seçildi. Eğitim 16 epoch sürdü.
+Training used 30,000 synthetic sequences, batches of 128, AdamW and a learning rate of 0.0005. The loss covers segmentation, start, end, presence and consistency. Early stopping used validation segmentation loss. The seed 42 run lasted 16 epochs and selected epoch 8.
 
-**18. M6a tam olarak nedir?**
+**18. What does M6a do?**
 
-Transformer start/end ve segmentation çıktılarından geçerli pencere başlangıçları için normalize edilmiş π(s) dağılımı üretir. İlk restart argmax, diğerleri dağılımdan konum örnekler. β=0 olduğu için Gibbs güncellemeleri yalnızca PWM skorlarıyla yürür.
+The model combines start, end and segmentation predictions into a probability distribution π over valid starts. The first restart uses the most likely start. Later restarts sample from π. With β = 0, Gibbs updates use only PWM scores.
 
-**19. M6b'nin matematiksel formülü nedir?**
+**19. How does M6b change the score?**
 
-S_hybrid = S_PWM + β log₂(max(π(s),10⁻¹²)). p(s) ∝ 2^S_hybrid. β=1 rehberli final ayar, β=0 başlangıç-only. Transformer dondurulmuştur; Gibbs sırasında yeniden eğitilmez. En iyi hizalama klasik PWM amaç skoru ile seçilir.
+`S = S_PWM + β log₂(max(π(s), 10⁻¹²))`. Sampling weights are proportional to 2^S. M6b uses β = 1. The Transformer stays frozen. The PWM objective selects the best alignment.
 
-**20. M7 güveni nasıl hesaplıyor?**
+**20. How does M7 set the guidance strength?**
 
-C = mean(presence) × (1 − mean(normalized entropy)). f=clip((C-c_low)/(c_high-c_low),0,1). β(t)=β_max f²+(β_max f−β_max f²)e^(−a t/T). Düşük güven düşük ağırlık demektir. Modelin yüksek güveni doğruluk garantisi değildir.
+Confidence is the mean presence probability times one minus the mean normalized entropy. The model scales confidence between two thresholds using `f = clip((C − low)/(high − low), 0, 1)`. Guidance follows `β(t) = β_max × (f² + (f − f²) × exp(−at/T))`. Low confidence reduces guidance. A confident model can still be wrong.
 
-**21. M6/M7 negatif dizilerde ne yapıyor?**
+**21. How do M6 and M7 handle sequences without a motif?**
 
-OOPS keşfi pozitif grup varsayımıyla çalışır. Bağımsız karışık testte eğitimde öğrenilen PWM, validation ile kalibre edilen motif tespit eşiğiyle yeni dizilere uygulanır. Skor eşik altındaysa motif yok kararı verilir.
+Group discovery assumes one occurrence per sequence. For independent detection, a profile learned on training positives scans new sequences. A score below the validation threshold gives a negative prediction.
 
-### Deneyler ve dürüst bilimsel yorum
+## Results and limitations
 
-**22. En güçlü sonucun nedir?**
+**22. What was the main result?**
 
-Bağımsız testte F1 M6b=0.7356, M5=0.6214. Yaklaşık 11.4 yüzde puan artış. 2,000 bootstrap çekiminde %95 aralık +8.2–14.7 yüzde puan. Exact-start iki modelde de %72.5. İyileşmenin kapsamı baz F1 ve yanlış pozitif azaltılmasıdır.
+M6b increased independent F1 from 0.6214 to 0.7356 compared with M5. The gain was 11.4 percentage points, with a 95% interval of 8.2 to 14.7 points from 2,000 paired bootstrap samples. Both reached 72.5% exact starts. M6b reduced false positives.
 
-**23. M2 neden bu kadar güçlü?**
+**23. Why is M2 strong?**
 
-M2 doğrudan bilinen JASPAR PWM'sini kullanan referans-bilgili bir baseline. Sentetik motifler de JASPAR'dan üretilmiştir. Ortak profil keşfeden M6'nın benzer sonuç vermesi yararlı, ancak referansla istatistiksel eşdeğerlik kanıtlanmış değildir.
+It uses the known JASPAR profile. Synthetic motifs came from the same source. M6 learns a shared profile. Similar scores alone cannot establish statistical equivalence.
 
-**24. MEME ve STREME'den her zaman daha mı iyi?**
+**24. Which methods performed best across datasets?**
 
-Bağımsız sentetik testte M6b F1 0.7356; MEME 0.6896; STREME 0.6289. Sekiz TF'li gerçek ENCODE profil korelasyonunda MEME 0.9429, M7 0.9252. Hangi yöntemin iyi olduğu veri ve metrikle değişir.
+Independent synthetic F1 was 0.7356 for M6b, 0.6896 for MEME and 0.6289 for STREME. On eight real ENCODE factors, MEME reached a profile correlation of 0.9429 and M7 reached 0.9252.
 
-**25. Görülmemiş TF'lerde sonuçlar nasıl?**
+**25. How well did the model transfer to new factors?**
 
-FOXA1/GATA1 gerçek verisinde EM, M6/M7'den daha iyi. Dört yeni sentetik TF'de M7 exact-start %5.63, kalibrasyonlu M7 %1.46. Üç eğitim ailesinden öğrenilen Transformer yeni ailelerde sınırlı genelleniyor. Bu önemli sınırlamadır.
+EM outperformed M6 and M7 on real FOXA1 and GATA1 data. Across four new synthetic factors, M7 found 5.63% of exact starts and calibrated M7 found 1.46%. Training covered only three motif families.
 
-**26. CNN kontrolü neyi gösterdi?**
+**26. What did the CNN comparison show?**
 
-CNN 452,020, Transformer 452,046 parametre. Aynı 30K eğitim setinde orijinal validation F1 0.5423 vs 0.6989. Biological validation 0.5471 vs 0.7367. Donanım/precision farklı ve CNN tek seed; bu kontrollü kapasite karşılaştırmasıdır, tüm mimari etkenleri tek başına kanıtlamaz.
+The CNN had 452,020 parameters and the Transformer had 452,046. Both used the same 30,000 training sequences. Their F1 scores were 0.5423 and 0.6989 on original validation data, and 0.5471 and 0.7367 on biological validation data. Hardware and precision differed, and the CNN used one seed.
 
-**27. p-value ve bootstrap ne demek?**
+**27. What do the p-value and bootstrap tell us?**
 
-P-value, sıfır hipotezi altında gözlenen kadar uç bir sonucun olasılığıyla ilişkilidir. Orijinal pozitif testte M6b–M5 exact-start ham p=0.0241, Holm-adjusted p=0.0724; çoklu düzeltme sonrası %5 düzeyinde anlamlı değil. Bootstrap, eşli örnekleri yeniden örnekleyerek farkın değişkenliğini tahmin eder. Bu projedeki aralıklar dondurulmuş profillere koşulludur.
+A p-value measures how likely a result at least this extreme would be under the null hypothesis. For M6b versus M5 exact starts in the positive group, the raw p-value was 0.0241. After Holm correction it was 0.0724, above 0.05. The paired bootstrap estimates uncertainty by resampling matched examples while keeping the learned profiles fixed.
 
-**28. JASPAR r=0.9252 neyi gösteriyor?**
+**28. What does r = 0.9252 mean?**
 
-Sekiz TF'nin hizalanmış PPM profillerindeki ortalama Pearson korelasyonu. Motif profilinin referansla benzerliği; gerçek genomdaki başlangıç konumunun %92.52 doğruluğu şeklinde yorumlanamaz.
+It is the mean Pearson correlation of aligned motif profiles for eight factors. It measures agreement with JASPAR. Exact genomic start accuracy requires separate location labels.
 
-**29. Kendi katkın ve kullanılan kütüphaneler nelerdir?**
+**29. What did the project implement and which resources did it use?**
 
-Projede klasik yöntemlerin implementasyonu, custom attention ve M6/M7 entegrasyonu, veri hazırlama ve deney sistemi vardır. JASPAR/ENCODE dış veri kaynakları, PyTorch hesaplama kütüphanesi, MEME/STREME dış karşılaştırma araçlarıdır.
+The implementation covers classical methods, custom attention, hybrid integration, data preparation and evaluation. JASPAR and ENCODE provide data, PyTorch supports model training, and MEME and STREME provide external comparisons.
 
-**30. Gelecek çalışma?**
+**30. What could improve the project?**
 
-Daha çok TF üzerinde eğitim, OOD güven kalibrasyonu, motif genişliği tahmini ve sıfır/bir veya çoklu motif keşfi. Şimdiki kapsam sabit W ve OOPS pozitif grup keşfi.
+Train on more motif families, calibrate confidence on new factors, estimate motif width and allow zero or multiple sites. The current group search assumes a fixed width and one site per positive sequence.
 
-## Prova kontrolü
+## Final rehearsal
 
-- M1, M2, M3 ve M4'ün temel formülünü kendi kelimelerinle açıklayabil.
-- `src/models/attention.py` içerisindeki Q/K/V, matmul, softmax ve context satırlarını göster.
-- `src/hybrid/transformer_guided_gibbs.py` içerisinde prior extraction, initialization ve ortak örnekleme döngüsünü göster.
-- `src/hybrid/adaptive_gibbs.py` içerisindeki entropy, confidence ve beta schedule fonksiyonlarını açıklayabil.
-- Sonuçların hangi veri bölümü ve hangi metrikle elde edildiğini söyle; canlı demo ile kayıtlı benchmark'ı ayır.
-- 10 dakikanın üstünde bir sunum provası yap ve bu 30 sorudan rastgele 5'ini sesli cevapla.
+- Explain M1 through M4 in your own words.
+- Find Q, K, V, matrix multiplication, softmax and context in [attention.py](../src/models/attention.py).
+- Trace the prior, initialization and sampling loop in [transformer_guided_gibbs.py](../src/hybrid/transformer_guided_gibbs.py).
+- Explain entropy, confidence and the guidance schedule in [adaptive_gibbs.py](../src/hybrid/adaptive_gibbs.py).
+- Name the dataset split and metric for each result.
+- Rehearse for at least ten minutes and answer five random questions aloud.
