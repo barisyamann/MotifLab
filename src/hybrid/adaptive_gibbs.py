@@ -3,7 +3,7 @@
 Confidence combines motif-presence probability with prior sharpness (entropy).
 The confidence controls beta, the neural-prior weight. Beta is gradually
 annealed during sampling. The Gibbs loop is shared with M6.
-The experimental results and limits are in submission/MotifLab_Gazi_Report_EN_FINAL.pdf.
+The experimental results and limits are in MotifLab_Report.pdf.
 """
 
 from __future__ import annotations

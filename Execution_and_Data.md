@@ -1,6 +1,6 @@
 # MotifLab — execution and dataset availability
 
-CENG461 Bioinformatics · Group 18 · Individual term project · W14 (25 December 2026)
+CENG461 Bioinformatics · Group 18 · Term project · W14 (25 December 2026)
 
 ## Run the project
 
@@ -42,7 +42,7 @@ python -m pytest -q
 | `scripts/checks/`, `scripts/visuals/` | Statistical analysis and figures |
 | `checkpoints/M5_V10_D3_BIO/transformer_best.pt` | Final frozen Transformer |
 | `results/` | Recorded experiment tables and plots |
-| `submission/` | Technical report and presentation |
+| Project root | Technical report, presentation and this guide |
 
 Reproduce the main analyses as needed (the following scripts write their corresponding result files):
 

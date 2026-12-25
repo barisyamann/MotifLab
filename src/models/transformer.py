@@ -3,7 +3,7 @@
 The final model uses centered 1/3/5-mer embeddings, convolution, three
 Transformer layers and four prediction heads. Configuration options support
 the earlier model variants used in the experiments and saved checkpoints.
-See submission/MotifLab_Gazi_Report_EN_FINAL.pdf for the architecture comparison.
+See MotifLab_Report.pdf for the architecture comparison.
 """
 
 from __future__ import annotations

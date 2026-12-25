@@ -2,34 +2,35 @@
 
 **Hybrid DNA Motif Discovery Using Custom Transformer-Guided Gibbs Sampling**
 
-CENG461 Bioinformatics · Individual project · Group 18
+CENG461 Bioinformatics · Term project · Group 18
 
-MotifLab looks for short DNA patterns where transcription factors may bind. The project asks whether a Transformer can help Gibbs sampling find a motif by suggesting where to start and guiding later updates.
+MotifLab discovers transcription factor motifs in DNA sequences. It compares classical methods with a custom Transformer that proposes motif positions and guides Gibbs sampling.
 
-[Technical report](submission/MotifLab_Gazi_Report.pdf) · [Slides](submission/MotifLab_Presentation.pdf) · [Setup and datasets](submission/Execution_and_Data.md) · [Experiment scripts](scripts/README.md)
+[Technical report](MotifLab_Report.pdf) · [Slides (PDF)](MotifLab_Presentation.pdf) · [Slides (PowerPoint)](MotifLab_Presentation.pptx) · [Setup and datasets](Execution_and_Data.md) · [Experiment scripts](scripts/README.md)
 
-## Run the demo
+## Setup
 
-Open a terminal in the folder that contains `main.py`. The project includes a trained model that runs on a CPU. These commands use macOS or Linux.
+Run these commands from the project root on macOS or Linux. The supplied checkpoint supports CPU inference.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python main.py
 ```
 
-On Windows, use `py -m venv .venv` and activate the environment with `.venv\Scripts\Activate.ps1` in PowerShell.
+On Windows, create the environment with `py -m venv .venv`, activate it with `.\.venv\Scripts\Activate.ps1` in PowerShell, and run the same installation command.
 
-The terminal demo compares seven methods on a small validation sample. The full experiments use separate test data. Sample size and random Gibbs updates can change the ranking.
+## Run the demo
 
-To inspect predictions in a browser, run the following command.
+Run `python main.py` to compare seven methods on 12 MAX sequences from the validation split. The recorded benchmarks use held-out test data.
+
+Start the browser demo with Streamlit.
 
 ```bash
 python -m streamlit run app.py
 ```
 
-The interface uses Turkish labels. Select MAX and click **Motifi keşfet** (Find the motif). On synthetic data, teal marks the predicted region and purple marks the true region. Select a different method and run it on the same sequences to compare the predictions.
+Select the synthetic test set, MAX, and 24 sequences. Run standard Gibbs (M3), then guided Gibbs (M6b) on the same sequences. In the alignment view, teal marks the predicted motif interval and purple marks the known interval.
 
 ## Compare Gibbs methods
 
@@ -70,7 +71,7 @@ The experiment uses training sequences to learn motif profiles and validation se
 | MEME | 0.6896 | 50.83% | 31.48% |
 | STREME | 0.6289 | 19.72% | 35.56% |
 
-M6b increased base-level F1 by 11.4 percentage points over the Transformer. The 95% confidence interval was 8.2 to 14.7 points across 2,000 paired bootstrap samples. Both methods found the exact start in 72.5% of positive sequences. M6b raised fewer false alarms on negative sequences.
+M6b increased base-level F1 by 11.4 percentage points over the Transformer. The 95% confidence interval was 8.2 to 14.7 points across 2,000 paired bootstrap samples. Both methods found the exact start in 72.5% of positive sequences. The false-positive rate fell from 66.30% to 22.59%.
 
 Performance was weaker on new transcription factors. For real ENCODE data, the project measures similarity to JASPAR profiles and distance to the ChIP-seq peak summit. Exact motif positions are unknown in these data.
 
@@ -89,7 +90,7 @@ Both [main.py](main.py) and [app.py](app.py) call `discover_motif` in [src/disco
 | `checkpoints/` | Trained model at `M5_V10_D3_BIO/transformer_best.pt` |
 | `results/` | Saved predictions, metrics and plots |
 | `tests/` | Automated tests |
-| `submission/` | Report, slides, execution instructions and study guide |
+| Project root | Report, slides and execution instructions |
 
 ## Tests and experiments
 

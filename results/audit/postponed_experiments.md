@@ -1,6 +1,6 @@
 # Phase 9 — Audit of Postponed, Partial, and Out-of-Scope Experiments
 
-Historical snapshot from 2026-12-16. Variable-length inference, eight-TF ENCODE evaluation, additional synthetic and real unseen-TF tests, GC stress and capacity-matched CNN work are documented in [the technical report](../../submission/MotifLab_Gazi_Report.pdf).
+Historical snapshot from 2026-12-16. Variable-length inference, eight-TF ENCODE evaluation, additional synthetic and real unseen-TF tests, GC stress and capacity-matched CNN work are documented in [the technical report](../../MotifLab_Report.pdf).
 
 | Experiment | Status | Required by Original Proposal? | Scientific Value | Computational Cost | Rationale & Recommendation |
 |---|---|---|---|---|---|

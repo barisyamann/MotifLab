@@ -10,7 +10,7 @@ For a quick demo, use `python main.py` or `python -m streamlit run app.py`. Both
 python scripts/experiments/run_independent_benchmark.py
 ```
 
-The script writes predictions and metrics to [results/independent_benchmark](../results/independent_benchmark/). Running a benchmark again can replace earlier results. See the [execution guide](../submission/Execution_and_Data.md) for setup, data sources and the external MEME Suite comparison.
+The script writes predictions and metrics to [results/independent_benchmark](../results/independent_benchmark/). Running a benchmark again can replace earlier results. See the [execution guide](../Execution_and_Data.md) for setup, data sources and the external MEME Suite comparison.
 
 ## Script index
 
